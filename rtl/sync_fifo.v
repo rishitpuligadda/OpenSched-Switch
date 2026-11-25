@@ -9,7 +9,7 @@ module sync_fifo #(
     input wire                        rd_en,
     output wire                       full,
     output wire                       empty,
-    output reg  [WIDTH-1:0]           rd_data,
+    output wire [WIDTH-1:0]           rd_data,
     output wire [$clog2(DEPTH):0] count,
     output wire                       overflow
 );
