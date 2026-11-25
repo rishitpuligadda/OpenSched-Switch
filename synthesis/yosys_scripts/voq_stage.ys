@@ -1,0 +1,10 @@
+read_verilog ../../rtl/voq_stage.v ../../rtl/sync_fifo.v
+hierarchy -check -top voq_stage
+proc; opt; fsm; opt; memory; opt
+techmap; opt
+dfflibmap -liberty /foss/designs/sky130.lib
+abc -liberty /foss/designs/sky130.lib
+clean -purge
+stat -liberty /foss/designs/sky130.lib
+show -format png -prefix ../schematic/voq_stage -colors 1 voq_stage
+write_verilog -noattr ../netlist/synth_voq_stage.v
