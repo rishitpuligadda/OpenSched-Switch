@@ -1,0 +1,88 @@
+==================== [SS: 100C, 1.60V] Worst-Case Setup ====================
+Startpoint: _690_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _681_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+     Cap     Slew    Delay     Time   Description
+---------------------------------------------------------------------------
+            0.000    0.000    0.000   clock clk (rise edge)
+                     0.000    0.000   clock network delay (ideal)
+            0.000    0.000    0.000 ^ _690_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.016    0.193    0.823    0.823 v _690_/Q (sky130_fd_sc_hd__dfrtp_1)
+                                      g_out[1].gp[0] (net)
+            0.193    0.000    0.823 v _332_/A (sky130_fd_sc_hd__buf_8)
+   0.032    0.066    0.296    1.119 v _332_/X (sky130_fd_sc_hd__buf_8)
+                                      _111_ (net)
+            0.066    0.000    1.119 v _333_/S (sky130_fd_sc_hd__mux2_4)
+   0.007    0.094    0.552    1.671 v _333_/X (sky130_fd_sc_hd__mux2_4)
+                                      _112_ (net)
+            0.094    0.000    1.671 v _336_/A2 (sky130_fd_sc_hd__a21oi_2)
+   0.005    0.166    0.242    1.913 ^ _336_/Y (sky130_fd_sc_hd__a21oi_2)
+                                      _115_ (net)
+            0.166    0.000    1.913 ^ _348_/A (sky130_fd_sc_hd__nor2_1)
+   0.008    0.096    0.157    2.070 v _348_/Y (sky130_fd_sc_hd__nor2_1)
+                                      _126_ (net)
+            0.096    0.000    2.070 v _447_/C (sky130_fd_sc_hd__and3_1)
+   0.004    0.084    0.385    2.454 v _447_/X (sky130_fd_sc_hd__and3_1)
+                                      _207_ (net)
+            0.084    0.000    2.454 v _448_/C1 (sky130_fd_sc_hd__a221oi_2)
+   0.003    0.271    0.268    2.722 ^ _448_/Y (sky130_fd_sc_hd__a221oi_2)
+                                      _208_ (net)
+            0.271    0.000    2.722 ^ _451_/A2 (sky130_fd_sc_hd__o21ai_1)
+   0.002    0.097    0.167    2.889 v _451_/Y (sky130_fd_sc_hd__o21ai_1)
+                                      g_out[1].u_grant.next_grant[1] (net)
+            0.097    0.000    2.889 v _681_/D (sky130_fd_sc_hd__dfrtp_1)
+                              2.889   data arrival time
+
+            0.000    5.000    5.000   clock clk (rise edge)
+                     0.000    5.000   clock network delay (ideal)
+                    -0.250    4.750   clock uncertainty
+                     0.000    4.750   clock reconvergence pessimism
+                              4.750 ^ _681_/CLK (sky130_fd_sc_hd__dfrtp_1)
+                    -0.306    4.444   library setup time
+                              4.444   data required time
+---------------------------------------------------------------------------
+                              4.444   data required time
+                             -2.889   data arrival time
+---------------------------------------------------------------------------
+                              1.555   slack (MET)
+
+
+wns max 0.00
+tns max 0.00
+
+==================== [TT: 25C, 1.80V] Nominal Setup =======================
+Startpoint: req[15] (input port clocked by clk)
+Endpoint: match[15] (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+     Cap     Slew    Delay     Time   Description
+---------------------------------------------------------------------------
+            0.000    0.000    0.000   clock clk (rise edge)
+                     0.000    0.000   clock network delay (ideal)
+                     0.800    0.800 ^ input external delay
+   0.011    0.065    0.044    0.844 ^ req[15] (in)
+                                      req[15] (net)
+            0.065    0.000    0.844 ^ _304_/B (sky130_fd_sc_hd__and2_1)
+   0.040    0.391    0.366    1.211 ^ _304_/X (sky130_fd_sc_hd__and2_1)
+                                      match[15] (net)
+            0.391    0.000    1.211 ^ match[15] (out)
+                              1.211   data arrival time
+
+            0.000    5.000    5.000   clock clk (rise edge)
+                     0.000    5.000   clock network delay (ideal)
+                    -0.250    4.750   clock uncertainty
+                     0.000    4.750   clock reconvergence pessimism
+                    -0.800    3.950   output external delay
+                              3.950   data required time
+---------------------------------------------------------------------------
+                              3.950   data required time
+                             -1.211   data arrival time
+---------------------------------------------------------------------------
+                              2.739   slack (MET)
+
+
+wns max 0.00
+tns max 0.00
