@@ -1,0 +1,13 @@
+read_verilog ../../rtl/islip_sched.v ../../rtl/rr_arbiter.v
+hierarchy -check -top islip_sched
+
+flatten
+proc; opt; fsm; opt; memory; opt
+techmap; opt -full
+
+dfflibmap -liberty /foss/designs/libs/sky130_ss.lib
+abc -D 1000 -constr abc.constr -dont_use *_0 -dont_use *lpflow* -liberty /foss/designs/libs/sky130_ss.lib
+
+clean -purge
+stat -liberty /foss/designs/libs/sky130_ss.lib
+write_verilog -noattr ../netlist/synth_islip_sched.v
