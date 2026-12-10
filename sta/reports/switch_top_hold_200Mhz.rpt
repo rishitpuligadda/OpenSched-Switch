@@ -1,6 +1,6 @@
 ==================== [FF: -40C, 1.95V] Worst-Case Hold ====================
-Startpoint: _5677_ (rising edge-triggered flip-flop clocked by clk)
-Endpoint: _5677_ (rising edge-triggered flip-flop clocked by clk)
+Startpoint: _08434_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _08434_ (rising edge-triggered flip-flop clocked by clk)
 Path Group: clk
 Path Type: min
 
@@ -8,27 +8,27 @@ Path Type: min
 ---------------------------------------------------------------------------
             0.000    0.000    0.000   clock clk (rise edge)
                      0.000    0.000   clock network delay (ideal)
-            0.000    0.000    0.000 ^ _5677_/CLK (sky130_fd_sc_hd__dfrtp_1)
-   0.005    0.044    0.198    0.198 ^ _5677_/Q (sky130_fd_sc_hd__dfrtp_1)
-                                      g_in[0].u_voq.g_voq[3].u_fifo.wr_ptr[3] (net)
-            0.044    0.000    0.198 ^ _3735_/A (sky130_fd_sc_hd__xnor2_1)
-   0.006    0.036    0.052    0.250 v _3735_/Y (sky130_fd_sc_hd__xnor2_1)
-                                      g_in[0].u_voq.g_voq[3].u_fifo.wr_next[3] (net)
-            0.036    0.000    0.250 v _5677_/D (sky130_fd_sc_hd__dfrtp_1)
-                              0.250   data arrival time
+            0.000    0.000    0.000 ^ _08434_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.009    0.068    0.216    0.216 ^ _08434_/Q (sky130_fd_sc_hd__dfrtp_1)
+                                      g_in[2].u_voq.g_voq[3].u_fifo.wr_ptr[2] (net)
+            0.068    0.000    0.216 ^ _07467_/A (sky130_fd_sc_hd__xnor2_1)
+   0.002    0.021    0.040    0.257 v _07467_/Y (sky130_fd_sc_hd__xnor2_1)
+                                      _00324_ (net)
+            0.021    0.000    0.257 v _08434_/D (sky130_fd_sc_hd__dfrtp_1)
+                              0.257   data arrival time
 
             0.000    0.000    0.000   clock clk (rise edge)
                      0.000    0.000   clock network delay (ideal)
                      0.250    0.250   clock uncertainty
                      0.000    0.250   clock reconvergence pessimism
-                              0.250 ^ _5677_/CLK (sky130_fd_sc_hd__dfrtp_1)
-                    -0.037    0.213   library hold time
-                              0.213   data required time
+                              0.250 ^ _08434_/CLK (sky130_fd_sc_hd__dfrtp_1)
+                    -0.032    0.218   library hold time
+                              0.218   data required time
 ---------------------------------------------------------------------------
-                              0.213   data required time
-                             -0.250   data arrival time
+                              0.218   data required time
+                             -0.257   data arrival time
 ---------------------------------------------------------------------------
-                              0.037   slack (MET)
+                              0.039   slack (MET)
 
 
 wns min 0.00

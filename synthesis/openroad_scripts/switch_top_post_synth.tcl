@@ -4,7 +4,7 @@ read_lef -library /foss/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lef/sky130_fd_sc_h
 read_liberty /foss/designs/libs/sky130_ss.lib
 read_verilog ../netlist/synth_switch_top.v
 link_design switch_top
-read_sdc ../../sta/common.sdc 
+read_sdc ../../sta/test.sdc 
 
 set_wire_rc -signal -layer met2
 set_wire_rc -clock -layer met3
