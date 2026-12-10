@@ -2,54 +2,73 @@ module sync_fifo #(
     parameter WIDTH = 8,
     parameter DEPTH = 8
 ) (
-    input                             clk,
-    input wire                        rst_n,
-    input wire                        wr_en,
-    input wire  [WIDTH-1:0]           wr_data,
-    input wire                        rd_en,
-    output reg                        full,
-    output reg                        empty,
-    output wire [WIDTH-1:0]           rd_data,
-    output wire  [$clog2(DEPTH):0]    count,
-    output wire                       overflow
+    input                         clk,
+    input  wire                   rst_n,
+    input  wire                   wr_en,
+    input  wire [WIDTH-1:0]       wr_data,
+    input  wire                   rd_en,
+    output reg                    full,
+    output reg                    empty,
+    output reg  [WIDTH-1:0]       rd_data,
+    output reg  [$clog2(DEPTH):0] count,
+    output wire                   overflow
 );
-	reg  [WIDTH-1:0] memory [DEPTH-1:0];
-	reg  [$clog2(DEPTH):0] rd_ptr, wr_ptr;
-	wire [$clog2(DEPTH):0] rd_next, wr_next;
+    localparam ADDR_W = $clog2(DEPTH);
+    localparam CNT_W  = ADDR_W + 1;
+    localparam [CNT_W-1:0] MAX_COUNT = DEPTH;
+    localparam [CNT_W-1:0] ONE       = {{ADDR_W{1'b0}}, 1'b1};
+    localparam [CNT_W-1:0] ZERO      = {CNT_W{1'b0}};
 
-	always @(posedge clk or negedge rst_n) begin
-		if (!rst_n) begin
-			rd_ptr  <= {($clog2(DEPTH)+1){1'b0}};
-		end
-		else if (!empty && rd_en) begin
-			rd_ptr  <= rd_ptr + {{$clog2(DEPTH){1'b0}}, 1'b1};
-		end
-	end
+    reg  [WIDTH-1:0]  memory [DEPTH-1:0];
+    reg  [ADDR_W-1:0] rd_ptr, wr_ptr;
+    wire              do_write, do_read;
+    wire [CNT_W-1:0]  count_next;
+    wire              bypass, mem_wr, mem_rd;
 
-	always @(posedge clk or negedge rst_n) begin
-		if (!rst_n) begin
-			wr_ptr <= {($clog2(DEPTH)+1){1'b0}};
-		end
-		else if (!full && wr_en) begin
-			memory[wr_ptr[($clog2(DEPTH))-1:0]] <= wr_data;
-			wr_ptr                              <= wr_ptr + {{$clog2(DEPTH){1'b0}}, 1'b1};
-		end
-	end
+    always @(posedge clk or negedge rst_n) begin
+        if (!rst_n) begin
+            rd_ptr <= {ADDR_W{1'b0}};
+        end else if (mem_rd) begin
+            rd_ptr <= rd_ptr + {{(ADDR_W-1){1'b0}}, 1'b1};
+        end
+    end
 
-	always @(posedge clk or negedge rst_n) begin
-		if (!rst_n) begin
-			empty <= 1'b1;
-			full  <= 1'b0;
-		end
-		else begin
-			empty <= (wr_next == rd_next); 
-			full  <= (wr_next[$clog2(DEPTH)] != rd_next[$clog2(DEPTH)]) && (wr_next[$clog2(DEPTH)-1:0] == rd_next[$clog2(DEPTH)-1:0]);
-		end
-	end
-	
-	assign rd_next  = (rd_en && !empty) ? (rd_ptr + {{$clog2(DEPTH){1'b0}}, 1'b1}) : rd_ptr;
-	assign wr_next  = (wr_en && !full)  ? (wr_ptr + {{$clog2(DEPTH){1'b0}}, 1'b1}) : wr_ptr;
-	assign count    = wr_ptr - rd_ptr;
-	assign overflow = full & wr_en;
-	assign rd_data  = memory[rd_ptr[($clog2(DEPTH))-1:0]];
+    always @(posedge clk or negedge rst_n) begin
+        if (!rst_n) begin
+            wr_ptr <= {ADDR_W{1'b0}};
+        end else if (mem_wr) begin
+            memory[wr_ptr] <= wr_data;
+            wr_ptr         <= wr_ptr + {{(ADDR_W-1){1'b0}}, 1'b1};
+        end
+    end
+
+    always @(posedge clk or negedge rst_n) begin
+        if (!rst_n) begin
+            empty <= 1'b1;
+            full  <= 1'b0;
+            count <= ZERO;
+        end else begin
+            empty <= (count_next == ZERO);
+            full  <= (count_next == MAX_COUNT);
+            count <= count_next;
+        end
+    end
+
+    always @(posedge clk or negedge rst_n) begin
+        if (!rst_n) begin
+            rd_data <= {WIDTH{1'b0}};
+        end else if (bypass) begin
+            rd_data <= wr_data;
+        end else if (mem_rd) begin
+            rd_data <= memory[rd_ptr];
+        end
+    end
+
+    assign do_write   = wr_en && !full;
+    assign do_read    = rd_en && !empty;
+    assign bypass     = do_write && (empty || ((count == ONE) && do_read));
+    assign mem_wr     = do_write && !bypass;
+    assign mem_rd     = do_read  && (count > ONE);
+    assign count_next = count + {{ADDR_W{1'b0}}, do_write} - {{ADDR_W{1'b0}}, do_read};
+    assign overflow   = full & wr_en;
 endmodule
