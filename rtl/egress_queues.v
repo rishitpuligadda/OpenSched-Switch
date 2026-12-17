@@ -3,15 +3,14 @@ module egress_queues #(
     parameter CLASSES = 8,
     parameter DEPTH   = 8
 )(
-    output                       drop,
-    output reg [WIDTH-1:0]       head_data,
-    output [CLASSES-1:0]         class_nonempty,
-    input  [$clog2(CLASSES)-1:0] class_sel,
-    input  [WIDTH-1:0]           in_data,
-    input                        in_valid,
-    input                        clk,
-    input                        rst_n,
-    input                        pop
+    output                   drop,
+    output reg [WIDTH-1:0]   head_data,
+    output     [CLASSES-1:0] class_nonempty,
+    input      [CLASSES-1:0] class_pop,
+    input      [WIDTH-1:0]   in_data,
+    input                    in_valid,
+    input                    clk,
+    input                    rst_n
 );
     localparam CLASS_W = $clog2(CLASSES);
 
@@ -29,10 +28,8 @@ module egress_queues #(
             localparam [CLASS_W-1:0] CLASS_ID = i[CLASS_W-1:0];
 
             wire fifo_wr_en;
-            wire fifo_rd_en;
 
             assign fifo_wr_en = in_valid && (in_data[CLASS_W-1:0] == CLASS_ID);
-            assign fifo_rd_en = pop      && (class_sel == CLASS_ID);
 
             sync_fifo #(
                 .WIDTH (WIDTH),
@@ -42,7 +39,7 @@ module egress_queues #(
                 .rst_n    (rst_n),
                 .wr_en    (fifo_wr_en),
                 .wr_data  (in_data),
-                .rd_en    (fifo_rd_en),
+                .rd_en    (class_pop[i] ),
                 .full     (),
                 .empty    (fifo_empty[i]),
                 .rd_data  (fifo_head[i*WIDTH +: WIDTH]),
@@ -52,13 +49,10 @@ module egress_queues #(
         end
     endgenerate
 
-    always @(*) begin
-        head_data = {WIDTH{1'b0}};
-        for (k = 0; k < CLASSES; k = k + 1) begin
-            if (class_sel == k[CLASS_W-1:0]) begin
-                head_data = fifo_head[k*WIDTH +: WIDTH];
-            end
-        end
-    end
-
+	always @(*) begin
+		head_data = {WIDTH{1'b0}};
+		for (k = 0; k < CLASSES; k = k + 1) begin
+			head_data = head_data | (fifo_head[k*WIDTH +: WIDTH] & {WIDTH{class_pop[k]}});
+		end
+	end
 endmodule

@@ -14,7 +14,8 @@ module tb_egress_queues;
 	reg                in_valid;
 	reg  [WIDTH-1:0]   in_data;
 	reg                pop;
-	reg  [CW-1:0]      class_sel;
+	reg  [CLASSES-1:0] class_sel;
+	wire [CLASSES-1:0] class_pop = class_sel & {CLASSES{pop}};
 	wire               drop;
 	wire [WIDTH-1:0]   head_data;
 	wire [CLASSES-1:0] class_nonempty;
@@ -28,8 +29,7 @@ module tb_egress_queues;
 		.rst_n          (rst_n),
 		.in_valid       (in_valid),
 		.in_data        (in_data),
-		.pop            (pop),
-		.class_sel      (class_sel),
+		.class_pop      (class_pop),
 		.head_data      (head_data),
 		.class_nonempty (class_nonempty),
 		.drop           (drop)
@@ -63,6 +63,8 @@ module tb_egress_queues;
 	integer cov_other;
 	integer cov_full_pop;
 	integer cov_reset;
+	integer cov_nosel;
+	integer cov_peek;
 
 	function integer rnd(input integer m);
 		begin
@@ -124,7 +126,8 @@ module tb_egress_queues;
 				if (t < 0 && qc[(s + c) % CLASSES] > 0)
 					t = (s + c) % CLASSES;
 			if (t < 0 || rnd(100) < p_bad) t = s;
-			class_sel = t[CW-1:0];
+			class_sel = {CLASSES{1'b0}};
+			if (rnd(100) >= 5) class_sel = {{(CLASSES-1){1'b0}}, 1'b1} << t;
 		end
 	endtask
 
@@ -143,13 +146,22 @@ module tb_egress_queues;
 			exp_drop = in_valid && (qc[icl] == DEPTH);
 			if (drop !== exp_drop) report("drop mismatch", icl);
 
-			sel = class_sel;
-			if (qc[sel] > 0) begin
-				if (head_data !== expq[sel*QD + qh[sel]]) report("head_data mismatch", sel);
+			sel = -1;
+			for (c = 0; c < CLASSES; c = c + 1)
+				if (class_sel[c]) sel = c;
+			if (sel < 0 || !pop) begin
+				if (head_data !== {WIDTH{1'b0}}) report("head_data not 0 with no pop requested", 0);
+				do_pop = 1'b0;
+				if (pop && sel < 0) cov_nosel = cov_nosel + 1;
+				if (!pop && sel >= 0 && qc[sel] > 0) cov_peek = cov_peek + 1;
 			end
-
-			do_pop = pop && (qc[sel] > 0);
-			if (pop && qc[sel] == 0)                     cov_empty_pop = cov_empty_pop + 1;
+			else begin
+				if (qc[sel] > 0) begin
+					if (head_data !== expq[sel*QD + qh[sel]]) report("head_data mismatch", sel);
+				end
+				do_pop = (qc[sel] > 0);
+				if (qc[sel] == 0) cov_empty_pop = cov_empty_pop + 1;
+			end
 			if (do_pop && qc[sel] == 1)                  cov_last      = cov_last + 1;
 			if (do_pop && qc[sel] == DEPTH)              cov_full_pop  = cov_full_pop + 1;
 			if (exp_drop)                                cov_drop      = cov_drop + 1;
@@ -251,7 +263,7 @@ module tb_egress_queues;
 		in_valid  = 1'b0;
 		in_data   = {WIDTH{1'b0}};
 		pop       = 1'b0;
-		class_sel = {CW{1'b0}};
+		class_sel = {CLASSES{1'b0}};
 		errors    = 0;
 		cycle     = 0;
 		seed      = SEED;
@@ -272,6 +284,8 @@ module tb_egress_queues;
 		cov_other     = 0;
 		cov_full_pop  = 0;
 		cov_reset     = 0;
+		cov_nosel     = 0;
+		cov_peek      = 0;
 		for (k = 0; k < CLASSES; k = k + 1) begin
 			seqc[k]      = 0;
 			got_count[k] = 0;
@@ -309,7 +323,7 @@ module tb_egress_queues;
 			$display("FAIL: accepted (%0d) != popped (%0d) + flushed (%0d)", accepted, popped, flushed);
 		end
 		if (cov_drop == 0 || cov_empty_pop == 0 || cov_last == 0 || cov_full_pop == 0 ||
-			cov_same == 0 || cov_other == 0 || cov_reset == 0 || min_class == 0) begin
+			cov_same == 0 || cov_other == 0 || cov_reset == 0 || min_class == 0 || cov_nosel == 0 || cov_peek == 0) begin
 			errors = errors + 1;
 			$display("FAIL: a corner case was never exercised");
 		end
