@@ -2502,15 +2502,15 @@ module \$paramod$e4fbaa6937600f662862d1c95fb3bc72ae55411e\sync_fifo (clk, rst_n,
   );
 endmodule
 
-module egress_queues(drop, head_data, class_nonempty, class_sel, in_data, in_valid, clk, rst_n, pop);
+module egress_queues(drop, head_data, class_nonempty, class_pop, in_data, in_valid, clk, rst_n);
   output drop;
   wire drop;
   output [15:0] head_data;
   wire [15:0] head_data;
   output [7:0] class_nonempty;
   wire [7:0] class_nonempty;
-  input [2:0] class_sel;
-  wire [2:0] class_sel;
+  input [7:0] class_pop;
+  wire [7:0] class_pop;
   input [15:0] in_data;
   wire [15:0] in_data;
   input in_valid;
@@ -2519,8 +2519,6 @@ module egress_queues(drop, head_data, class_nonempty, class_sel, in_data, in_val
   wire clk;
   input rst_n;
   wire rst_n;
-  input pop;
-  wire pop;
   wire _000_;
   wire _001_;
   wire _002_;
@@ -2584,758 +2582,669 @@ module egress_queues(drop, head_data, class_nonempty, class_sel, in_data, in_val
   wire _060_;
   wire _061_;
   wire _062_;
-  wire _063_;
-  wire _064_;
-  wire _065_;
-  wire _066_;
-  wire _067_;
   wire [7:0] fifo_empty;
   wire [127:0] fifo_head;
   wire [7:0] fifo_overflow;
-  wire \g_class[0].fifo_rd_en ;
   wire \g_class[0].fifo_wr_en ;
-  wire \g_class[1].fifo_rd_en ;
   wire \g_class[1].fifo_wr_en ;
-  wire \g_class[2].fifo_rd_en ;
   wire \g_class[2].fifo_wr_en ;
-  wire \g_class[3].fifo_rd_en ;
   wire \g_class[3].fifo_wr_en ;
-  wire \g_class[4].fifo_rd_en ;
   wire \g_class[4].fifo_wr_en ;
-  wire \g_class[5].fifo_rd_en ;
   wire \g_class[5].fifo_wr_en ;
-  wire \g_class[6].fifo_rd_en ;
   wire \g_class[6].fifo_wr_en ;
-  wire \g_class[7].fifo_rd_en ;
   wire \g_class[7].fifo_wr_en ;
-  sky130_fd_sc_hd__clkinv_1 _068_ (
+  sky130_fd_sc_hd__clkinv_1 _063_ (
     .A(fifo_empty[7]),
     .Y(class_nonempty[7])
   );
-  sky130_fd_sc_hd__clkinv_1 _069_ (
+  sky130_fd_sc_hd__clkinv_1 _064_ (
     .A(fifo_empty[0]),
     .Y(class_nonempty[0])
   );
-  sky130_fd_sc_hd__nand2_1 _070_ (
+  sky130_fd_sc_hd__nand2_1 _065_ (
     .A(_000_),
     .B(_001_),
     .Y(drop)
   );
-  sky130_fd_sc_hd__a22oi_1 _071_ (
-    .A1(fifo_head[13]),
-    .A2(_002_),
-    .B1(_008_),
-    .B2(fifo_head[29]),
-    .Y(_061_)
-  );
-  sky130_fd_sc_hd__a22oi_1 _072_ (
-    .A1(fifo_head[45]),
-    .A2(_006_),
-    .B1(_009_),
-    .B2(fifo_head[93]),
-    .Y(_062_)
-  );
-  sky130_fd_sc_hd__a22oi_1 _073_ (
-    .A1(fifo_head[77]),
-    .A2(_003_),
-    .B1(_005_),
-    .B2(fifo_head[109]),
-    .Y(_063_)
-  );
-  sky130_fd_sc_hd__a22oi_1 _074_ (
-    .A1(fifo_head[125]),
-    .A2(_011_),
-    .B1(_012_),
-    .B2(fifo_head[61]),
-    .Y(_064_)
-  );
-  sky130_fd_sc_hd__nand4_1 _075_ (
-    .A(_061_),
-    .B(_062_),
-    .C(_063_),
-    .D(_064_),
-    .Y(head_data[13])
-  );
-  sky130_fd_sc_hd__a22oi_1 _076_ (
-    .A1(fifo_head[110]),
-    .A2(_005_),
-    .B1(_009_),
-    .B2(fifo_head[94]),
-    .Y(_065_)
-  );
-  sky130_fd_sc_hd__a222oi_1 _077_ (
-    .A1(fifo_head[14]),
-    .A2(_002_),
-    .B1(_003_),
-    .B2(fifo_head[78]),
-    .C1(_008_),
-    .C2(fifo_head[30]),
-    .Y(_066_)
-  );
-  sky130_fd_sc_hd__a222oi_1 _078_ (
-    .A1(fifo_head[46]),
-    .A2(_006_),
-    .B1(_011_),
-    .B2(fifo_head[126]),
-    .C1(_012_),
-    .C2(fifo_head[62]),
-    .Y(_067_)
-  );
-  sky130_fd_sc_hd__nand3_1 _079_ (
-    .A(_065_),
-    .B(_066_),
-    .C(_067_),
-    .Y(head_data[14])
-  );
-  sky130_fd_sc_hd__nor3_1 _080_ (
-    .A(class_sel[2]),
-    .B(class_sel[0]),
-    .C(class_sel[1]),
+  sky130_fd_sc_hd__a22oi_1 _066_ (
+    .A1(fifo_head[111]),
+    .A2(class_pop[6]),
+    .B1(fifo_head[127]),
+    .B2(class_pop[7]),
     .Y(_002_)
   );
-  sky130_fd_sc_hd__nor3b_1 _081_ (
-    .A(class_sel[0]),
-    .B(class_sel[1]),
-    .C_N(class_sel[2]),
+  sky130_fd_sc_hd__a22oi_1 _067_ (
+    .A1(fifo_head[15]),
+    .A2(class_pop[0]),
+    .B1(fifo_head[95]),
+    .B2(class_pop[5]),
     .Y(_003_)
   );
-  sky130_fd_sc_hd__a22oi_1 _082_ (
-    .A1(fifo_head[15]),
-    .A2(_002_),
-    .B1(_003_),
-    .B2(fifo_head[79]),
+  sky130_fd_sc_hd__a22oi_1 _068_ (
+    .A1(fifo_head[31]),
+    .A2(class_pop[1]),
+    .B1(fifo_head[63]),
+    .B2(class_pop[3]),
     .Y(_004_)
   );
-  sky130_fd_sc_hd__and3b_1 _083_ (
-    .A_N(class_sel[0]),
-    .B(class_sel[1]),
-    .C(class_sel[2]),
-    .X(_005_)
+  sky130_fd_sc_hd__a22oi_1 _069_ (
+    .A1(fifo_head[47]),
+    .A2(class_pop[2]),
+    .B1(fifo_head[79]),
+    .B2(class_pop[4]),
+    .Y(_005_)
   );
-  sky130_fd_sc_hd__nor3b_1 _084_ (
-    .A(class_sel[2]),
-    .B(class_sel[0]),
-    .C_N(class_sel[1]),
+  sky130_fd_sc_hd__nand4_1 _070_ (
+    .A(_002_),
+    .B(_003_),
+    .C(_004_),
+    .D(_005_),
+    .Y(head_data[15])
+  );
+  sky130_fd_sc_hd__nand2b_1 _071_ (
+    .A_N(in_data[2]),
+    .B(in_valid),
     .Y(_006_)
   );
-  sky130_fd_sc_hd__a22oi_1 _085_ (
-    .A1(fifo_head[111]),
-    .A2(_005_),
-    .B1(_006_),
-    .B2(fifo_head[47]),
+  sky130_fd_sc_hd__nor3_1 _072_ (
+    .A(in_data[1]),
+    .B(in_data[0]),
+    .C(_006_),
+    .Y(\g_class[0].fifo_wr_en )
+  );
+  sky130_fd_sc_hd__nand2b_1 _073_ (
+    .A_N(in_data[1]),
+    .B(in_data[0]),
     .Y(_007_)
   );
-  sky130_fd_sc_hd__nor3b_1 _086_ (
-    .A(class_sel[2]),
-    .B(class_sel[1]),
-    .C_N(class_sel[0]),
-    .Y(_008_)
+  sky130_fd_sc_hd__nor2_1 _074_ (
+    .A(_006_),
+    .B(_007_),
+    .Y(\g_class[1].fifo_wr_en )
   );
-  sky130_fd_sc_hd__and3b_1 _087_ (
-    .A_N(class_sel[1]),
-    .B(class_sel[0]),
-    .C(class_sel[2]),
-    .X(_009_)
-  );
-  sky130_fd_sc_hd__a22oi_1 _088_ (
-    .A1(fifo_head[31]),
-    .A2(_008_),
-    .B1(_009_),
-    .B2(fifo_head[95]),
-    .Y(_010_)
-  );
-  sky130_fd_sc_hd__clkinv_1 _089_ (
+  sky130_fd_sc_hd__clkinv_1 _075_ (
     .A(fifo_empty[1]),
     .Y(class_nonempty[1])
   );
-  sky130_fd_sc_hd__and3_1 _090_ (
-    .A(class_sel[2]),
-    .B(class_sel[0]),
-    .C(class_sel[1]),
-    .X(_011_)
-  );
-  sky130_fd_sc_hd__and3b_1 _091_ (
-    .A_N(class_sel[2]),
-    .B(class_sel[0]),
-    .C(class_sel[1]),
-    .X(_012_)
-  );
-  sky130_fd_sc_hd__a22oi_1 _092_ (
-    .A1(fifo_head[127]),
-    .A2(_011_),
-    .B1(_012_),
-    .B2(fifo_head[63]),
-    .Y(_013_)
-  );
-  sky130_fd_sc_hd__nand4_1 _093_ (
-    .A(_004_),
-    .B(_007_),
-    .C(_010_),
-    .D(_013_),
-    .Y(head_data[15])
-  );
-  sky130_fd_sc_hd__nand2b_1 _094_ (
-    .A_N(in_data[2]),
-    .B(in_valid),
-    .Y(_014_)
-  );
-  sky130_fd_sc_hd__nor3_1 _095_ (
-    .A(in_data[0]),
+  sky130_fd_sc_hd__nand2b_1 _076_ (
+    .A_N(in_data[0]),
     .B(in_data[1]),
-    .C(_014_),
-    .Y(\g_class[0].fifo_wr_en )
+    .Y(_008_)
   );
-  sky130_fd_sc_hd__and2_0 _096_ (
-    .A(pop),
-    .B(_002_),
-    .X(\g_class[0].fifo_rd_en )
-  );
-  sky130_fd_sc_hd__nand2b_1 _097_ (
-    .A_N(in_data[1]),
-    .B(in_data[0]),
-    .Y(_015_)
-  );
-  sky130_fd_sc_hd__nor2_1 _098_ (
-    .A(_014_),
-    .B(_015_),
-    .Y(\g_class[1].fifo_wr_en )
-  );
-  sky130_fd_sc_hd__and2_0 _099_ (
-    .A(pop),
+  sky130_fd_sc_hd__nor2_1 _077_ (
+    .A(_006_),
     .B(_008_),
-    .X(\g_class[1].fifo_rd_en )
+    .Y(\g_class[2].fifo_wr_en )
   );
-  sky130_fd_sc_hd__clkinv_1 _100_ (
+  sky130_fd_sc_hd__nand2_1 _078_ (
+    .A(in_data[1]),
+    .B(in_data[0]),
+    .Y(_009_)
+  );
+  sky130_fd_sc_hd__nor2_1 _079_ (
+    .A(_006_),
+    .B(_009_),
+    .Y(\g_class[3].fifo_wr_en )
+  );
+  sky130_fd_sc_hd__nand2_1 _080_ (
+    .A(in_valid),
+    .B(in_data[2]),
+    .Y(_010_)
+  );
+  sky130_fd_sc_hd__nor3_1 _081_ (
+    .A(in_data[1]),
+    .B(in_data[0]),
+    .C(_010_),
+    .Y(\g_class[4].fifo_wr_en )
+  );
+  sky130_fd_sc_hd__nor2_1 _082_ (
+    .A(_007_),
+    .B(_010_),
+    .Y(\g_class[5].fifo_wr_en )
+  );
+  sky130_fd_sc_hd__nor2_1 _083_ (
+    .A(_008_),
+    .B(_010_),
+    .Y(\g_class[6].fifo_wr_en )
+  );
+  sky130_fd_sc_hd__nor2_1 _084_ (
+    .A(_009_),
+    .B(_010_),
+    .Y(\g_class[7].fifo_wr_en )
+  );
+  sky130_fd_sc_hd__a22oi_1 _085_ (
+    .A1(class_pop[2]),
+    .A2(fifo_head[32]),
+    .B1(fifo_head[112]),
+    .B2(class_pop[7]),
+    .Y(_011_)
+  );
+  sky130_fd_sc_hd__clkinv_1 _086_ (
     .A(fifo_empty[2]),
     .Y(class_nonempty[2])
   );
-  sky130_fd_sc_hd__nand2b_1 _101_ (
-    .A_N(in_data[0]),
-    .B(in_data[1]),
+  sky130_fd_sc_hd__a22oi_1 _087_ (
+    .A1(class_pop[0]),
+    .A2(fifo_head[0]),
+    .B1(fifo_head[80]),
+    .B2(class_pop[5]),
+    .Y(_012_)
+  );
+  sky130_fd_sc_hd__a22oi_1 _088_ (
+    .A1(class_pop[3]),
+    .A2(fifo_head[48]),
+    .B1(fifo_head[96]),
+    .B2(class_pop[6]),
+    .Y(_013_)
+  );
+  sky130_fd_sc_hd__a22oi_1 _089_ (
+    .A1(class_pop[1]),
+    .A2(fifo_head[16]),
+    .B1(fifo_head[64]),
+    .B2(class_pop[4]),
+    .Y(_014_)
+  );
+  sky130_fd_sc_hd__nand4_1 _090_ (
+    .A(_011_),
+    .B(_012_),
+    .C(_013_),
+    .D(_014_),
+    .Y(head_data[0])
+  );
+  sky130_fd_sc_hd__a22oi_1 _091_ (
+    .A1(class_pop[1]),
+    .A2(fifo_head[17]),
+    .B1(fifo_head[97]),
+    .B2(class_pop[6]),
+    .Y(_015_)
+  );
+  sky130_fd_sc_hd__a222oi_1 _092_ (
+    .A1(class_pop[2]),
+    .A2(fifo_head[33]),
+    .B1(fifo_head[49]),
+    .B2(class_pop[3]),
+    .C1(fifo_head[113]),
+    .C2(class_pop[7]),
     .Y(_016_)
   );
-  sky130_fd_sc_hd__nor2_1 _102_ (
-    .A(_014_),
-    .B(_016_),
-    .Y(\g_class[2].fifo_wr_en )
-  );
-  sky130_fd_sc_hd__and2_0 _103_ (
-    .A(pop),
-    .B(_006_),
-    .X(\g_class[2].fifo_rd_en )
-  );
-  sky130_fd_sc_hd__nand2_1 _104_ (
-    .A(in_data[0]),
-    .B(in_data[1]),
+  sky130_fd_sc_hd__a222oi_1 _093_ (
+    .A1(class_pop[0]),
+    .A2(fifo_head[1]),
+    .B1(fifo_head[65]),
+    .B2(class_pop[4]),
+    .C1(fifo_head[81]),
+    .C2(class_pop[5]),
     .Y(_017_)
   );
-  sky130_fd_sc_hd__nor2_1 _105_ (
-    .A(_014_),
-    .B(_017_),
-    .Y(\g_class[3].fifo_wr_en )
+  sky130_fd_sc_hd__nand3_1 _094_ (
+    .A(_015_),
+    .B(_016_),
+    .C(_017_),
+    .Y(head_data[1])
   );
-  sky130_fd_sc_hd__and2_0 _106_ (
-    .A(pop),
-    .B(_012_),
-    .X(\g_class[3].fifo_rd_en )
-  );
-  sky130_fd_sc_hd__nand2_1 _107_ (
-    .A(in_valid),
-    .B(in_data[2]),
+  sky130_fd_sc_hd__a22oi_1 _095_ (
+    .A1(class_pop[0]),
+    .A2(fifo_head[2]),
+    .B1(fifo_head[34]),
+    .B2(class_pop[2]),
     .Y(_018_)
   );
-  sky130_fd_sc_hd__nor3_1 _108_ (
-    .A(in_data[0]),
-    .B(in_data[1]),
-    .C(_018_),
-    .Y(\g_class[4].fifo_wr_en )
+  sky130_fd_sc_hd__a222oi_1 _096_ (
+    .A1(class_pop[3]),
+    .A2(fifo_head[50]),
+    .B1(fifo_head[98]),
+    .B2(class_pop[6]),
+    .C1(fifo_head[114]),
+    .C2(class_pop[7]),
+    .Y(_019_)
   );
-  sky130_fd_sc_hd__and2_0 _109_ (
-    .A(pop),
-    .B(_003_),
-    .X(\g_class[4].fifo_rd_en )
-  );
-  sky130_fd_sc_hd__nor2_1 _110_ (
-    .A(_015_),
-    .B(_018_),
-    .Y(\g_class[5].fifo_wr_en )
-  );
-  sky130_fd_sc_hd__clkinv_1 _111_ (
+  sky130_fd_sc_hd__clkinv_1 _097_ (
     .A(fifo_empty[3]),
     .Y(class_nonempty[3])
   );
-  sky130_fd_sc_hd__and2_0 _112_ (
-    .A(pop),
-    .B(_009_),
-    .X(\g_class[5].fifo_rd_en )
-  );
-  sky130_fd_sc_hd__nor2_1 _113_ (
-    .A(_016_),
-    .B(_018_),
-    .Y(\g_class[6].fifo_wr_en )
-  );
-  sky130_fd_sc_hd__and2_0 _114_ (
-    .A(pop),
-    .B(_005_),
-    .X(\g_class[6].fifo_rd_en )
-  );
-  sky130_fd_sc_hd__nor2_1 _115_ (
-    .A(_017_),
-    .B(_018_),
-    .Y(\g_class[7].fifo_wr_en )
-  );
-  sky130_fd_sc_hd__and2_0 _116_ (
-    .A(pop),
-    .B(_011_),
-    .X(\g_class[7].fifo_rd_en )
-  );
-  sky130_fd_sc_hd__a22oi_1 _117_ (
-    .A1(fifo_head[16]),
-    .A2(_008_),
-    .B1(_009_),
-    .B2(fifo_head[80]),
-    .Y(_019_)
-  );
-  sky130_fd_sc_hd__a222oi_1 _118_ (
-    .A1(fifo_head[0]),
-    .A2(_002_),
-    .B1(_003_),
-    .B2(fifo_head[64]),
-    .C1(_005_),
-    .C2(fifo_head[96]),
+  sky130_fd_sc_hd__a222oi_1 _098_ (
+    .A1(class_pop[1]),
+    .A2(fifo_head[18]),
+    .B1(fifo_head[66]),
+    .B2(class_pop[4]),
+    .C1(fifo_head[82]),
+    .C2(class_pop[5]),
     .Y(_020_)
   );
-  sky130_fd_sc_hd__a222oi_1 _119_ (
-    .A1(fifo_head[112]),
-    .A2(_011_),
-    .B1(_012_),
-    .B2(fifo_head[48]),
-    .C1(fifo_head[32]),
-    .C2(_006_),
+  sky130_fd_sc_hd__nand3_1 _099_ (
+    .A(_018_),
+    .B(_019_),
+    .C(_020_),
+    .Y(head_data[2])
+  );
+  sky130_fd_sc_hd__a22oi_1 _100_ (
+    .A1(class_pop[1]),
+    .A2(fifo_head[19]),
+    .B1(fifo_head[99]),
+    .B2(class_pop[6]),
     .Y(_021_)
   );
-  sky130_fd_sc_hd__nand3_1 _120_ (
-    .A(_019_),
-    .B(_020_),
-    .C(_021_),
-    .Y(head_data[0])
-  );
-  sky130_fd_sc_hd__a22oi_1 _121_ (
-    .A1(fifo_head[17]),
-    .A2(_008_),
-    .B1(_009_),
-    .B2(fifo_head[81]),
+  sky130_fd_sc_hd__a222oi_1 _101_ (
+    .A1(class_pop[2]),
+    .A2(fifo_head[35]),
+    .B1(fifo_head[51]),
+    .B2(class_pop[3]),
+    .C1(fifo_head[115]),
+    .C2(class_pop[7]),
     .Y(_022_)
   );
-  sky130_fd_sc_hd__clkinv_1 _122_ (
+  sky130_fd_sc_hd__a222oi_1 _102_ (
+    .A1(class_pop[0]),
+    .A2(fifo_head[3]),
+    .B1(fifo_head[67]),
+    .B2(class_pop[4]),
+    .C1(fifo_head[83]),
+    .C2(class_pop[5]),
+    .Y(_023_)
+  );
+  sky130_fd_sc_hd__nand3_1 _103_ (
+    .A(_021_),
+    .B(_022_),
+    .C(_023_),
+    .Y(head_data[3])
+  );
+  sky130_fd_sc_hd__a22oi_1 _104_ (
+    .A1(class_pop[6]),
+    .A2(fifo_head[100]),
+    .B1(fifo_head[116]),
+    .B2(class_pop[7]),
+    .Y(_024_)
+  );
+  sky130_fd_sc_hd__a22oi_1 _105_ (
+    .A1(class_pop[0]),
+    .A2(fifo_head[4]),
+    .B1(fifo_head[84]),
+    .B2(class_pop[5]),
+    .Y(_025_)
+  );
+  sky130_fd_sc_hd__a22oi_1 _106_ (
+    .A1(class_pop[1]),
+    .A2(fifo_head[20]),
+    .B1(fifo_head[52]),
+    .B2(class_pop[3]),
+    .Y(_026_)
+  );
+  sky130_fd_sc_hd__a22oi_1 _107_ (
+    .A1(class_pop[2]),
+    .A2(fifo_head[36]),
+    .B1(fifo_head[68]),
+    .B2(class_pop[4]),
+    .Y(_027_)
+  );
+  sky130_fd_sc_hd__clkinv_1 _108_ (
     .A(fifo_empty[4]),
     .Y(class_nonempty[4])
   );
-  sky130_fd_sc_hd__a22oi_1 _123_ (
-    .A1(fifo_head[97]),
-    .A2(_005_),
-    .B1(_006_),
-    .B2(fifo_head[33]),
-    .Y(_023_)
+  sky130_fd_sc_hd__nand4_1 _109_ (
+    .A(_024_),
+    .B(_025_),
+    .C(_026_),
+    .D(_027_),
+    .Y(head_data[4])
   );
-  sky130_fd_sc_hd__a22oi_1 _124_ (
-    .A1(fifo_head[1]),
-    .A2(_002_),
-    .B1(_003_),
-    .B2(fifo_head[65]),
-    .Y(_024_)
-  );
-  sky130_fd_sc_hd__a22oi_1 _125_ (
-    .A1(fifo_head[113]),
-    .A2(_011_),
-    .B1(_012_),
-    .B2(fifo_head[49]),
-    .Y(_025_)
-  );
-  sky130_fd_sc_hd__nand4_1 _126_ (
-    .A(_022_),
-    .B(_023_),
-    .C(_024_),
-    .D(_025_),
-    .Y(head_data[1])
-  );
-  sky130_fd_sc_hd__a22oi_1 _127_ (
-    .A1(fifo_head[2]),
-    .A2(_002_),
-    .B1(_009_),
-    .B2(fifo_head[82]),
-    .Y(_026_)
-  );
-  sky130_fd_sc_hd__a222oi_1 _128_ (
-    .A1(fifo_head[66]),
-    .A2(_003_),
-    .B1(_005_),
-    .B2(fifo_head[98]),
-    .C1(fifo_head[18]),
-    .C2(_008_),
-    .Y(_027_)
-  );
-  sky130_fd_sc_hd__a222oi_1 _129_ (
-    .A1(fifo_head[34]),
-    .A2(_006_),
-    .B1(_011_),
-    .B2(fifo_head[114]),
-    .C1(_012_),
-    .C2(fifo_head[50]),
+  sky130_fd_sc_hd__a22oi_1 _110_ (
+    .A1(class_pop[1]),
+    .A2(fifo_head[21]),
+    .B1(fifo_head[101]),
+    .B2(class_pop[6]),
     .Y(_028_)
   );
-  sky130_fd_sc_hd__nand3_1 _130_ (
-    .A(_026_),
-    .B(_027_),
-    .C(_028_),
-    .Y(head_data[2])
-  );
-  sky130_fd_sc_hd__a22oi_1 _131_ (
-    .A1(fifo_head[19]),
-    .A2(_008_),
-    .B1(_011_),
-    .B2(fifo_head[115]),
+  sky130_fd_sc_hd__a222oi_1 _111_ (
+    .A1(class_pop[2]),
+    .A2(fifo_head[37]),
+    .B1(fifo_head[53]),
+    .B2(class_pop[3]),
+    .C1(fifo_head[117]),
+    .C2(class_pop[7]),
     .Y(_029_)
   );
-  sky130_fd_sc_hd__a222oi_1 _132_ (
-    .A1(fifo_head[3]),
-    .A2(_002_),
-    .B1(_003_),
-    .B2(fifo_head[67]),
-    .C1(_009_),
-    .C2(fifo_head[83]),
+  sky130_fd_sc_hd__a222oi_1 _112_ (
+    .A1(class_pop[0]),
+    .A2(fifo_head[5]),
+    .B1(fifo_head[69]),
+    .B2(class_pop[4]),
+    .C1(fifo_head[85]),
+    .C2(class_pop[5]),
     .Y(_030_)
   );
-  sky130_fd_sc_hd__clkinv_1 _133_ (
+  sky130_fd_sc_hd__nand3_1 _113_ (
+    .A(_028_),
+    .B(_029_),
+    .C(_030_),
+    .Y(head_data[5])
+  );
+  sky130_fd_sc_hd__a22oi_1 _114_ (
+    .A1(class_pop[6]),
+    .A2(fifo_head[102]),
+    .B1(fifo_head[118]),
+    .B2(class_pop[7]),
+    .Y(_031_)
+  );
+  sky130_fd_sc_hd__a22oi_1 _115_ (
+    .A1(class_pop[0]),
+    .A2(fifo_head[6]),
+    .B1(fifo_head[86]),
+    .B2(class_pop[5]),
+    .Y(_032_)
+  );
+  sky130_fd_sc_hd__a22oi_1 _116_ (
+    .A1(class_pop[1]),
+    .A2(fifo_head[22]),
+    .B1(fifo_head[54]),
+    .B2(class_pop[3]),
+    .Y(_033_)
+  );
+  sky130_fd_sc_hd__a22oi_1 _117_ (
+    .A1(class_pop[2]),
+    .A2(fifo_head[38]),
+    .B1(fifo_head[70]),
+    .B2(class_pop[4]),
+    .Y(_034_)
+  );
+  sky130_fd_sc_hd__nand4_1 _118_ (
+    .A(_031_),
+    .B(_032_),
+    .C(_033_),
+    .D(_034_),
+    .Y(head_data[6])
+  );
+  sky130_fd_sc_hd__clkinv_1 _119_ (
     .A(fifo_empty[5]),
     .Y(class_nonempty[5])
   );
-  sky130_fd_sc_hd__a222oi_1 _134_ (
-    .A1(fifo_head[99]),
-    .A2(_005_),
-    .B1(_012_),
-    .B2(fifo_head[51]),
-    .C1(_006_),
-    .C2(fifo_head[35]),
-    .Y(_031_)
-  );
-  sky130_fd_sc_hd__nand3_1 _135_ (
-    .A(_029_),
-    .B(_030_),
-    .C(_031_),
-    .Y(head_data[3])
-  );
-  sky130_fd_sc_hd__a22oi_1 _136_ (
-    .A1(fifo_head[20]),
-    .A2(_008_),
-    .B1(_011_),
-    .B2(fifo_head[116]),
-    .Y(_032_)
-  );
-  sky130_fd_sc_hd__a222oi_1 _137_ (
-    .A1(fifo_head[4]),
-    .A2(_002_),
-    .B1(_003_),
-    .B2(fifo_head[68]),
-    .C1(_009_),
-    .C2(fifo_head[84]),
-    .Y(_033_)
-  );
-  sky130_fd_sc_hd__a222oi_1 _138_ (
-    .A1(fifo_head[100]),
-    .A2(_005_),
-    .B1(_012_),
-    .B2(fifo_head[52]),
-    .C1(_006_),
-    .C2(fifo_head[36]),
-    .Y(_034_)
-  );
-  sky130_fd_sc_hd__nand3_1 _139_ (
-    .A(_032_),
-    .B(_033_),
-    .C(_034_),
-    .Y(head_data[4])
-  );
-  sky130_fd_sc_hd__a22oi_1 _140_ (
-    .A1(fifo_head[21]),
-    .A2(_008_),
-    .B1(_009_),
-    .B2(fifo_head[85]),
+  sky130_fd_sc_hd__a22oi_1 _120_ (
+    .A1(class_pop[1]),
+    .A2(fifo_head[23]),
+    .B1(fifo_head[103]),
+    .B2(class_pop[6]),
     .Y(_035_)
   );
-  sky130_fd_sc_hd__a22oi_1 _141_ (
-    .A1(fifo_head[101]),
-    .A2(_005_),
-    .B1(_006_),
-    .B2(fifo_head[37]),
+  sky130_fd_sc_hd__a222oi_1 _121_ (
+    .A1(class_pop[2]),
+    .A2(fifo_head[39]),
+    .B1(fifo_head[55]),
+    .B2(class_pop[3]),
+    .C1(fifo_head[119]),
+    .C2(class_pop[7]),
     .Y(_036_)
   );
-  sky130_fd_sc_hd__a22oi_1 _142_ (
-    .A1(fifo_head[5]),
-    .A2(_002_),
-    .B1(_003_),
-    .B2(fifo_head[69]),
+  sky130_fd_sc_hd__a222oi_1 _122_ (
+    .A1(class_pop[0]),
+    .A2(fifo_head[7]),
+    .B1(fifo_head[71]),
+    .B2(class_pop[4]),
+    .C1(fifo_head[87]),
+    .C2(class_pop[5]),
     .Y(_037_)
   );
-  sky130_fd_sc_hd__a22oi_1 _143_ (
-    .A1(fifo_head[117]),
-    .A2(_011_),
-    .B1(_012_),
-    .B2(fifo_head[53]),
-    .Y(_038_)
-  );
-  sky130_fd_sc_hd__clkinv_1 _144_ (
-    .A(fifo_empty[6]),
-    .Y(class_nonempty[6])
-  );
-  sky130_fd_sc_hd__nand4_1 _145_ (
+  sky130_fd_sc_hd__nand3_1 _123_ (
     .A(_035_),
     .B(_036_),
     .C(_037_),
-    .D(_038_),
-    .Y(head_data[5])
-  );
-  sky130_fd_sc_hd__a22oi_1 _146_ (
-    .A1(fifo_head[22]),
-    .A2(_008_),
-    .B1(_011_),
-    .B2(fifo_head[118]),
-    .Y(_039_)
-  );
-  sky130_fd_sc_hd__a222oi_1 _147_ (
-    .A1(fifo_head[6]),
-    .A2(_002_),
-    .B1(_005_),
-    .B2(fifo_head[102]),
-    .C1(_009_),
-    .C2(fifo_head[86]),
-    .Y(_040_)
-  );
-  sky130_fd_sc_hd__a222oi_1 _148_ (
-    .A1(fifo_head[70]),
-    .A2(_003_),
-    .B1(_012_),
-    .B2(fifo_head[54]),
-    .C1(_006_),
-    .C2(fifo_head[38]),
-    .Y(_041_)
-  );
-  sky130_fd_sc_hd__nand3_1 _149_ (
-    .A(_039_),
-    .B(_040_),
-    .C(_041_),
-    .Y(head_data[6])
-  );
-  sky130_fd_sc_hd__a22oi_1 _150_ (
-    .A1(fifo_head[23]),
-    .A2(_008_),
-    .B1(_011_),
-    .B2(fifo_head[119]),
-    .Y(_042_)
-  );
-  sky130_fd_sc_hd__a222oi_1 _151_ (
-    .A1(fifo_head[7]),
-    .A2(_002_),
-    .B1(_003_),
-    .B2(fifo_head[71]),
-    .C1(_005_),
-    .C2(fifo_head[103]),
-    .Y(_043_)
-  );
-  sky130_fd_sc_hd__a222oi_1 _152_ (
-    .A1(fifo_head[39]),
-    .A2(_006_),
-    .B1(_009_),
-    .B2(fifo_head[87]),
-    .C1(_012_),
-    .C2(fifo_head[55]),
-    .Y(_044_)
-  );
-  sky130_fd_sc_hd__nand3_1 _153_ (
-    .A(_042_),
-    .B(_043_),
-    .C(_044_),
     .Y(head_data[7])
   );
-  sky130_fd_sc_hd__a22oi_1 _154_ (
-    .A1(fifo_head[72]),
-    .A2(_003_),
-    .B1(_011_),
-    .B2(fifo_head[120]),
+  sky130_fd_sc_hd__a22oi_1 _124_ (
+    .A1(class_pop[0]),
+    .A2(fifo_head[8]),
+    .B1(fifo_head[104]),
+    .B2(class_pop[6]),
+    .Y(_038_)
+  );
+  sky130_fd_sc_hd__a222oi_1 _125_ (
+    .A1(class_pop[2]),
+    .A2(fifo_head[40]),
+    .B1(fifo_head[56]),
+    .B2(class_pop[3]),
+    .C1(fifo_head[120]),
+    .C2(class_pop[7]),
+    .Y(_039_)
+  );
+  sky130_fd_sc_hd__a222oi_1 _126_ (
+    .A1(class_pop[1]),
+    .A2(fifo_head[24]),
+    .B1(fifo_head[72]),
+    .B2(class_pop[4]),
+    .C1(fifo_head[88]),
+    .C2(class_pop[5]),
+    .Y(_040_)
+  );
+  sky130_fd_sc_hd__nand3_1 _127_ (
+    .A(_038_),
+    .B(_039_),
+    .C(_040_),
+    .Y(head_data[8])
+  );
+  sky130_fd_sc_hd__a22oi_1 _128_ (
+    .A1(class_pop[6]),
+    .A2(fifo_head[105]),
+    .B1(fifo_head[121]),
+    .B2(class_pop[7]),
+    .Y(_041_)
+  );
+  sky130_fd_sc_hd__a22oi_1 _129_ (
+    .A1(class_pop[3]),
+    .A2(fifo_head[57]),
+    .B1(fifo_head[89]),
+    .B2(class_pop[5]),
+    .Y(_042_)
+  );
+  sky130_fd_sc_hd__clkinv_1 _130_ (
+    .A(fifo_empty[6]),
+    .Y(class_nonempty[6])
+  );
+  sky130_fd_sc_hd__a22oi_1 _131_ (
+    .A1(class_pop[1]),
+    .A2(fifo_head[25]),
+    .B1(fifo_head[41]),
+    .B2(class_pop[2]),
+    .Y(_043_)
+  );
+  sky130_fd_sc_hd__a22oi_1 _132_ (
+    .A1(class_pop[0]),
+    .A2(fifo_head[9]),
+    .B1(fifo_head[73]),
+    .B2(class_pop[4]),
+    .Y(_044_)
+  );
+  sky130_fd_sc_hd__nand4_1 _133_ (
+    .A(_041_),
+    .B(_042_),
+    .C(_043_),
+    .D(_044_),
+    .Y(head_data[9])
+  );
+  sky130_fd_sc_hd__a22oi_1 _134_ (
+    .A1(class_pop[0]),
+    .A2(fifo_head[10]),
+    .B1(fifo_head[106]),
+    .B2(class_pop[6]),
     .Y(_045_)
   );
-  sky130_fd_sc_hd__nor4_1 _155_ (
+  sky130_fd_sc_hd__a222oi_1 _135_ (
+    .A1(class_pop[2]),
+    .A2(fifo_head[42]),
+    .B1(fifo_head[58]),
+    .B2(class_pop[3]),
+    .C1(fifo_head[122]),
+    .C2(class_pop[7]),
+    .Y(_046_)
+  );
+  sky130_fd_sc_hd__a222oi_1 _136_ (
+    .A1(class_pop[1]),
+    .A2(fifo_head[26]),
+    .B1(fifo_head[74]),
+    .B2(class_pop[4]),
+    .C1(fifo_head[90]),
+    .C2(class_pop[5]),
+    .Y(_047_)
+  );
+  sky130_fd_sc_hd__nand3_1 _137_ (
+    .A(_045_),
+    .B(_046_),
+    .C(_047_),
+    .Y(head_data[10])
+  );
+  sky130_fd_sc_hd__a22oi_1 _138_ (
+    .A1(class_pop[6]),
+    .A2(fifo_head[107]),
+    .B1(fifo_head[123]),
+    .B2(class_pop[7]),
+    .Y(_048_)
+  );
+  sky130_fd_sc_hd__a22oi_1 _139_ (
+    .A1(class_pop[3]),
+    .A2(fifo_head[59]),
+    .B1(fifo_head[91]),
+    .B2(class_pop[5]),
+    .Y(_049_)
+  );
+  sky130_fd_sc_hd__a22oi_1 _140_ (
+    .A1(class_pop[1]),
+    .A2(fifo_head[27]),
+    .B1(fifo_head[43]),
+    .B2(class_pop[2]),
+    .Y(_050_)
+  );
+  sky130_fd_sc_hd__nor4_1 _141_ (
     .A(fifo_overflow[4]),
     .B(fifo_overflow[5]),
     .C(fifo_overflow[6]),
     .D(fifo_overflow[7]),
     .Y(_000_)
   );
-  sky130_fd_sc_hd__a222oi_1 _156_ (
-    .A1(fifo_head[8]),
-    .A2(_002_),
-    .B1(_008_),
-    .B2(fifo_head[24]),
-    .C1(_009_),
-    .C2(fifo_head[88]),
-    .Y(_046_)
-  );
-  sky130_fd_sc_hd__a222oi_1 _157_ (
-    .A1(fifo_head[104]),
-    .A2(_005_),
-    .B1(_012_),
-    .B2(fifo_head[56]),
-    .C1(_006_),
-    .C2(fifo_head[40]),
-    .Y(_047_)
-  );
-  sky130_fd_sc_hd__nand3_1 _158_ (
-    .A(_045_),
-    .B(_046_),
-    .C(_047_),
-    .Y(head_data[8])
-  );
-  sky130_fd_sc_hd__a22oi_1 _159_ (
-    .A1(fifo_head[9]),
-    .A2(_002_),
-    .B1(_009_),
-    .B2(fifo_head[89]),
-    .Y(_048_)
-  );
-  sky130_fd_sc_hd__a22oi_1 _160_ (
-    .A1(fifo_head[105]),
-    .A2(_005_),
-    .B1(_006_),
-    .B2(fifo_head[41]),
-    .Y(_049_)
-  );
-  sky130_fd_sc_hd__a22oi_1 _161_ (
-    .A1(fifo_head[73]),
-    .A2(_003_),
-    .B1(_008_),
-    .B2(fifo_head[25]),
-    .Y(_050_)
-  );
-  sky130_fd_sc_hd__a22oi_1 _162_ (
-    .A1(fifo_head[121]),
-    .A2(_011_),
-    .B1(_012_),
-    .B2(fifo_head[57]),
+  sky130_fd_sc_hd__a22oi_1 _142_ (
+    .A1(class_pop[0]),
+    .A2(fifo_head[11]),
+    .B1(fifo_head[75]),
+    .B2(class_pop[4]),
     .Y(_051_)
   );
-  sky130_fd_sc_hd__nand4_1 _163_ (
+  sky130_fd_sc_hd__nand4_1 _143_ (
     .A(_048_),
     .B(_049_),
     .C(_050_),
     .D(_051_),
-    .Y(head_data[9])
+    .Y(head_data[11])
   );
-  sky130_fd_sc_hd__a22oi_1 _164_ (
-    .A1(fifo_head[26]),
-    .A2(_008_),
-    .B1(_011_),
-    .B2(fifo_head[122]),
+  sky130_fd_sc_hd__a22oi_1 _144_ (
+    .A1(class_pop[2]),
+    .A2(fifo_head[44]),
+    .B1(fifo_head[108]),
+    .B2(class_pop[6]),
     .Y(_052_)
   );
-  sky130_fd_sc_hd__a222oi_1 _165_ (
-    .A1(fifo_head[10]),
-    .A2(_002_),
-    .B1(_005_),
-    .B2(fifo_head[106]),
-    .C1(_009_),
-    .C2(fifo_head[90]),
+  sky130_fd_sc_hd__a22oi_1 _145_ (
+    .A1(class_pop[1]),
+    .A2(fifo_head[28]),
+    .B1(fifo_head[92]),
+    .B2(class_pop[5]),
     .Y(_053_)
   );
-  sky130_fd_sc_hd__nor4_1 _166_ (
+  sky130_fd_sc_hd__a22oi_1 _146_ (
+    .A1(class_pop[3]),
+    .A2(fifo_head[60]),
+    .B1(fifo_head[124]),
+    .B2(class_pop[7]),
+    .Y(_054_)
+  );
+  sky130_fd_sc_hd__a22oi_1 _147_ (
+    .A1(class_pop[0]),
+    .A2(fifo_head[12]),
+    .B1(fifo_head[76]),
+    .B2(class_pop[4]),
+    .Y(_055_)
+  );
+  sky130_fd_sc_hd__nand4_1 _148_ (
+    .A(_052_),
+    .B(_053_),
+    .C(_054_),
+    .D(_055_),
+    .Y(head_data[12])
+  );
+  sky130_fd_sc_hd__a22oi_1 _149_ (
+    .A1(class_pop[6]),
+    .A2(fifo_head[109]),
+    .B1(fifo_head[125]),
+    .B2(class_pop[7]),
+    .Y(_056_)
+  );
+  sky130_fd_sc_hd__a22oi_1 _150_ (
+    .A1(class_pop[3]),
+    .A2(fifo_head[61]),
+    .B1(fifo_head[93]),
+    .B2(class_pop[5]),
+    .Y(_057_)
+  );
+  sky130_fd_sc_hd__a22oi_1 _151_ (
+    .A1(class_pop[1]),
+    .A2(fifo_head[29]),
+    .B1(fifo_head[45]),
+    .B2(class_pop[2]),
+    .Y(_058_)
+  );
+  sky130_fd_sc_hd__nor4_1 _152_ (
     .A(fifo_overflow[0]),
     .B(fifo_overflow[1]),
     .C(fifo_overflow[2]),
     .D(fifo_overflow[3]),
     .Y(_001_)
   );
-  sky130_fd_sc_hd__a222oi_1 _167_ (
-    .A1(fifo_head[74]),
-    .A2(_003_),
-    .B1(_012_),
-    .B2(fifo_head[58]),
-    .C1(_006_),
-    .C2(fifo_head[42]),
-    .Y(_054_)
-  );
-  sky130_fd_sc_hd__nand3_1 _168_ (
-    .A(_052_),
-    .B(_053_),
-    .C(_054_),
-    .Y(head_data[10])
-  );
-  sky130_fd_sc_hd__a22oi_1 _169_ (
-    .A1(fifo_head[27]),
-    .A2(_008_),
-    .B1(_011_),
-    .B2(fifo_head[123]),
-    .Y(_055_)
-  );
-  sky130_fd_sc_hd__a222oi_1 _170_ (
-    .A1(fifo_head[11]),
-    .A2(_002_),
-    .B1(_003_),
-    .B2(fifo_head[75]),
-    .C1(_009_),
-    .C2(fifo_head[91]),
-    .Y(_056_)
-  );
-  sky130_fd_sc_hd__a222oi_1 _171_ (
-    .A1(fifo_head[107]),
-    .A2(_005_),
-    .B1(_012_),
-    .B2(fifo_head[59]),
-    .C1(_006_),
-    .C2(fifo_head[43]),
-    .Y(_057_)
-  );
-  sky130_fd_sc_hd__nand3_1 _172_ (
-    .A(_055_),
-    .B(_056_),
-    .C(_057_),
-    .Y(head_data[11])
-  );
-  sky130_fd_sc_hd__a22oi_1 _173_ (
-    .A1(fifo_head[108]),
-    .A2(_005_),
-    .B1(_008_),
-    .B2(fifo_head[28]),
-    .Y(_058_)
-  );
-  sky130_fd_sc_hd__a222oi_1 _174_ (
-    .A1(fifo_head[12]),
-    .A2(_002_),
-    .B1(_003_),
-    .B2(fifo_head[76]),
-    .C1(_009_),
-    .C2(fifo_head[92]),
+  sky130_fd_sc_hd__a22oi_1 _153_ (
+    .A1(class_pop[0]),
+    .A2(fifo_head[13]),
+    .B1(fifo_head[77]),
+    .B2(class_pop[4]),
     .Y(_059_)
   );
-  sky130_fd_sc_hd__a222oi_1 _175_ (
-    .A1(fifo_head[44]),
-    .A2(_006_),
-    .B1(_011_),
-    .B2(fifo_head[124]),
-    .C1(_012_),
-    .C2(fifo_head[60]),
+  sky130_fd_sc_hd__nand4_1 _154_ (
+    .A(_056_),
+    .B(_057_),
+    .C(_058_),
+    .D(_059_),
+    .Y(head_data[13])
+  );
+  sky130_fd_sc_hd__a22oi_1 _155_ (
+    .A1(class_pop[0]),
+    .A2(fifo_head[14]),
+    .B1(fifo_head[110]),
+    .B2(class_pop[6]),
     .Y(_060_)
   );
-  sky130_fd_sc_hd__nand3_1 _176_ (
-    .A(_058_),
-    .B(_059_),
-    .C(_060_),
-    .Y(head_data[12])
+  sky130_fd_sc_hd__a222oi_1 _156_ (
+    .A1(class_pop[2]),
+    .A2(fifo_head[46]),
+    .B1(fifo_head[62]),
+    .B2(class_pop[3]),
+    .C1(fifo_head[126]),
+    .C2(class_pop[7]),
+    .Y(_061_)
+  );
+  sky130_fd_sc_hd__a222oi_1 _157_ (
+    .A1(class_pop[1]),
+    .A2(fifo_head[30]),
+    .B1(fifo_head[78]),
+    .B2(class_pop[4]),
+    .C1(fifo_head[94]),
+    .C2(class_pop[5]),
+    .Y(_062_)
+  );
+  sky130_fd_sc_hd__nand3_1 _158_ (
+    .A(_060_),
+    .B(_061_),
+    .C(_062_),
+    .Y(head_data[14])
   );
   \$paramod$e4fbaa6937600f662862d1c95fb3bc72ae55411e\sync_fifo  \g_class[0].u_fifo  (
     .clk(clk),
     .empty(fifo_empty[0]),
     .overflow(fifo_overflow[0]),
     .rd_data(fifo_head[15:0]),
-    .rd_en(\g_class[0].fifo_rd_en ),
+    .rd_en(class_pop[0]),
     .rst_n(rst_n),
     .wr_data(in_data),
     .wr_en(\g_class[0].fifo_wr_en )
@@ -3345,7 +3254,7 @@ module egress_queues(drop, head_data, class_nonempty, class_sel, in_data, in_val
     .empty(fifo_empty[1]),
     .overflow(fifo_overflow[1]),
     .rd_data(fifo_head[31:16]),
-    .rd_en(\g_class[1].fifo_rd_en ),
+    .rd_en(class_pop[1]),
     .rst_n(rst_n),
     .wr_data(in_data),
     .wr_en(\g_class[1].fifo_wr_en )
@@ -3355,7 +3264,7 @@ module egress_queues(drop, head_data, class_nonempty, class_sel, in_data, in_val
     .empty(fifo_empty[2]),
     .overflow(fifo_overflow[2]),
     .rd_data(fifo_head[47:32]),
-    .rd_en(\g_class[2].fifo_rd_en ),
+    .rd_en(class_pop[2]),
     .rst_n(rst_n),
     .wr_data(in_data),
     .wr_en(\g_class[2].fifo_wr_en )
@@ -3365,7 +3274,7 @@ module egress_queues(drop, head_data, class_nonempty, class_sel, in_data, in_val
     .empty(fifo_empty[3]),
     .overflow(fifo_overflow[3]),
     .rd_data(fifo_head[63:48]),
-    .rd_en(\g_class[3].fifo_rd_en ),
+    .rd_en(class_pop[3]),
     .rst_n(rst_n),
     .wr_data(in_data),
     .wr_en(\g_class[3].fifo_wr_en )
@@ -3375,7 +3284,7 @@ module egress_queues(drop, head_data, class_nonempty, class_sel, in_data, in_val
     .empty(fifo_empty[4]),
     .overflow(fifo_overflow[4]),
     .rd_data(fifo_head[79:64]),
-    .rd_en(\g_class[4].fifo_rd_en ),
+    .rd_en(class_pop[4]),
     .rst_n(rst_n),
     .wr_data(in_data),
     .wr_en(\g_class[4].fifo_wr_en )
@@ -3385,7 +3294,7 @@ module egress_queues(drop, head_data, class_nonempty, class_sel, in_data, in_val
     .empty(fifo_empty[5]),
     .overflow(fifo_overflow[5]),
     .rd_data(fifo_head[95:80]),
-    .rd_en(\g_class[5].fifo_rd_en ),
+    .rd_en(class_pop[5]),
     .rst_n(rst_n),
     .wr_data(in_data),
     .wr_en(\g_class[5].fifo_wr_en )
@@ -3395,7 +3304,7 @@ module egress_queues(drop, head_data, class_nonempty, class_sel, in_data, in_val
     .empty(fifo_empty[6]),
     .overflow(fifo_overflow[6]),
     .rd_data(fifo_head[111:96]),
-    .rd_en(\g_class[6].fifo_rd_en ),
+    .rd_en(class_pop[6]),
     .rst_n(rst_n),
     .wr_data(in_data),
     .wr_en(\g_class[6].fifo_wr_en )
@@ -3405,7 +3314,7 @@ module egress_queues(drop, head_data, class_nonempty, class_sel, in_data, in_val
     .empty(fifo_empty[7]),
     .overflow(fifo_overflow[7]),
     .rd_data(fifo_head[127:112]),
-    .rd_en(\g_class[7].fifo_rd_en ),
+    .rd_en(class_pop[7]),
     .rst_n(rst_n),
     .wr_data(in_data),
     .wr_en(\g_class[7].fifo_wr_en )

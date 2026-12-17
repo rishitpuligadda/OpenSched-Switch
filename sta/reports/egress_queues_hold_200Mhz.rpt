@@ -11,13 +11,13 @@ Path Type: min
             0.000    0.000    0.000   clock clk (rise edge)
                      0.000    0.000   clock network delay (ideal)
             0.000    0.000    0.000 ^ g_class[0].u_fifo/_549_/CLK (sky130_fd_sc_hd__dfrtp_1)
-   0.005    0.044    0.198    0.198 ^ g_class[0].u_fifo/_549_/Q (sky130_fd_sc_hd__dfrtp_1)
+   0.005    0.045    0.198    0.198 ^ g_class[0].u_fifo/_549_/Q (sky130_fd_sc_hd__dfrtp_1)
                                       fifo_head[3] (net)
-            0.044    0.000    0.198 ^ g_class[0].u_fifo/_211_/A1 (sky130_fd_sc_hd__a221o_1)
-   0.002    0.025    0.073    0.271 ^ g_class[0].u_fifo/_211_/X (sky130_fd_sc_hd__a221o_1)
+            0.045    0.000    0.198 ^ g_class[0].u_fifo/_211_/A1 (sky130_fd_sc_hd__a221o_1)
+   0.002    0.025    0.073    0.272 ^ g_class[0].u_fifo/_211_/X (sky130_fd_sc_hd__a221o_1)
                                       g_class[0].u_fifo/_018_ (net)
-            0.025    0.000    0.271 ^ g_class[0].u_fifo/_549_/D (sky130_fd_sc_hd__dfrtp_1)
-                              0.271   data arrival time
+            0.025    0.000    0.272 ^ g_class[0].u_fifo/_549_/D (sky130_fd_sc_hd__dfrtp_1)
+                              0.272   data arrival time
 
             0.000    0.000    0.000   clock clk (rise edge)
                      0.000    0.000   clock network delay (ideal)
@@ -28,9 +28,9 @@ Path Type: min
                               0.230   data required time
 ---------------------------------------------------------------------------
                               0.230   data required time
-                             -0.271   data arrival time
+                             -0.272   data arrival time
 ---------------------------------------------------------------------------
-                              0.041   slack (MET)
+                              0.042   slack (MET)
 
 
 wns min 0.00
