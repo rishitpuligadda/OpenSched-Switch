@@ -13,6 +13,7 @@ module rr_arbiter #(
 	reg         found;
 
 	always @(*) begin
+		idx        = 0;
 		next_grant = {N{1'b0}};
 		found      = 1'b0;
 
