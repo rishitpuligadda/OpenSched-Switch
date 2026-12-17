@@ -37,9 +37,14 @@ module sync_fifo #(
         if (!rst_n) begin
             wr_ptr <= {ADDR_W{1'b0}};
         end else if (mem_wr) begin
-            memory[wr_ptr] <= wr_data;
             wr_ptr         <= wr_ptr + {{(ADDR_W-1){1'b0}}, 1'b1};
         end
+    end
+
+    always @(posedge clk) begin
+	if (do_write) begin
+		memory[wr_ptr] <= wr_data;
+	end
     end
 
     always @(posedge clk or negedge rst_n) begin
