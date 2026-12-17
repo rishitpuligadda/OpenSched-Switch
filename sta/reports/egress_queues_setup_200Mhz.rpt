@@ -1,0 +1,100 @@
+==================== [SS: 100C, 1.60V] Worst-Case Setup ====================
+Startpoint: class_sel[0] (input port clocked by clk)
+Endpoint: g_class[1].u_fifo/_554_
+          (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+     Cap     Slew    Delay     Time   Description
+---------------------------------------------------------------------------
+            0.000    0.000    0.000   clock clk (rise edge)
+                     0.000    0.000   clock network delay (ideal)
+                     0.800    0.800 ^ input external delay
+   0.080    0.614    0.438    1.238 ^ class_sel[0] (in)
+                                      class_sel[0] (net)
+            0.614    0.000    1.238 ^ _086_/C_N (sky130_fd_sc_hd__nor3b_4)
+   0.011    0.324    0.604    1.842 ^ _086_/Y (sky130_fd_sc_hd__nor3b_4)
+                                      _008_ (net)
+            0.324    0.000    1.842 ^ _099_/A (sky130_fd_sc_hd__and2_0)
+   0.006    0.186    0.383    2.224 ^ _099_/X (sky130_fd_sc_hd__and2_0)
+                                      g_class[1].fifo_rd_en (net)
+            0.186    0.000    2.224 ^ g_class[1].u_fifo/_209_/A (sky130_fd_sc_hd__lpflow_isobufsrc_1)
+   0.015    0.503    0.535    2.759 ^ g_class[1].u_fifo/_209_/X (sky130_fd_sc_hd__lpflow_isobufsrc_1)
+                                      g_class[1].u_fifo/_044_ (net)
+            0.503    0.000    2.759 ^ g_class[1].u_fifo/_220_/A (sky130_fd_sc_hd__lpflow_isobufsrc_1)
+   0.016    0.532    0.657    3.417 ^ g_class[1].u_fifo/_220_/X (sky130_fd_sc_hd__lpflow_isobufsrc_1)
+                                      g_class[1].u_fifo/_045_ (net)
+            0.532    0.000    3.417 ^ g_class[1].u_fifo/_320_/B1 (sky130_fd_sc_hd__a21oi_2)
+   0.014    0.219    0.246    3.663 v g_class[1].u_fifo/_320_/Y (sky130_fd_sc_hd__a21oi_2)
+                                      g_class[1].u_fifo/_053_ (net)
+            0.219    0.000    3.663 v g_class[1].u_fifo/_259_/A1 (sky130_fd_sc_hd__a221o_1)
+   0.002    0.084    0.617    4.280 v g_class[1].u_fifo/_259_/X (sky130_fd_sc_hd__a221o_1)
+                                      g_class[1].u_fifo/_013_ (net)
+            0.084    0.000    4.280 v g_class[1].u_fifo/_554_/D (sky130_fd_sc_hd__dfrtp_1)
+                              4.280   data arrival time
+
+            0.000    5.000    5.000   clock clk (rise edge)
+                     0.000    5.000   clock network delay (ideal)
+                    -0.250    4.750   clock uncertainty
+                     0.000    4.750   clock reconvergence pessimism
+                              4.750 ^ g_class[1].u_fifo/_554_/CLK (sky130_fd_sc_hd__dfrtp_1)
+                    -0.301    4.449   library setup time
+                              4.449   data required time
+---------------------------------------------------------------------------
+                              4.449   data required time
+                             -4.280   data arrival time
+---------------------------------------------------------------------------
+                              0.169   slack (MET)
+
+
+wns max 0.00
+tns max 0.00
+
+==================== [TT: 25C, 1.80V] Nominal Setup =======================
+Startpoint: in_data[2] (input port clocked by clk)
+Endpoint: g_class[0].u_fifo/_524_
+          (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+     Cap     Slew    Delay     Time   Description
+---------------------------------------------------------------------------
+            0.000    0.000    0.000   clock clk (rise edge)
+                     0.000    0.000   clock network delay (ideal)
+                     0.800    0.800 v input external delay
+   0.023    0.067    0.058    0.858 v in_data[2] (in)
+                                      in_data[2] (net)
+            0.067    0.000    0.858 v _094_/A_N (sky130_fd_sc_hd__nand2b_4)
+   0.033    0.089    0.194    1.052 v _094_/Y (sky130_fd_sc_hd__nand2b_4)
+                                      _014_ (net)
+            0.089    0.000    1.052 v _095_/C (sky130_fd_sc_hd__nor3_4)
+   0.016    0.228    0.199    1.250 ^ _095_/Y (sky130_fd_sc_hd__nor3_4)
+                                      g_class[0].fifo_wr_en (net)
+            0.228    0.000    1.250 ^ g_class[0].u_fifo/_275_/A (sky130_fd_sc_hd__lpflow_isobufsrc_1)
+   0.032    0.602    0.541    1.791 ^ g_class[0].u_fifo/_275_/X (sky130_fd_sc_hd__lpflow_isobufsrc_1)
+                                      g_class[0].u_fifo/_050_ (net)
+            0.602    0.000    1.791 ^ g_class[0].u_fifo/_360_/C (sky130_fd_sc_hd__nand3_4)
+   0.036    0.243    0.216    2.007 v g_class[0].u_fifo/_360_/Y (sky130_fd_sc_hd__nand3_4)
+                                      g_class[0].u_fifo/_073_ (net)
+            0.243    0.000    2.007 v clone15/SLEEP (sky130_fd_sc_hd__lpflow_isobufsrc_1)
+   0.027    0.516    0.491    2.498 ^ clone15/X (sky130_fd_sc_hd__lpflow_isobufsrc_1)
+                                      net15 (net)
+            0.516    0.000    2.498 ^ g_class[0].u_fifo/_524_/DE (sky130_fd_sc_hd__edfxtp_1)
+                              2.498   data arrival time
+
+            0.000    5.000    5.000   clock clk (rise edge)
+                     0.000    5.000   clock network delay (ideal)
+                    -0.250    4.750   clock uncertainty
+                     0.000    4.750   clock reconvergence pessimism
+                              4.750 ^ g_class[0].u_fifo/_524_/CLK (sky130_fd_sc_hd__edfxtp_1)
+                    -0.373    4.377   library setup time
+                              4.377   data required time
+---------------------------------------------------------------------------
+                              4.377   data required time
+                             -2.498   data arrival time
+---------------------------------------------------------------------------
+                              1.879   slack (MET)
+
+
+wns max 0.00
+tns max 0.00
