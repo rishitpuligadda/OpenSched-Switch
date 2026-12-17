@@ -157,14 +157,6 @@ module tb_switch_top;
 		reg     exp_ovf;
 		reg [WIDTH-1:0] got;
 		begin
-			for (i = 0; i < N; i = i + 1) begin
-				d       = tdst[i];
-				exp_ovf = in_valid[i] && (qc[i*N + d] == DEPTH);
-				tovf[i] = exp_ovf;
-				if (overflow[i] !== exp_ovf) report("overflow mismatch", i);
-				if (exp_ovf) cov_ovf = cov_ovf + 1;
-			end
-
 			nvalid = 0;
 			for (j = 0; j < N; j = j + 1) begin
 				if (^out_valid[j] === 1'bx) report("out_valid is X", j);
@@ -188,6 +180,14 @@ module tb_switch_top;
 			end
 			if (nvalid > max_out) max_out = nvalid;
 			if (nvalid == N)      cov_all_out = cov_all_out + 1;
+
+			for (i = 0; i < N; i = i + 1) begin
+				d       = tdst[i];
+				exp_ovf = in_valid[i] && (qc[i*N + d] == DEPTH);
+				tovf[i] = exp_ovf;
+				if (overflow[i] !== exp_ovf) report("overflow mismatch", i);
+				if (exp_ovf) cov_ovf = cov_ovf + 1;
+			end
 
 			for (i = 0; i < N; i = i + 1) begin
 				if (in_valid[i]) begin
