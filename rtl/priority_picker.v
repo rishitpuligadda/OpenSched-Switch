@@ -7,7 +7,7 @@ module priority_picker # (
 );
 	localparam [CLASSES-1:0] ONE = {{(CLASSES-1){1'b0}}, 1'b1};
 	generate
-		if (LSB_HIGH) begin 
+		if (LSB_HIGH) begin : g_lsb
 			integer i;
 			always @(*) begin
 				class_pop = {CLASSES{1'b0}};
@@ -18,7 +18,7 @@ module priority_picker # (
 				end
 			end
 		end
-		else begin
+		else begin : g_msb
 			integer i;
 			always @(*) begin
 				class_pop = {CLASSES{1'b0}};
