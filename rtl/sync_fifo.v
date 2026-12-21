@@ -15,15 +15,18 @@ module sync_fifo #(
 );
     localparam ADDR_W = $clog2(DEPTH);
     localparam CNT_W  = ADDR_W + 1;
-    localparam [CNT_W-1:0] MAX_COUNT = DEPTH;
-    localparam [CNT_W-1:0] ONE       = {{ADDR_W{1'b0}}, 1'b1};
-    localparam [CNT_W-1:0] ZERO      = {CNT_W{1'b0}};
+    localparam [CNT_W-1:0] MAX_COUNT   = DEPTH;
+    localparam [CNT_W-1:0] ONE         = {{ADDR_W{1'b0}}, 1'b1};
+    localparam [CNT_W-1:0] ALMOST_FULL = MAX_COUNT - ONE;
+    localparam [CNT_W-1:0] ZERO        = {CNT_W{1'b0}};
 
     reg  [WIDTH-1:0]  memory [DEPTH-1:0];
     reg  [ADDR_W-1:0] rd_ptr, wr_ptr;
     wire              do_write, do_read;
     wire [CNT_W-1:0]  count_next;
     wire              bypass, mem_wr, mem_rd;
+    wire              is_one, is_almost_full;
+    wire              empty_next, full_next;
 
     always @(posedge clk or negedge rst_n) begin
         if (!rst_n) begin
@@ -37,14 +40,14 @@ module sync_fifo #(
         if (!rst_n) begin
             wr_ptr <= {ADDR_W{1'b0}};
         end else if (mem_wr) begin
-            wr_ptr         <= wr_ptr + {{(ADDR_W-1){1'b0}}, 1'b1};
+            wr_ptr <= wr_ptr + {{(ADDR_W-1){1'b0}}, 1'b1};
         end
     end
 
     always @(posedge clk) begin
-	if (do_write) begin
-		memory[wr_ptr] <= wr_data;
-	end
+        if (do_write) begin
+            memory[wr_ptr] <= wr_data;
+        end
     end
 
     always @(posedge clk or negedge rst_n) begin
@@ -53,8 +56,8 @@ module sync_fifo #(
             full  <= 1'b0;
             count <= ZERO;
         end else begin
-            empty <= (count_next == ZERO);
-            full  <= (count_next == MAX_COUNT);
+            empty <= empty_next;
+            full  <= full_next;
             count <= count_next;
         end
     end
@@ -69,11 +72,16 @@ module sync_fifo #(
         end
     end
 
-    assign do_write   = wr_en && !full;
-    assign do_read    = rd_en && !empty;
-    assign bypass     = do_write && (empty || ((count == ONE) && do_read));
-    assign mem_wr     = do_write && !bypass;
-    assign mem_rd     = do_read  && (count > ONE);
-    assign count_next = count + {{ADDR_W{1'b0}}, do_write} - {{ADDR_W{1'b0}}, do_read};
-    assign overflow   = full & wr_en;
+    assign do_write       = wr_en && !full;
+    assign do_read        = rd_en && !empty;
+    assign is_one         = (count == ONE);
+    assign is_almost_full = (count == ALMOST_FULL);
+    assign bypass         = do_write && (empty || (is_one && do_read));
+    assign mem_wr         = do_write && !bypass;
+    assign mem_rd         = do_read  && !is_one;
+    assign empty_next     = (empty || (is_one && do_read)) && !do_write;
+    assign full_next      = (full  || (is_almost_full && do_write)) && !do_read;
+    assign count_next     = count + {{ADDR_W{1'b0}}, do_write} - {{ADDR_W{1'b0}}, do_read};
+    assign overflow       = full & wr_en;
 endmodule
+
