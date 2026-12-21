@@ -1,0 +1,38 @@
+==================== [FF: -40C, 1.95V] Worst-Case Hold ====================
+Startpoint: _5015_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: _5015_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+     Cap     Slew    Delay     Time   Description
+---------------------------------------------------------------------------
+            0.000    0.000    0.000   clock clk (rise edge)
+                     0.000    0.000   clock network delay (ideal)
+            0.000    0.000    0.000 ^ _5015_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.005    0.044    0.198    0.198 ^ _5015_/Q (sky130_fd_sc_hd__dfrtp_1)
+                                      ques.fifo_head[115] (net)
+            0.044    0.000    0.198 ^ _3801_/A (sky130_fd_sc_hd__nand2_1)
+   0.002    0.021    0.025    0.222 v _3801_/Y (sky130_fd_sc_hd__nand2_1)
+                                      _1066_ (net)
+            0.021    0.000    0.222 v _3808_/A (sky130_fd_sc_hd__nand2_1)
+   0.002    0.023    0.030    0.252 ^ _3808_/Y (sky130_fd_sc_hd__nand2_1)
+                                      _0114_ (net)
+            0.023    0.000    0.252 ^ _5015_/D (sky130_fd_sc_hd__dfrtp_1)
+                              0.252   data arrival time
+
+            0.000    0.000    0.000   clock clk (rise edge)
+                     0.000    0.000   clock network delay (ideal)
+                     0.250    0.250   clock uncertainty
+                     0.000    0.250   clock reconvergence pessimism
+                              0.250 ^ _5015_/CLK (sky130_fd_sc_hd__dfrtp_1)
+                    -0.020    0.230   library hold time
+                              0.230   data required time
+---------------------------------------------------------------------------
+                              0.230   data required time
+                             -0.252   data arrival time
+---------------------------------------------------------------------------
+                              0.022   slack (MET)
+
+
+wns min 0.00
+tns min 0.00

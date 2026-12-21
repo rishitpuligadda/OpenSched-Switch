@@ -1,0 +1,13 @@
+read_verilog ../../rtl/sync_fifo.v ../../rtl/egress_top.v ../../rtl/egress_queues.v ../../rtl/priority_picker.v
+hierarchy -check -top egress_top
+
+flatten
+proc; opt; fsm; opt; memory; opt
+techmap; opt -full
+
+dfflibmap -liberty /foss/designs/libs/sky130_ss.lib
+abc -D 1000 -constr abc.constr -dont_use *_0 -dont_use *lpflow* -liberty /foss/designs/libs/sky130_ss.lib
+
+clean -purge
+stat -liberty /foss/designs/libs/sky130_ss.lib
+write_verilog -noattr ../netlist/synth_egress_top.v
