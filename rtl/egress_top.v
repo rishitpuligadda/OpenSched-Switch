@@ -5,6 +5,7 @@ module egress_top #(
 	parameter LSB_HIGH = 1
 )(
 	output             drop,
+    output             out_valid,
 	output [WIDTH-1:0] head_data,
 	input  [WIDTH-1:0] in_data,
 	input              in_valid,
@@ -34,4 +35,5 @@ module egress_top #(
 		.class_pop(picked)
 	);
 	assign class_pop = {CLASSES{out_ready}} & picked;
+    assign out_valid = |class_nonempty;
 endmodule
