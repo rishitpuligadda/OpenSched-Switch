@@ -1,4 +1,4 @@
-read_verilog ../../rtl/switch_top.v  ../../rtl/crossbar.v ../../rtl/islip_sched.v ../../rtl/rr_arbiter.v ../../rtl/sync_fifo.v  ../../rtl/voq_stage.v
+read_verilog ../../rtl/switch_top.v  ../../rtl/crossbar.v ../../rtl/islip_sched.v ../../rtl/rr_arbiter.v ../../rtl/sync_fifo.v  ../../rtl/voq_stage.v ../../rtl/egress_top.v ../../rtl/egress_queues.v ../../rtl/priority_picker.v
 hierarchy -check -top switch_top
 
 flatten

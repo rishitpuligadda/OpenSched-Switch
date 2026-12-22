@@ -1,365 +1,289 @@
 module tb_switch_top;
+	parameter N            = 4;
+	parameter WIDTH        = 32;
+	parameter DEPTH        = 8;
+	parameter CLASSES      = 8;
+	parameter LSB_HIGH     = 1;
+	parameter EGRESS_DEPTH = 8;
+	parameter CYCLES       = 60000;
+	parameter SEED         = 1;
 
-	parameter N      = 4;
-	parameter WIDTH  = 16;
-	parameter DEPTH  = 8;
-	parameter CYCLES = 60000;
-	parameter SEED   = 5;
+	localparam AW   = $clog2(N);
+	localparam CW   = $clog2(CLASSES);
+	localparam SEQW = WIDTH - CW - 2*AW;
+	localparam NF   = N * N * CLASSES;
 
-	localparam AW = $clog2(N);
-	localparam QD = 2 * DEPTH;
-
-	reg                clk;
-	reg                rst_n;
-	reg  [N-1:0]       in_valid;
-	reg  [N*AW-1:0]    in_dst;
-	reg  [N*WIDTH-1:0] in_data;
-	wire [N-1:0]       overflow;
-	wire [N-1:0]       out_valid;
-	wire [N*WIDTH-1:0] out_data;
+	reg                  clk;
+	reg                  rst_n;
+	reg  [N-1:0]         in_valid;
+	reg  [N*AW-1:0]      in_dst;
+	reg  [N*WIDTH-1:0]   in_data;
+	reg  [N-1:0]         out_ready;
+	wire [N-1:0]         overflow;
+	wire [N-1:0]         out_valid;
+	wire [N*WIDTH-1:0]   out_data;
+	wire [N-1:0]         drop;
+	wire [N*CLASSES-1:0] ne;
 
 	switch_top #(
-		.N     (N),
-		.WIDTH (WIDTH),
-		.DEPTH (DEPTH)
+		.N            (N),
+		.WIDTH        (WIDTH),
+		.DEPTH        (DEPTH),
+		.CLASSES      (CLASSES),
+		.LSB_HIGH     (LSB_HIGH),
+		.EGRESS_DEPTH (EGRESS_DEPTH)
 	) dut (
 		.clk       (clk),
 		.rst_n     (rst_n),
 		.in_valid  (in_valid),
 		.in_dst    (in_dst),
 		.in_data   (in_data),
+		.out_ready (out_ready),
 		.overflow  (overflow),
 		.out_valid (out_valid),
-		.out_data  (out_data)
+		.out_data  (out_data),
+		.drop      (drop)
 	);
+
+	genvar g;
+	generate
+		for (g = 0; g < N; g = g + 1) begin : g_ne
+			assign ne[g*CLASSES +: CLASSES] = dut.egress_out[g].u_egress.class_nonempty;
+		end
+	endgenerate
 
 	always #5 clk = ~clk;
 
-	reg [WIDTH-1:0] expq       [0:N*N*QD-1];
-	integer         qh         [0:N*N-1];
-	integer         qc         [0:N*N-1];
-	integer         seqc       [0:N*N-1];
-	integer         pair_count [0:N*N-1];
-	integer         burst_dst  [0:N-1];
-	integer         burst_left [0:N-1];
-	integer         tdst       [0:N-1];
-	reg [WIDTH-1:0] tcell      [0:N-1];
-	reg             tovf       [0:N-1];
-
-	integer errors;
-	integer cycle;
+	integer flowseq  [0:NF-1];
+	integer lastseq  [0:NF-1];
 	integer seed;
-	integer p_load;
-	integer p_hot;
-	integer mode;
-	integer hot;
-	integer injected;
-	integer accepted;
-	integer dropped;
-	integer delivered;
-	integer flushed;
-	integer cov_ovf;
-	integer cov_all_out;
-	integer cov_reset;
-	integer max_out;
-	integer sat_start;
-	integer sat_end;
-	integer sat_cycles;
+	integer cycle;
+	integer errors;
+	integer accepted, ovf, egdrop, delivered;
+	integer cov_stall, cov_prio, cov_egdrop, cov_ovf, cov_multi;
+	integer dstmode, clsmode, p_valid, p_ready;
+	integer i, j, k, f, sel, nset;
+	integer ph;
+	reg [31:0] r;
+	reg [WIDTH-1:0] cw;
+	reg [CW-1:0]    ccls;
+	reg [AW-1:0]    csrc, cdst;
+	integer         cseq;
+	reg [CLASSES-1:0] nev;
+	reg exp_valid;
+	reg [AW-1:0] d;
+	reg [CW-1:0] c;
 
-	function integer rnd(input integer m);
+	function integer rnd;
+		input integer m;
+		reg [31:0] x;
 		begin
-			rnd = ($random(seed) & 32'h7fffffff) % m;
+			x = $random(seed);
+			rnd = x % m;
 		end
 	endfunction
 
-	task report(input [8*40-1:0] what, input integer who);
+	task report;
+		input [255:0] what;
+		input integer who;
 		begin
 			errors = errors + 1;
-			if (errors <= 20)
-				$display("FAIL cycle %0d: %0s (port %0d) | in_valid=%b overflow=%b out_valid=%b",
-					cycle, what, who, in_valid, overflow, out_valid);
+			if (errors <= 15)
+				$display("FAIL cycle %0d: %0s (port %0d) | out_valid=%b out_ready=%b", cycle, what, who, out_valid, out_ready);
 		end
 	endtask
-
-	task clear_model;
-		integer p;
-		begin
-			for (p = 0; p < N*N; p = p + 1) begin
-				qh[p] = 0;
-				qc[p] = 0;
-			end
-		end
-	endtask
-
-	function integer total_inflight(input integer dummy);
-		integer p;
-		begin
-			total_inflight = 0;
-			for (p = 0; p < N*N; p = p + 1)
-				total_inflight = total_inflight + qc[p];
-		end
-	endfunction
 
 	task drive;
-		integer i;
-		integer d;
-		integer cw;
 		begin
 			for (i = 0; i < N; i = i + 1) begin
-				d = rnd(N);
-				case (mode)
-					1: begin
-						if (rnd(100) < p_hot) d = hot;
-					end
-					2: begin
-						d = (i + hot) % N;
-					end
-					3: begin
-						if (burst_left[i] == 0) begin
-							burst_dst[i]  = rnd(N);
-							burst_left[i] = 1 + rnd(16);
-						end
-						d             = burst_dst[i];
-						burst_left[i] = burst_left[i] - 1;
-					end
-					default: begin
-					end
+				in_valid[i] = (rnd(100) < p_valid);
+				case (dstmode)
+					0: d = rnd(N);
+					1: d = 0;
+					2: d = (i + 1) % N;
+					default: d = (rnd(4) == 0) ? rnd(N) : N - 1;
 				endcase
-				tdst[i] = d;
-				cw      = (seqc[i*N + d] << AW) | i;
-				if (rnd(100) < p_load) begin
-					in_valid[i]       = 1'b1;
-					seqc[i*N + d]     = seqc[i*N + d] + 1;
-					tcell[i]          = cw[WIDTH-1:0];
-					in_dst[i*AW +: AW]    = d[AW-1:0];
-					in_data[i*WIDTH +: WIDTH] = cw[WIDTH-1:0];
+				case (clsmode)
+					0: c = rnd(CLASSES);
+					1: c = (rnd(10) == 0) ? 0 : CLASSES - 1;
+					default: c = rnd(2);
+				endcase
+				f = (i * N + d) * CLASSES + c;
+				cw = {WIDTH{1'b0}};
+				cw[CW-1:0]              = c;
+				cw[CW +: AW]            = i;
+				cw[CW+AW +: AW]         = d;
+				cw[CW+2*AW +: SEQW]     = flowseq[f];
+				if (in_valid[i]) flowseq[f] = flowseq[f] + 1;
+				in_dst[i*AW +: AW]        = d;
+				in_data[i*WIDTH +: WIDTH] = cw;
+			end
+			for (j = 0; j < N; j = j + 1)
+				out_ready[j] = (rnd(100) < p_ready);
+		end
+	endtask
+
+	task check;
+		begin
+			for (i = 0; i < N; i = i + 1)
+				if (in_valid[i]) begin
+					if (overflow[i]) begin
+						ovf = ovf + 1;
+						cov_ovf = cov_ovf + 1;
+					end
+					else accepted = accepted + 1;
+				end
+			for (j = 0; j < N; j = j + 1) begin
+				nev = ne[j*CLASSES +: CLASSES];
+				nset = 0;
+				sel  = -1;
+				for (k = 0; k < CLASSES; k = k + 1)
+					if (nev[k]) begin
+						nset = nset + 1;
+						if (LSB_HIGH) begin
+							if (sel < 0) sel = k;
+						end
+						else sel = k;
+					end
+				if (nset > 1) cov_multi = cov_multi + 1;
+				exp_valid = out_ready[j] && (nset > 0);
+				if (out_valid[j] !== exp_valid) report("out_valid mismatch", j);
+				if (out_ready[j] === 1'b0 && nset > 0) cov_stall = cov_stall + 1;
+				if (drop[j] === 1'b1) begin
+					egdrop = egdrop + 1;
+					cov_egdrop = cov_egdrop + 1;
+				end
+				cw = out_data[j*WIDTH +: WIDTH];
+				if (!exp_valid) begin
+					if (out_data[j*WIDTH +: WIDTH] !== {WIDTH{1'b0}}) report("out_data not 0 when no cell leaves", j);
 				end
 				else begin
-					in_valid[i] = 1'b0;
-					cw          = $random(seed);
-					d           = rnd(N);
-					tdst[i]     = d;
-					in_dst[i*AW +: AW]    = d[AW-1:0];
-					in_data[i*WIDTH +: WIDTH] = cw[WIDTH-1:0];
-				end
-			end
-		end
-	endtask
-
-	task check_cycle;
-		integer i;
-		integer j;
-		integer d;
-		integer pair;
-		integer src;
-		integer nvalid;
-		integer tail;
-		reg     exp_ovf;
-		reg [WIDTH-1:0] got;
-		begin
-			nvalid = 0;
-			for (j = 0; j < N; j = j + 1) begin
-				if (^out_valid[j] === 1'bx) report("out_valid is X", j);
-				if (out_valid[j] === 1'b1) begin
-					nvalid = nvalid + 1;
-					got    = out_data[j*WIDTH +: WIDTH];
-					src    = got[AW-1:0];
-					pair   = src*N + j;
-					if (qc[pair] == 0) begin
-						report("unexpected cell at output", j);
-					end
+					ccls = cw[CW-1:0];
+					csrc = cw[CW +: AW];
+					cdst = cw[CW+AW +: AW];
+					cseq = cw[CW+2*AW +: SEQW];
+					if (ccls !== sel) report("wrong class left first (priority violated)", j);
+					else if (nset > 1) cov_prio = cov_prio + 1;
+					if (cdst !== j) report("cell came out of the wrong output port", j);
 					else begin
-						if (got !== expq[pair*QD + qh[pair]])
-							report("wrong or out-of-order cell", j);
-						qh[pair]         = (qh[pair] + 1) % QD;
-						qc[pair]         = qc[pair] - 1;
-						delivered        = delivered + 1;
-						pair_count[pair] = pair_count[pair] + 1;
-					end
-				end
-			end
-			if (nvalid > max_out) max_out = nvalid;
-			if (nvalid == N)      cov_all_out = cov_all_out + 1;
-
-			for (i = 0; i < N; i = i + 1) begin
-				d       = tdst[i];
-				exp_ovf = in_valid[i] && (qc[i*N + d] == DEPTH);
-				tovf[i] = exp_ovf;
-				if (overflow[i] !== exp_ovf) report("overflow mismatch", i);
-				if (exp_ovf) cov_ovf = cov_ovf + 1;
-			end
-
-			for (i = 0; i < N; i = i + 1) begin
-				if (in_valid[i]) begin
-					injected = injected + 1;
-					d        = tdst[i];
-					pair     = i*N + d;
-					if (!tovf[i]) begin
-						tail               = (qh[pair] + qc[pair]) % QD;
-						expq[pair*QD + tail] = tcell[i];
-						qc[pair]           = qc[pair] + 1;
-						accepted           = accepted + 1;
-					end
-					else begin
-						dropped = dropped + 1;
+						f = (csrc * N + cdst) * CLASSES + ccls;
+						if (cseq <= lastseq[f]) report("cell reordered or duplicated within its flow", j);
+						if (cseq >= flowseq[f]) report("cell was never injected", j);
+						lastseq[f] = cseq;
+						delivered = delivered + 1;
 					end
 				end
 			end
 		end
 	endtask
 
-	task run_cycle;
+	task run_cycles;
+		input integer n;
+		integer t;
 		begin
-			@(negedge clk);
-			drive;
-			#1;
-			check_cycle;
-			cycle = cycle + 1;
-		end
-	endtask
-
-	task phase(input integer n, input integer load, input integer m, input integer ph);
-		integer k;
-		integer b;
-		begin
-			p_load = load;
-			mode   = m;
-			p_hot  = ph;
-			hot    = rnd(N);
-			for (b = 0; b < N; b = b + 1) burst_left[b] = 0;
-			for (k = 0; k < n; k = k + 1) run_cycle;
-		end
-	endtask
-
-	task reset_test;
-		begin
-			@(negedge clk);
-			in_valid = {N{1'b0}};
-			#2;
-			rst_n = 1'b0;
-			#1;
-			flushed   = flushed + total_inflight(0);
-			clear_model;
-			cov_reset = cov_reset + 1;
-			if (out_valid !== {N{1'b0}}) report("out_valid not 0 in reset", 0);
-			if (overflow !== {N{1'b0}})  report("overflow not 0 in reset", 0);
-			#6;
-			@(negedge clk);
-			rst_n = 1'b1;
+			for (t = 0; t < n; t = t + 1) begin
+				@(posedge clk);
+				#1 drive;
+				#4 check;
+				cycle = cycle + 1;
+			end
 		end
 	endtask
 
 	task drain;
-		integer lim;
+		integer t;
 		begin
-			lim = 100 * N * DEPTH + 1000;
-			p_load = 0;
-			mode   = 0;
-			while (total_inflight(0) > 0 && lim > 0) begin
-				run_cycle;
-				lim = lim - 1;
-			end
-			if (total_inflight(0) > 0) begin
+			p_valid = 0;
+			p_ready = 100;
+			run_cycles(3000);
+		end
+	endtask
+
+	task conserve;
+		input [127:0] tag;
+		begin
+			if (|ne) begin
 				errors = errors + 1;
-				$display("FAIL: %0d cells stuck inside the switch after draining", total_inflight(0));
+				$display("FAIL %0s: egress queues not empty after drain", tag);
+			end
+			if (accepted != delivered + egdrop) begin
+				errors = errors + 1;
+				$display("FAIL %0s: accepted (%0d) != delivered (%0d) + egress_drops (%0d)", tag, accepted, delivered, egdrop);
 			end
 		end
 	endtask
 
-	integer k;
-	integer min_pair;
-	integer seg;
+	task clear_counts;
+		begin
+			accepted = 0; ovf = 0; egdrop = 0; delivered = 0;
+		end
+	endtask
+
 	initial begin
-		if (WIDTH < AW + 4 || WIDTH > 32) begin
-			$display("FAIL: WIDTH must be between %0d and 32 for this testbench", AW + 4);
+		clk = 0; rst_n = 0; in_valid = 0; in_dst = 0; in_data = 0; out_ready = 0;
+		seed = SEED; errors = 0; cycle = 0;
+		clear_counts;
+		cov_stall = 0; cov_prio = 0; cov_egdrop = 0; cov_ovf = 0; cov_multi = 0;
+		dstmode = 0; clsmode = 0; p_valid = 50; p_ready = 100;
+		for (f = 0; f < NF; f = f + 1) begin
+			flowseq[f] = 0;
+			lastseq[f] = -1;
+		end
+		if (SEQW < 20) begin
+			$display("FAIL: WIDTH too small (need WIDTH >= %0d)", CW + 2*AW + 20);
 			$finish;
 		end
-		clk         = 1'b0;
-		rst_n       = 1'b0;
-		in_valid    = {N{1'b0}};
-		in_dst      = {N*AW{1'b0}};
-		in_data     = {N*WIDTH{1'b0}};
-		errors      = 0;
-		cycle       = 0;
-		seed        = SEED;
-		p_load      = 0;
-		p_hot       = 0;
-		mode        = 0;
-		hot         = 0;
-		injected    = 0;
-		accepted    = 0;
-		dropped     = 0;
-		delivered   = 0;
-		flushed     = 0;
-		cov_ovf     = 0;
-		cov_all_out = 0;
-		cov_reset   = 0;
-		max_out     = 0;
-		for (k = 0; k < N*N; k = k + 1) begin
-			seqc[k]       = 0;
-			pair_count[k] = 0;
+		repeat (3) @(posedge clk);
+		#1 rst_n = 1'b1;
+
+		for (ph = 0; ph < CYCLES / 700; ph = ph + 1) begin
+			dstmode = (ph / 3) % 4;
+			clsmode = (ph / 12) % 3;
+			p_valid = (ph % 2) ? 100 : 60;
+			case (ph % 4)
+				0: p_ready = 100;
+				1: p_ready = 50;
+				2: p_ready = 15;
+				default: p_ready = 0;
+			endcase
+			run_cycles(700);
 		end
-		for (k = 0; k < N; k = k + 1) begin
-			burst_dst[k]  = 0;
-			burst_left[k] = 0;
-			tdst[k]       = 0;
-			tcell[k]      = {WIDTH{1'b0}};
-			tovf[k]       = 1'b0;
-		end
-		clear_model;
-
-		#23;
-		@(negedge clk);
-		rst_n = 1'b1;
-
-		seg = CYCLES / 6;
-
-		phase(seg, 50, 0, 0);
-
-		sat_start = delivered;
-		phase(seg, 100, 0, 0);
-		sat_end    = delivered;
-		sat_cycles = seg;
-
-		phase(seg / 2, 90, 1, 80);
-		reset_test;
-		phase(seg / 2, 90, 1, 80);
-		phase(seg, 100, 2, 0);
-		phase(seg, 80, 3, 0);
-		phase(seg, 15, 0, 0);
-
 		drain;
+		conserve("before reset");
 
-		min_pair = pair_count[0];
-		for (k = 0; k < N*N; k = k + 1)
-			if (pair_count[k] < min_pair) min_pair = pair_count[k];
-
-		$display("injected=%0d accepted=%0d dropped(overflow)=%0d delivered=%0d flushed_by_reset=%0d",
-			injected, accepted, dropped, delivered, flushed);
-		$display("saturated uniform: %0d cells in %0d cycles = %0f per cycle (max %0d)",
-			sat_end - sat_start, sat_cycles, (sat_end - sat_start) * 1.0 / sat_cycles, N);
-		$display("coverage: overflow=%0d cycles_all_outputs_busy=%0d max_outputs_in_a_cycle=%0d resets=%0d min_cells_per_pair=%0d",
-			cov_ovf, cov_all_out, max_out, cov_reset, min_pair);
-
-		if (accepted != delivered + flushed) begin
-			errors = errors + 1;
-			$display("FAIL: accepted (%0d) != delivered (%0d) + flushed (%0d)", accepted, delivered, flushed);
+		dstmode = 1; clsmode = 0; p_valid = 100; p_ready = 0;
+		run_cycles(1500);
+		in_valid = 0;
+		#1 rst_n = 1'b0;
+		repeat (3) begin
+			@(posedge clk);
+			#1;
+			out_ready = {N{1'b1}};
+			#3;
+			if (|out_valid) report("out_valid during reset", 0);
 		end
-		if (min_pair == 0) begin
+		#1 rst_n = 1'b1;
+		for (f = 0; f < NF; f = f + 1) lastseq[f] = flowseq[f] - 1;
+		clear_counts;
+		@(posedge clk);
+		#4;
+		if (|ne) begin
 			errors = errors + 1;
-			$display("FAIL: some input/output pair never delivered a cell");
+			$display("FAIL: egress queues not empty after reset");
 		end
-		if (cov_ovf == 0 || cov_reset == 0) begin
-			errors = errors + 1;
-			$display("FAIL: a corner case was never exercised");
-		end
+		p_valid = 60; p_ready = 40; dstmode = 0; clsmode = 0;
+		run_cycles(4000);
+		drain;
+		conserve("after reset");
 
-		$display("----------------------------------------");
-		if (errors == 0)
-			$display("PASS: %0d cycles, 0 errors (N=%0d WIDTH=%0d DEPTH=%0d)", cycle, N, WIDTH, DEPTH);
-		else
-			$display("FAIL: %0d errors in %0d cycles (N=%0d WIDTH=%0d DEPTH=%0d)", errors, cycle, N, WIDTH, DEPTH);
+		$display("accepted(last segment)=%0d delivered=%0d egress_drops=%0d voq_overflow_in_segment=%0d", accepted, delivered, egdrop, ovf);
+		$display("coverage: voq_overflow=%0d egress_drops=%0d stalled_with_data=%0d multi_class_waiting=%0d priority_decisions=%0d", cov_ovf, cov_egdrop, cov_stall, cov_multi, cov_prio);
+		if (cov_ovf == 0 || cov_egdrop == 0 || cov_stall == 0 || cov_multi == 0 || cov_prio == 0) begin
+			errors = errors + 1;
+			$display("FAIL: corner case never exercised");
+		end
+		if (errors == 0) $display("PASS: %0d cycles, 0 errors (N=%0d WIDTH=%0d LSB_HIGH=%0d)", cycle, N, WIDTH, LSB_HIGH);
+		else             $display("FAIL: %0d errors in %0d cycles (N=%0d WIDTH=%0d LSB_HIGH=%0d)", errors, cycle, N, WIDTH, LSB_HIGH);
 		$finish;
 	end
-
 endmodule
