@@ -20,6 +20,10 @@ OpenSched Switch is a research-scale network switch core that explores how packe
                               +-----------+
 ```
 
+Block diagram of the synthesized switch with N = 4, generated from the RTL with Yosys:
+
+![switch_top block diagram](synthesis/schematic/switch_top.png)
+
 1. **VOQ stage.** Each input port keeps one FIFO per output port (virtual output queues), which removes head-of-line blocking.
 2. **iSLIP scheduler.** A single-iteration, pipelined iSLIP matching. Per output a round-robin grant arbiter, per input a round-robin accept arbiter. Pointers advance only on accepted grants, which desynchronizes them under load. A match appears two clocks after the request.
 3. **Crossbar.** Purely combinational, driven by the match vector, followed by a register stage.
