@@ -35,5 +35,5 @@ module egress_top #(
 		.class_pop(picked)
 	);
 	assign class_pop = {CLASSES{out_ready}} & picked;
-    assign out_valid = |class_nonempty;
+    assign out_valid = |class_pop;
 endmodule
