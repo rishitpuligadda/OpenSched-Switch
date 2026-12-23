@@ -11792,107 +11792,6 @@ module switch_top (clk,
  wire net16;
  wire net17;
  wire net18;
- wire net19;
- wire net20;
- wire net21;
- wire net22;
- wire net23;
- wire net24;
- wire net25;
- wire net26;
- wire net27;
- wire net28;
- wire net29;
- wire net30;
- wire net31;
- wire net32;
- wire net33;
- wire net34;
- wire net35;
- wire net36;
- wire net37;
- wire net38;
- wire net39;
- wire net40;
- wire net41;
- wire net42;
- wire net43;
- wire net45;
- wire net46;
- wire net47;
- wire net48;
- wire net49;
- wire net50;
- wire net51;
- wire net52;
- wire net53;
- wire net54;
- wire net55;
- wire net56;
- wire net57;
- wire net58;
- wire net59;
- wire net60;
- wire net61;
- wire net62;
- wire net63;
- wire net64;
- wire net65;
- wire net66;
- wire net67;
- wire net68;
- wire net69;
- wire net70;
- wire net71;
- wire net72;
- wire net73;
- wire net74;
- wire net75;
- wire net77;
- wire net78;
- wire net79;
- wire net80;
- wire net81;
- wire net82;
- wire net83;
- wire net84;
- wire net85;
- wire net86;
- wire net87;
- wire net88;
- wire net89;
- wire net90;
- wire net91;
- wire net92;
- wire net93;
- wire net94;
- wire net95;
- wire net96;
- wire net105;
- wire net106;
- wire net107;
- wire net108;
- wire net109;
- wire net110;
- wire net111;
- wire net112;
- wire net113;
- wire net114;
- wire net115;
- wire net116;
- wire net117;
- wire net118;
- wire net119;
- wire net120;
- wire net121;
- wire net122;
- wire net123;
- wire net124;
- wire net125;
- wire net126;
- wire net127;
- wire net136;
- wire net151;
  wire [63:0] eg_in_data;
  wire [3:0] eg_in_valid;
  wire [7:0] \egress_out[0].u_egress.ques.fifo_empty ;
@@ -14191,7 +14090,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__nand2_1 _12014_ (.A(_05227_),
     .B(_09801_),
     .Y(_09802_));
- sky130_fd_sc_hd__nand4_1 _12015_ (.A(net32),
+ sky130_fd_sc_hd__nand4_1 _12015_ (.A(_04923_),
     .B(_06263_),
     .C(_09800_),
     .D(_09802_),
@@ -14701,7 +14600,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__nor2b_1 _12141_ (.A(_03060_),
     .B_N(_09005_),
     .Y(_09901_));
- sky130_fd_sc_hd__clkbuf_2 _12142_ (.A(_02070_),
+ sky130_fd_sc_hd__clkbuf_1 _12142_ (.A(_02070_),
     .X(_02071_));
  sky130_fd_sc_hd__xor2_1 _12143_ (.A(\g_in[0].u_voq.g_voq[2].u_fifo.count [3]),
     .B(_02358_),
@@ -14712,7 +14611,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__xnor2_1 _12145_ (.A(_01470_),
     .B(_05458_),
     .Y(_00196_));
- sky130_fd_sc_hd__a31o_1 _12146_ (.A1(net32),
+ sky130_fd_sc_hd__a31o_1 _12146_ (.A1(_04923_),
     .A2(_06263_),
     .A3(_09800_),
     .B1(_09802_),
@@ -16508,7 +16407,7 @@ module switch_top (clk,
     .X(_02108_));
  sky130_fd_sc_hd__a31o_1 _12587_ (.A1(\egress_out[0].u_egress.ques.g_class[7].u_fifo.count [0]),
     .A2(\egress_out[0].u_egress.ques.g_class[7].u_fifo.count [1]),
-    .A3(net82),
+    .A3(_02896_),
     .B1(\egress_out[0].u_egress.ques.g_class[7].u_fifo.count [2]),
     .X(_10230_));
  sky130_fd_sc_hd__nand2_1 _12588_ (.A(_03981_),
@@ -16883,7 +16782,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__xor2_1 _12683_ (.A(_05805_),
     .B(_05807_),
     .X(\g_in[2].u_voq.g_voq[3].u_fifo.count_next [2]));
- sky130_fd_sc_hd__nand2_1 _12684_ (.A(net32),
+ sky130_fd_sc_hd__nand2_1 _12684_ (.A(_04923_),
     .B(_06263_),
     .Y(_10299_));
  sky130_fd_sc_hd__xor2_1 _12685_ (.A(_10299_),
@@ -16960,7 +16859,7 @@ module switch_top (clk,
     .B2(\egress_out[3].u_egress.ques.fifo_head [67]),
     .C1(_10308_),
     .X(_00143_));
- sky130_fd_sc_hd__a21oi_1 _12701_ (.A1(net83),
+ sky130_fd_sc_hd__a21oi_1 _12701_ (.A1(_02010_),
     .A2(_04109_),
     .B1(_05923_),
     .Y(_10309_));
@@ -17476,7 +17375,7 @@ module switch_top (clk,
     .B(_10396_),
     .Y(_00126_));
  sky130_fd_sc_hd__nand2_1 _12829_ (.A(_02004_),
-    .B(net60),
+    .B(_02005_),
     .Y(_10397_));
  sky130_fd_sc_hd__xnor2_1 _12830_ (.A(_02002_),
     .B(_10397_),
@@ -17664,7 +17563,7 @@ module switch_top (clk,
     .Y(\egress_out[0].u_egress.ques.g_class[5].u_fifo.count_next [3]));
  sky130_fd_sc_hd__nand3_1 _12878_ (.A(_02002_),
     .B(_02004_),
-    .C(net60),
+    .C(_02005_),
     .Y(_10434_));
  sky130_fd_sc_hd__xnor2_1 _12879_ (.A(_02001_),
     .B(_10434_),
@@ -19234,7 +19133,7 @@ module switch_top (clk,
     .Y(_10753_));
  sky130_fd_sc_hd__clkbuf_1 _13275_ (.A(_11337_),
     .X(_11338_));
- sky130_fd_sc_hd__clkbuf_2 _13276_ (.A(_02165_),
+ sky130_fd_sc_hd__clkbuf_1 _13276_ (.A(_02165_),
     .X(_02166_));
  sky130_fd_sc_hd__a21oi_1 _13277_ (.A1(_04856_),
     .A2(_10753_),
@@ -19276,7 +19175,7 @@ module switch_top (clk,
     .A2(\egress_out[3].u_egress.ques.g_class[0].u_fifo.memory[4] [10]),
     .B1(_10761_),
     .Y(_10762_));
- sky130_fd_sc_hd__nor4_4 _13287_ (.A(\egress_out[2].u_egress.ques.g_class[4].u_fifo.full ),
+ sky130_fd_sc_hd__nor4_2 _13287_ (.A(\egress_out[2].u_egress.ques.g_class[4].u_fifo.full ),
     .B(_11289_),
     .C(_11290_),
     .D(_11435_),
@@ -19563,7 +19462,7 @@ module switch_top (clk,
     .B(_08864_),
     .Y(\g_in[0].u_voq.g_voq[1].u_fifo.count_next [0]));
  sky130_fd_sc_hd__a21oi_1 _13355_ (.A1(_02278_),
-    .A2(net94),
+    .A2(_02280_),
     .B1(_02277_),
     .Y(_10813_));
  sky130_fd_sc_hd__nor2_1 _13356_ (.A(_02281_),
@@ -20400,7 +20299,7 @@ module switch_top (clk,
     .B(_02562_),
     .Y(_10969_));
  sky130_fd_sc_hd__nand2b_1 _13561_ (.A_N(_02278_),
-    .B(net94),
+    .B(_02280_),
     .Y(_10970_));
  sky130_fd_sc_hd__o211ai_1 _13562_ (.A1(_02562_),
     .A2(_10968_),
@@ -20515,7 +20414,7 @@ module switch_top (clk,
     .S0(_02564_),
     .S1(_02208_),
     .X(_10988_));
- sky130_fd_sc_hd__nand2_2 _13586_ (.A(_11574_),
+ sky130_fd_sc_hd__nand2_1 _13586_ (.A(_11574_),
     .B(_11575_),
     .Y(_02191_));
  sky130_fd_sc_hd__mux4_2 _13587_ (.A0(\egress_out[2].u_egress.ques.g_class[7].u_fifo.memory[4] [4]),
@@ -22058,7 +21957,7 @@ module switch_top (clk,
     .A2(_02257_),
     .B1(_02258_),
     .Y(_02259_));
- sky130_fd_sc_hd__clkbuf_2 _13961_ (.A(_02245_),
+ sky130_fd_sc_hd__clkbuf_1 _13961_ (.A(_02245_),
     .X(_02260_));
  sky130_fd_sc_hd__nor2b_1 _13962_ (.A(_02243_),
     .B_N(_02260_),
@@ -22147,16 +22046,16 @@ module switch_top (clk,
     .A2(_02210_),
     .B1(\egress_out[2].u_egress.ques.fifo_empty [7]),
     .Y(_02278_));
- sky130_fd_sc_hd__nand2_4 _13985_ (.A(_11289_),
+ sky130_fd_sc_hd__nand2_1 _13985_ (.A(_11289_),
     .B(_11290_),
     .Y(_02279_));
- sky130_fd_sc_hd__nor3_4 _13986_ (.A(\egress_out[2].u_egress.ques.g_class[7].u_fifo.full ),
-    .B(_02279_),
-    .C(_11435_),
+ sky130_fd_sc_hd__nor3_2 _13986_ (.A(\egress_out[2].u_egress.ques.g_class[7].u_fifo.full ),
+    .B(_11435_),
+    .C(_02279_),
     .Y(_02280_));
  sky130_fd_sc_hd__and3_1 _13987_ (.A(_02277_),
     .B(_02278_),
-    .C(net94),
+    .C(_02280_),
     .X(_02281_));
  sky130_fd_sc_hd__a21oi_1 _13988_ (.A1(_02276_),
     .A2(_02281_),
@@ -22753,10 +22652,10 @@ module switch_top (clk,
  sky130_fd_sc_hd__nor2_1 _14157_ (.A(_01970_),
     .B(_02417_),
     .Y(\g_in[0].u_voq.g_voq[1].u_fifo.full_next ));
- sky130_fd_sc_hd__nor2_2 _14158_ (.A(\egress_out[2].u_egress.ques.fifo_empty [5]),
+ sky130_fd_sc_hd__nor2_1 _14158_ (.A(\egress_out[2].u_egress.ques.fifo_empty [5]),
     .B(_11427_),
     .Y(_02418_));
- sky130_fd_sc_hd__buf_4 _14159_ (.A(_02418_),
+ sky130_fd_sc_hd__buf_2 _14159_ (.A(_02418_),
     .X(_02419_));
  sky130_fd_sc_hd__buf_4 _14160_ (.A(_02419_),
     .X(_02420_));
@@ -22907,7 +22806,7 @@ module switch_top (clk,
     .B1(\egress_out[2].u_egress.ques.fifo_empty [4]),
     .Y(_02461_));
  sky130_fd_sc_hd__nand2b_1 _14208_ (.A_N(_02461_),
-    .B(net53),
+    .B(_02167_),
     .Y(_02462_));
  sky130_fd_sc_hd__nand2_1 _14209_ (.A(_02458_),
     .B(_02462_),
@@ -22924,10 +22823,10 @@ module switch_top (clk,
     .Y(_00993_));
  sky130_fd_sc_hd__buf_1 _14213_ (.A(\g_in[2].u_voq.g_voq[1].u_fifo.wr_ptr [1]),
     .X(_02465_));
- sky130_fd_sc_hd__nand2_2 _14214_ (.A(\g_in[2].u_voq.g_voq[1].u_fifo.wr_ptr [0]),
+ sky130_fd_sc_hd__nand2_1 _14214_ (.A(\g_in[2].u_voq.g_voq[1].u_fifo.wr_ptr [0]),
     .B(_02071_),
     .Y(_02466_));
- sky130_fd_sc_hd__nor3_4 _14215_ (.A(_02465_),
+ sky130_fd_sc_hd__nor3_2 _14215_ (.A(_02465_),
     .B(\g_in[2].u_voq.g_voq[1].u_fifo.wr_ptr [2]),
     .C(_02466_),
     .Y(_01401_));
@@ -23313,19 +23212,19 @@ module switch_top (clk,
     .X(_11380_));
  sky130_fd_sc_hd__buf_1 _14323_ (.A(eg_in_data[47]),
     .X(_02554_));
- sky130_fd_sc_hd__or3_4 _14324_ (.A(\egress_out[2].u_egress.ques.g_class[7].u_fifo.full ),
+ sky130_fd_sc_hd__or3_1 _14324_ (.A(\egress_out[2].u_egress.ques.g_class[7].u_fifo.full ),
     .B(_11434_),
     .C(_02279_),
     .X(_02555_));
- sky130_fd_sc_hd__nor2_4 _14325_ (.A(_02555_),
-    .B(_02278_),
+ sky130_fd_sc_hd__nor2_4 _14325_ (.A(_02278_),
+    .B(_02555_),
     .Y(_02556_));
  sky130_fd_sc_hd__buf_2 _14326_ (.A(_02556_),
     .X(_02557_));
- sky130_fd_sc_hd__nor2_2 _14327_ (.A(_02212_),
+ sky130_fd_sc_hd__nor2_1 _14327_ (.A(_02212_),
     .B(_02556_),
     .Y(_02558_));
- sky130_fd_sc_hd__buf_6 _14328_ (.A(_02558_),
+ sky130_fd_sc_hd__buf_4 _14328_ (.A(_02558_),
     .X(_02559_));
  sky130_fd_sc_hd__nand2b_1 _14329_ (.A_N(_02210_),
     .B(_02211_),
@@ -23797,7 +23696,7 @@ module switch_top (clk,
     .Y(_11392_));
  sky130_fd_sc_hd__buf_1 _14468_ (.A(\egress_out[2].u_egress.ques.g_class[6].u_fifo.wr_ptr [1]),
     .X(_02671_));
- sky130_fd_sc_hd__nand2_2 _14469_ (.A(\egress_out[2].u_egress.ques.g_class[6].u_fifo.wr_ptr [0]),
+ sky130_fd_sc_hd__nand2_1 _14469_ (.A(\egress_out[2].u_egress.ques.g_class[6].u_fifo.wr_ptr [0]),
     .B(_01695_),
     .Y(_02672_));
  sky130_fd_sc_hd__nor3_1 _14470_ (.A(\egress_out[2].u_egress.ques.fifo_empty [6]),
@@ -23810,7 +23709,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__nand2b_1 _14472_ (.A_N(\egress_out[2].u_egress.ques.g_class[6].u_fifo.wr_ptr [2]),
     .B(_02671_),
     .Y(_02675_));
- sky130_fd_sc_hd__nor2_4 _14473_ (.A(_02672_),
+ sky130_fd_sc_hd__nor2_2 _14473_ (.A(_02672_),
     .B(_02675_),
     .Y(_01251_));
  sky130_fd_sc_hd__nor2_1 _14474_ (.A(\egress_out[2].u_egress.ques.fifo_empty [6]),
@@ -23827,7 +23726,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__nor2_2 _14477_ (.A(_02466_),
     .B(_02677_),
     .Y(_01405_));
- sky130_fd_sc_hd__clkbuf_16 _14478_ (.A(eg_in_data[48]),
+ sky130_fd_sc_hd__clkbuf_2 _14478_ (.A(eg_in_data[48]),
     .X(_11393_));
  sky130_fd_sc_hd__buf_1 _14479_ (.A(\g_in[3].u_voq.g_voq[0].u_fifo.wr_ptr [1]),
     .X(_02678_));
@@ -23853,7 +23752,7 @@ module switch_top (clk,
     .X(_02685_));
  sky130_fd_sc_hd__clkbuf_1 _14488_ (.A(\g_in[3].u_voq.g_voq[0].u_fifo.rd_ptr [0]),
     .X(_02686_));
- sky130_fd_sc_hd__clkbuf_16 _14489_ (.A(eg_in_data[49]),
+ sky130_fd_sc_hd__clkbuf_2 _14489_ (.A(eg_in_data[49]),
     .X(_11394_));
  sky130_fd_sc_hd__buf_1 _14490_ (.A(_02686_),
     .X(_02687_));
@@ -23944,12 +23843,12 @@ module switch_top (clk,
     .B(_11584_),
     .C(_01625_),
     .Y(_02708_));
- sky130_fd_sc_hd__clkbuf_2 _14517_ (.A(_02708_),
+ sky130_fd_sc_hd__clkbuf_1 _14517_ (.A(_02708_),
     .X(_02709_));
- sky130_fd_sc_hd__nor4_4 _14518_ (.A(\egress_out[1].u_egress.ques.g_class[4].u_fifo.full ),
+ sky130_fd_sc_hd__nor4_2 _14518_ (.A(\egress_out[1].u_egress.ques.g_class[4].u_fifo.full ),
     .B(_11574_),
-    .C(_01632_),
-    .D(_11575_),
+    .C(_11575_),
+    .D(_01632_),
     .Y(_02710_));
  sky130_fd_sc_hd__xnor2_1 _14519_ (.A(\egress_out[1].u_egress.ques.g_class[4].u_fifo.count [0]),
     .B(_02710_),
@@ -23960,7 +23859,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__nand2_1 _14521_ (.A(\egress_out[1].u_egress.ques.g_class[4].u_fifo.count [0]),
     .B(_02710_),
     .Y(_02713_));
- sky130_fd_sc_hd__nor4_4 _14522_ (.A(\egress_out[3].u_egress.ques.g_class[0].u_fifo.full ),
+ sky130_fd_sc_hd__nor4_2 _14522_ (.A(\egress_out[3].u_egress.ques.g_class[0].u_fifo.full ),
     .B(_11393_),
     .C(_11394_),
     .D(_11396_),
@@ -24349,7 +24248,7 @@ module switch_top (clk,
     .B(_11396_),
     .C(_01798_),
     .Y(_02807_));
- sky130_fd_sc_hd__clkbuf_4 _14639_ (.A(_02807_),
+ sky130_fd_sc_hd__clkbuf_1 _14639_ (.A(_02807_),
     .X(_02808_));
  sky130_fd_sc_hd__nand4_1 _14640_ (.A(\egress_out[3].u_egress.ques.g_class[2].u_fifo.wr_ptr [0]),
     .B(_02804_),
@@ -24376,10 +24275,10 @@ module switch_top (clk,
     .A2(_02812_),
     .B1(\egress_out[0].u_egress.ques.fifo_empty [3]),
     .Y(_02813_));
- sky130_fd_sc_hd__nand2_2 _14647_ (.A(_11447_),
+ sky130_fd_sc_hd__nand2_1 _14647_ (.A(_11447_),
     .B(_11448_),
     .Y(_02814_));
- sky130_fd_sc_hd__nor3_4 _14648_ (.A(\egress_out[0].u_egress.ques.g_class[3].u_fifo.full ),
+ sky130_fd_sc_hd__nor3_2 _14648_ (.A(\egress_out[0].u_egress.ques.g_class[3].u_fifo.full ),
     .B(_11450_),
     .C(_02814_),
     .Y(_02815_));
@@ -24469,7 +24368,7 @@ module switch_top (clk,
     .X(_11410_));
  sky130_fd_sc_hd__buf_1 _14679_ (.A(eg_in_data[14]),
     .X(_02842_));
- sky130_fd_sc_hd__or3_4 _14680_ (.A(\egress_out[0].u_egress.ques.g_class[3].u_fifo.full ),
+ sky130_fd_sc_hd__or3_1 _14680_ (.A(\egress_out[0].u_egress.ques.g_class[3].u_fifo.full ),
     .B(_11450_),
     .C(_02814_),
     .X(_02843_));
@@ -24581,7 +24480,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__nand2_1 _14711_ (.A(\egress_out[2].u_egress.ques.g_class[5].u_fifo.memory[7] [9]),
     .B(_11412_),
     .Y(_11413_));
- sky130_fd_sc_hd__nand2b_2 _14712_ (.A_N(\egress_out[2].u_egress.ques.g_class[4].u_fifo.full ),
+ sky130_fd_sc_hd__nand2b_1 _14712_ (.A_N(\egress_out[2].u_egress.ques.g_class[4].u_fifo.full ),
     .B(_02867_),
     .Y(_02868_));
  sky130_fd_sc_hd__nor2_1 _14713_ (.A(_02868_),
@@ -24589,7 +24488,7 @@ module switch_top (clk,
     .Y(_02869_));
  sky130_fd_sc_hd__clkbuf_1 _14714_ (.A(_02869_),
     .X(_02870_));
- sky130_fd_sc_hd__nor2b_2 _14715_ (.A(_02456_),
+ sky130_fd_sc_hd__nor2b_1 _14715_ (.A(_02456_),
     .B_N(_02165_),
     .Y(_02871_));
  sky130_fd_sc_hd__nor2_1 _14716_ (.A(_02871_),
@@ -24689,13 +24588,13 @@ module switch_top (clk,
     .A2(_02727_),
     .B1(\egress_out[0].u_egress.ques.fifo_empty [7]),
     .Y(_02895_));
- sky130_fd_sc_hd__nor3_4 _14746_ (.A(_02814_),
+ sky130_fd_sc_hd__nor3_2 _14746_ (.A(\egress_out[0].u_egress.ques.g_class[7].u_fifo.full ),
     .B(_11561_),
-    .C(\egress_out[0].u_egress.ques.g_class[7].u_fifo.full ),
+    .C(_02814_),
     .Y(_02896_));
  sky130_fd_sc_hd__and3_1 _14747_ (.A(_02893_),
     .B(_02895_),
-    .C(net82),
+    .C(_02896_),
     .X(_02897_));
  sky130_fd_sc_hd__nand2_1 _14748_ (.A(_02892_),
     .B(_02897_),
@@ -25047,7 +24946,7 @@ module switch_top (clk,
     .C(_11436_),
     .D(_11432_),
     .Y(_02976_));
- sky130_fd_sc_hd__nand2_4 _14847_ (.A(_02975_),
+ sky130_fd_sc_hd__nand2_1 _14847_ (.A(_02975_),
     .B(_11436_),
     .Y(_02977_));
  sky130_fd_sc_hd__nand2b_1 _14848_ (.A_N(\egress_out[2].u_egress.ques.g_class[5].u_fifo.wr_ptr [2]),
@@ -25078,9 +24977,9 @@ module switch_top (clk,
     .C(\egress_out[1].u_egress.ques.g_class[6].u_fifo.count [2]),
     .D_N(\egress_out[1].u_egress.ques.g_class[6].u_fifo.count [0]),
     .Y(_02981_));
- sky130_fd_sc_hd__and3_4 _14856_ (.A(_11314_),
+ sky130_fd_sc_hd__and3_1 _14856_ (.A(\egress_out[2].u_egress.ques.fifo_empty [2]),
     .B(\egress_out[2].u_egress.ques.fifo_empty [3]),
-    .C(\egress_out[2].u_egress.ques.fifo_empty [2]),
+    .C(_11314_),
     .X(_11426_));
  sky130_fd_sc_hd__a41oi_1 _14857_ (.A1(_01624_),
     .A2(\egress_out[1].u_egress.ques.fifo_empty [5]),
@@ -25097,7 +24996,7 @@ module switch_top (clk,
     .Y(_02984_));
  sky130_fd_sc_hd__clkbuf_1 _14860_ (.A(_02984_),
     .X(_02985_));
- sky130_fd_sc_hd__nand3_2 _14861_ (.A(_01624_),
+ sky130_fd_sc_hd__nand3_1 _14861_ (.A(_01624_),
     .B(\egress_out[1].u_egress.ques.fifo_empty [5]),
     .C(_01626_),
     .Y(_02986_));
@@ -25324,7 +25223,7 @@ module switch_top (clk,
     .B2(\egress_out[1].u_egress.ques.g_class[6].u_fifo.memory[3] [5]),
     .C1(_03003_),
     .Y(_03048_));
- sky130_fd_sc_hd__nand2b_4 _14934_ (.A_N(_11290_),
+ sky130_fd_sc_hd__nand2b_1 _14934_ (.A_N(_11290_),
     .B(_11289_),
     .Y(_11433_));
  sky130_fd_sc_hd__mux2i_1 _14935_ (.A0(\egress_out[1].u_egress.ques.g_class[6].u_fifo.memory[4] [5]),
@@ -25403,7 +25302,7 @@ module switch_top (clk,
     .A2(_03065_),
     .B1(_11512_),
     .Y(_03066_));
- sky130_fd_sc_hd__clkbuf_4 _14956_ (.A(_11434_),
+ sky130_fd_sc_hd__clkbuf_1 _14956_ (.A(_11434_),
     .X(_11435_));
  sky130_fd_sc_hd__o21ai_1 _14957_ (.A1(_11497_),
     .A2(\g_in[2].u_voq.g_voq[3].u_fifo.memory[4] [15]),
@@ -25441,7 +25340,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__nor2_2 _14966_ (.A(_02980_),
     .B(_03074_),
     .Y(_01411_));
- sky130_fd_sc_hd__nor3_4 _14967_ (.A(\egress_out[2].u_egress.ques.g_class[5].u_fifo.full ),
+ sky130_fd_sc_hd__nor3_2 _14967_ (.A(\egress_out[2].u_egress.ques.g_class[5].u_fifo.full ),
     .B(_11433_),
     .C(_11435_),
     .Y(_11436_));
@@ -25821,7 +25720,7 @@ module switch_top (clk,
     .B(_11433_),
     .C(_11435_),
     .X(_03153_));
- sky130_fd_sc_hd__nor2_4 _15069_ (.A(_03153_),
+ sky130_fd_sc_hd__nor2_1 _15069_ (.A(_03153_),
     .B(_11432_),
     .Y(_03154_));
  sky130_fd_sc_hd__nor2_1 _15070_ (.A(_01597_),
@@ -25906,7 +25805,7 @@ module switch_top (clk,
     .B1(_11445_),
     .C1(_11267_),
     .Y(_11446_));
- sky130_fd_sc_hd__buf_2 _15090_ (.A(_02894_),
+ sky130_fd_sc_hd__buf_1 _15090_ (.A(_02894_),
     .X(_03171_));
  sky130_fd_sc_hd__xnor2_1 _15091_ (.A(\egress_out[0].u_egress.ques.g_class[7].u_fifo.count [0]),
     .B(_02896_),
@@ -26011,7 +25910,7 @@ module switch_top (clk,
     .Y(_03198_));
  sky130_fd_sc_hd__buf_1 _15122_ (.A(\g_in[1].u_voq.g_voq[3].u_fifo.wr_ptr [0]),
     .X(_11251_));
- sky130_fd_sc_hd__buf_6 _15123_ (.A(eg_in_data[1]),
+ sky130_fd_sc_hd__buf_2 _15123_ (.A(eg_in_data[1]),
     .X(_11448_));
  sky130_fd_sc_hd__nor2_1 _15124_ (.A(_03192_),
     .B(_03198_),
@@ -26091,7 +25990,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__nor2_1 _15144_ (.A(_03213_),
     .B(_03215_),
     .Y(_00946_));
- sky130_fd_sc_hd__clkbuf_4 _15145_ (.A(_11449_),
+ sky130_fd_sc_hd__clkbuf_1 _15145_ (.A(_11449_),
     .X(_11450_));
  sky130_fd_sc_hd__nor2_1 _15146_ (.A(_11244_),
     .B(_11247_),
@@ -26123,7 +26022,7 @@ module switch_top (clk,
     .C(_03222_),
     .D(_03223_),
     .Y(_03224_));
- sky130_fd_sc_hd__nor4_4 _15156_ (.A(\egress_out[0].u_egress.ques.g_class[0].u_fifo.full ),
+ sky130_fd_sc_hd__nor4_2 _15156_ (.A(\egress_out[0].u_egress.ques.g_class[0].u_fifo.full ),
     .B(_11447_),
     .C(_11448_),
     .D(_11450_),
@@ -26205,7 +26104,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__buf_1 _15180_ (.A(\egress_out[2].u_egress.ques.g_class[4].u_fifo.wr_ptr [0]),
     .X(_03244_));
  sky130_fd_sc_hd__nand3_1 _15181_ (.A(_03244_),
-    .B(net53),
+    .B(_02167_),
     .C(_02461_),
     .Y(_03245_));
  sky130_fd_sc_hd__nand2b_1 _15182_ (.A_N(\egress_out[2].u_egress.ques.g_class[4].u_fifo.wr_ptr [2]),
@@ -26255,12 +26154,12 @@ module switch_top (clk,
     .Y(_00943_));
  sky130_fd_sc_hd__clkbuf_1 _15198_ (.A(_11263_),
     .X(_03259_));
- sky130_fd_sc_hd__nor4_4 _15199_ (.A(\egress_out[2].u_egress.ques.g_class[0].u_fifo.full ),
+ sky130_fd_sc_hd__nor4_2 _15199_ (.A(\egress_out[2].u_egress.ques.g_class[0].u_fifo.full ),
     .B(_11289_),
     .C(_11290_),
     .D(_11292_),
     .Y(_03260_));
- sky130_fd_sc_hd__a21oi_1 _15200_ (.A1(net87),
+ sky130_fd_sc_hd__a21oi_1 _15200_ (.A1(_11451_),
     .A2(_11453_),
     .B1(_11454_),
     .Y(_11455_));
@@ -26300,7 +26199,7 @@ module switch_top (clk,
     .B1(_03219_),
     .Y(_03269_));
  sky130_fd_sc_hd__nand3_1 _15211_ (.A(_11454_),
-    .B(net87),
+    .B(_11451_),
     .C(_11453_),
     .Y(_11456_));
  sky130_fd_sc_hd__o21ai_1 _15212_ (.A1(_03216_),
@@ -26497,7 +26396,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__nand2b_1 _15262_ (.A_N(_11448_),
     .B(_11447_),
     .Y(_03310_));
- sky130_fd_sc_hd__nor3_4 _15263_ (.A(\egress_out[0].u_egress.ques.g_class[1].u_fifo.full ),
+ sky130_fd_sc_hd__nor3_2 _15263_ (.A(\egress_out[0].u_egress.ques.g_class[1].u_fifo.full ),
     .B(_11450_),
     .C(_03310_),
     .Y(_03311_));
@@ -26815,8 +26714,8 @@ module switch_top (clk,
     .B(_11561_),
     .C(_02814_),
     .X(_03378_));
- sky130_fd_sc_hd__nor2_8 _15349_ (.A(_03378_),
-    .B(_02895_),
+ sky130_fd_sc_hd__nor2_4 _15349_ (.A(_02895_),
+    .B(_03378_),
     .Y(_03379_));
  sky130_fd_sc_hd__nor2_2 _15350_ (.A(_02728_),
     .B(_03379_),
@@ -27047,13 +26946,13 @@ module switch_top (clk,
     .B(_11448_),
     .C(_11450_),
     .Y(_03426_));
- sky130_fd_sc_hd__nand2b_2 _15410_ (.A_N(\egress_out[0].u_egress.ques.g_class[0].u_fifo.full ),
+ sky130_fd_sc_hd__nand2b_1 _15410_ (.A_N(\egress_out[0].u_egress.ques.g_class[0].u_fifo.full ),
     .B(_03426_),
     .Y(_03427_));
  sky130_fd_sc_hd__nand2_1 _15411_ (.A(\g_in[1].u_voq.g_voq[2].u_fifo.memory[7] [15]),
     .B(_11472_),
     .Y(_11473_));
- sky130_fd_sc_hd__nor2_2 _15412_ (.A(_03427_),
+ sky130_fd_sc_hd__nor2_1 _15412_ (.A(_03427_),
     .B(_11453_),
     .Y(_03428_));
  sky130_fd_sc_hd__clkbuf_1 _15413_ (.A(_03428_),
@@ -27247,7 +27146,7 @@ module switch_top (clk,
     .Y(_03483_));
  sky130_fd_sc_hd__buf_2 _15478_ (.A(_11466_),
     .X(_11479_));
- sky130_fd_sc_hd__nor3_2 _15479_ (.A(_11447_),
+ sky130_fd_sc_hd__nor3_1 _15479_ (.A(_11447_),
     .B(_11448_),
     .C(_11561_),
     .Y(_03484_));
@@ -27291,7 +27190,7 @@ module switch_top (clk,
     .A1(\g_in[1].u_voq.g_voq[2].u_fifo.memory[1] [15]),
     .S(_11479_),
     .Y(_11480_));
- sky130_fd_sc_hd__nand3_2 _15490_ (.A(_03488_),
+ sky130_fd_sc_hd__nand3_1 _15490_ (.A(_03488_),
     .B(_03491_),
     .C(_03493_),
     .Y(drop[0]));
@@ -27328,9 +27227,9 @@ module switch_top (clk,
  sky130_fd_sc_hd__nor2_1 _15503_ (.A(_11566_),
     .B(_11565_),
     .Y(_03504_));
- sky130_fd_sc_hd__clkbuf_2 _15504_ (.A(_03504_),
+ sky130_fd_sc_hd__clkbuf_1 _15504_ (.A(_03504_),
     .X(_03505_));
- sky130_fd_sc_hd__buf_6 _15505_ (.A(_03505_),
+ sky130_fd_sc_hd__buf_2 _15505_ (.A(_03505_),
     .X(_03506_));
  sky130_fd_sc_hd__nand2_1 _15506_ (.A(\egress_out[0].u_egress.ques.fifo_head [79]),
     .B(_03506_),
@@ -27362,14 +27261,14 @@ module switch_top (clk,
     .A2(_01543_),
     .B1(_03513_),
     .Y(_03514_));
- sky130_fd_sc_hd__clkbuf_2 _15515_ (.A(_02812_),
+ sky130_fd_sc_hd__clkbuf_1 _15515_ (.A(_02812_),
     .X(_03515_));
  sky130_fd_sc_hd__clkbuf_2 _15516_ (.A(_03515_),
     .X(_03516_));
  sky130_fd_sc_hd__nand2_1 _15517_ (.A(_11566_),
     .B(_01540_),
     .Y(_03517_));
- sky130_fd_sc_hd__nor2_2 _15518_ (.A(\egress_out[0].u_egress.ques.fifo_empty [5]),
+ sky130_fd_sc_hd__nor2_1 _15518_ (.A(\egress_out[0].u_egress.ques.fifo_empty [5]),
     .B(_03517_),
     .Y(_03518_));
  sky130_fd_sc_hd__clkbuf_2 _15519_ (.A(_03518_),
@@ -27387,7 +27286,7 @@ module switch_top (clk,
     .A2(_11478_),
     .B1(_11482_),
     .Y(_11483_));
- sky130_fd_sc_hd__nand2_2 _15523_ (.A(_03514_),
+ sky130_fd_sc_hd__nand2_1 _15523_ (.A(_03514_),
     .B(_03521_),
     .Y(out_data[15]));
  sky130_fd_sc_hd__nand2_1 _15524_ (.A(\egress_out[2].u_egress.ques.fifo_head [79]),
@@ -27515,7 +27414,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__xnor2_1 _15558_ (.A(_03543_),
     .B(_03550_),
     .Y(_00922_));
- sky130_fd_sc_hd__nand2_2 _15559_ (.A(_11570_),
+ sky130_fd_sc_hd__nand2_1 _15559_ (.A(_11570_),
     .B(_11562_),
     .Y(_03551_));
  sky130_fd_sc_hd__buf_1 _15560_ (.A(\egress_out[0].u_egress.ques.g_class[6].u_fifo.wr_ptr [1]),
@@ -27523,7 +27422,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__nand2_1 _15561_ (.A(\egress_out[0].u_egress.ques.g_class[6].u_fifo.wr_ptr [2]),
     .B(_03552_),
     .Y(_03553_));
- sky130_fd_sc_hd__nor2_4 _15562_ (.A(_03551_),
+ sky130_fd_sc_hd__nor2_2 _15562_ (.A(_03551_),
     .B(_03553_),
     .Y(_01127_));
  sky130_fd_sc_hd__a41oi_1 _15563_ (.A1(_11570_),
@@ -27546,14 +27445,14 @@ module switch_top (clk,
     .Y(_11486_));
  sky130_fd_sc_hd__buf_1 _15568_ (.A(\egress_out[2].u_egress.ques.g_class[3].u_fifo.wr_ptr [0]),
     .X(_03556_));
- sky130_fd_sc_hd__nor2_2 _15569_ (.A(\egress_out[2].u_egress.ques.fifo_empty [3]),
+ sky130_fd_sc_hd__nor2_1 _15569_ (.A(\egress_out[2].u_egress.ques.fifo_empty [3]),
     .B(_11315_),
     .Y(_03557_));
- sky130_fd_sc_hd__a21oi_2 _15570_ (.A1(_03557_),
+ sky130_fd_sc_hd__a21oi_1 _15570_ (.A1(_03557_),
     .A2(_11316_),
     .B1(\egress_out[2].u_egress.ques.fifo_empty [3]),
     .Y(_03558_));
- sky130_fd_sc_hd__nor3_4 _15571_ (.A(\egress_out[2].u_egress.ques.g_class[3].u_fifo.full ),
+ sky130_fd_sc_hd__nor3_1 _15571_ (.A(\egress_out[2].u_egress.ques.g_class[3].u_fifo.full ),
     .B(_11292_),
     .C(_02279_),
     .Y(_03559_));
@@ -27622,7 +27521,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__nor2_1 _15587_ (.A(_03511_),
     .B(_03571_),
     .Y(\egress_out[0].u_egress.ques.g_class[0].u_fifo.full_next ));
- sky130_fd_sc_hd__nor2_1 _15588_ (.A(net87),
+ sky130_fd_sc_hd__nor2_1 _15588_ (.A(_11451_),
     .B(_11453_),
     .Y(\egress_out[0].u_egress.ques.g_class[0].u_fifo.empty_next ));
  sky130_fd_sc_hd__a21oi_1 _15589_ (.A1(\u_sched.acc_grant [11]),
@@ -28070,7 +27969,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__xnor2_1 _15712_ (.A(\egress_out[0].u_egress.ques.g_class[6].u_fifo.count [3]),
     .B(_03667_),
     .Y(_03668_));
- sky130_fd_sc_hd__buf_2 _15713_ (.A(_01542_),
+ sky130_fd_sc_hd__buf_1 _15713_ (.A(_01542_),
     .X(_03669_));
  sky130_fd_sc_hd__nand2_1 _15714_ (.A(\egress_out[0].u_egress.ques.g_class[6].u_fifo.count [0]),
     .B(_11562_),
@@ -28136,9 +28035,9 @@ module switch_top (clk,
  sky130_fd_sc_hd__nor2_1 _15729_ (.A(_03681_),
     .B(_03682_),
     .Y(_00911_));
- sky130_fd_sc_hd__nor3_4 _15730_ (.A(\egress_out[0].u_egress.ques.g_class[2].u_fifo.full ),
-    .B(_11560_),
-    .C(_11450_),
+ sky130_fd_sc_hd__nor3_1 _15730_ (.A(\egress_out[0].u_egress.ques.g_class[2].u_fifo.full ),
+    .B(_11450_),
+    .C(_11560_),
     .Y(_03683_));
  sky130_fd_sc_hd__nand4_1 _15731_ (.A(\egress_out[0].u_egress.ques.g_class[2].u_fifo.count [0]),
     .B(\egress_out[0].u_egress.ques.g_class[2].u_fifo.count [1]),
@@ -28409,11 +28308,11 @@ module switch_top (clk,
     .X(_03747_));
  sky130_fd_sc_hd__clkbuf_1 _15811_ (.A(_11504_),
     .X(_11508_));
- sky130_fd_sc_hd__clkbuf_8 _15812_ (.A(_03747_),
+ sky130_fd_sc_hd__clkbuf_1 _15812_ (.A(_03747_),
     .X(_03748_));
- sky130_fd_sc_hd__or3_4 _15813_ (.A(\egress_out[1].u_egress.ques.g_class[5].u_fifo.full ),
-    .B(_01632_),
-    .C(_01630_),
+ sky130_fd_sc_hd__or3_1 _15813_ (.A(\egress_out[1].u_egress.ques.g_class[5].u_fifo.full ),
+    .B(_01630_),
+    .C(_01632_),
     .X(_03749_));
  sky130_fd_sc_hd__a31oi_1 _15814_ (.A1(_01624_),
     .A2(_01626_),
@@ -28448,7 +28347,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__nor2_1 _15823_ (.A(_03516_),
     .B(_03756_),
     .Y(\egress_out[0].u_egress.ques.g_class[3].u_fifo.full_next ));
- sky130_fd_sc_hd__nor2_1 _15824_ (.A(net77),
+ sky130_fd_sc_hd__nor2_1 _15824_ (.A(_02815_),
     .B(_02813_),
     .Y(\egress_out[0].u_egress.ques.g_class[3].u_fifo.empty_next ));
  sky130_fd_sc_hd__a21oi_1 _15825_ (.A1(_02435_),
@@ -28463,12 +28362,12 @@ module switch_top (clk,
     .B(_11291_),
     .C(_02279_),
     .X(_03758_));
- sky130_fd_sc_hd__clkbuf_8 _15828_ (.A(_03758_),
+ sky130_fd_sc_hd__clkbuf_1 _15828_ (.A(_03758_),
     .X(_03759_));
- sky130_fd_sc_hd__nor2_8 _15829_ (.A(_03558_),
+ sky130_fd_sc_hd__nor2_4 _15829_ (.A(_03558_),
     .B(_03759_),
     .Y(_03760_));
- sky130_fd_sc_hd__nor2_2 _15830_ (.A(_03544_),
+ sky130_fd_sc_hd__nor2_1 _15830_ (.A(_03544_),
     .B(_03760_),
     .Y(_03761_));
  sky130_fd_sc_hd__nand2_1 _15831_ (.A(\egress_out[2].u_egress.ques.fifo_head [63]),
@@ -28877,7 +28776,7 @@ module switch_top (clk,
     .B(_11561_),
     .C(_03310_),
     .Y(_03854_));
- sky130_fd_sc_hd__clkbuf_4 _15948_ (.A(_03854_),
+ sky130_fd_sc_hd__clkbuf_1 _15948_ (.A(_03854_),
     .X(_03855_));
  sky130_fd_sc_hd__nand4_1 _15949_ (.A(\egress_out[0].u_egress.ques.g_class[5].u_fifo.count [2]),
     .B(\egress_out[0].u_egress.ques.g_class[5].u_fifo.count [1]),
@@ -29476,7 +29375,7 @@ module switch_top (clk,
     .B(_03983_),
     .Y(\egress_out[0].u_egress.ques.g_class[7].u_fifo.full_next ));
  sky130_fd_sc_hd__nor2_1 _16109_ (.A(_02895_),
-    .B(net82),
+    .B(_02896_),
     .Y(\egress_out[0].u_egress.ques.g_class[7].u_fifo.empty_next ));
  sky130_fd_sc_hd__nor2_1 _16110_ (.A(\egress_out[1].u_egress.ques.fifo_head [90]),
     .B(_03924_),
@@ -29644,11 +29543,11 @@ module switch_top (clk,
  sky130_fd_sc_hd__nor2_1 _16151_ (.A(\egress_out[1].u_egress.ques.fifo_empty [6]),
     .B(_02986_),
     .Y(_04015_));
- sky130_fd_sc_hd__clkbuf_2 _16152_ (.A(_04015_),
+ sky130_fd_sc_hd__clkbuf_1 _16152_ (.A(_04015_),
     .X(_04016_));
  sky130_fd_sc_hd__inv_1 _16153_ (.A(\egress_out[1].u_egress.ques.fifo_empty [6]),
     .Y(_04017_));
- sky130_fd_sc_hd__nor3_2 _16154_ (.A(_04017_),
+ sky130_fd_sc_hd__nor3_1 _16154_ (.A(_04017_),
     .B(\egress_out[1].u_egress.ques.fifo_empty [7]),
     .C(_02986_),
     .Y(_04018_));
@@ -29665,7 +29564,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__nor2_1 _16159_ (.A(\egress_out[1].u_egress.ques.fifo_empty [2]),
     .B(_11584_),
     .Y(_04022_));
- sky130_fd_sc_hd__clkbuf_2 _16160_ (.A(_04022_),
+ sky130_fd_sc_hd__clkbuf_1 _16160_ (.A(_04022_),
     .X(_04023_));
  sky130_fd_sc_hd__clkbuf_1 _16161_ (.A(_02601_),
     .X(_04024_));
@@ -29925,7 +29824,7 @@ module switch_top (clk,
     .A3(_04067_),
     .B1(\egress_out[2].u_egress.ques.fifo_empty [1]),
     .Y(_04088_));
- sky130_fd_sc_hd__nor3_4 _16240_ (.A(\egress_out[2].u_egress.ques.g_class[1].u_fifo.full ),
+ sky130_fd_sc_hd__nor3_2 _16240_ (.A(\egress_out[2].u_egress.ques.g_class[1].u_fifo.full ),
     .B(_11292_),
     .C(_11433_),
     .Y(_04089_));
@@ -29936,7 +29835,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__nand2_1 _16242_ (.A(_04086_),
     .B(_04090_),
     .Y(_04091_));
- sky130_fd_sc_hd__nand2_4 _16243_ (.A(_04087_),
+ sky130_fd_sc_hd__nand2_1 _16243_ (.A(_04087_),
     .B(_04089_),
     .Y(_04092_));
  sky130_fd_sc_hd__nand2b_1 _16244_ (.A_N(\egress_out[2].u_egress.ques.g_class[1].u_fifo.wr_ptr [2]),
@@ -29946,7 +29845,7 @@ module switch_top (clk,
     .A2(_11542_),
     .B1(_11545_),
     .Y(_01056_));
- sky130_fd_sc_hd__nor2_4 _16246_ (.A(_04092_),
+ sky130_fd_sc_hd__nor2_2 _16246_ (.A(_04092_),
     .B(_04093_),
     .Y(_01211_));
  sky130_fd_sc_hd__a22o_1 _16247_ (.A1(\egress_out[2].u_egress.ques.g_class[1].u_fifo.wr_ptr [2]),
@@ -29971,7 +29870,7 @@ module switch_top (clk,
     .B(_04097_),
     .Y(\egress_out[1].u_egress.ques.g_class[0].u_fifo.full_next ));
  sky130_fd_sc_hd__nor2_1 _16253_ (.A(_02004_),
-    .B(net60),
+    .B(_02005_),
     .Y(\egress_out[1].u_egress.ques.g_class[0].u_fifo.empty_next ));
  sky130_fd_sc_hd__buf_1 _16254_ (.A(\egress_out[0].u_egress.ques.g_class[2].u_fifo.wr_ptr [1]),
     .X(_04098_));
@@ -30010,7 +29909,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__nand2_1 _16265_ (.A(_03801_),
     .B(_03816_),
     .Y(_04106_));
- sky130_fd_sc_hd__nand2b_4 _16266_ (.A_N(\egress_out[0].u_egress.ques.g_class[4].u_fifo.full ),
+ sky130_fd_sc_hd__nand2b_1 _16266_ (.A_N(\egress_out[0].u_egress.ques.g_class[4].u_fifo.full ),
     .B(_03484_),
     .Y(_04107_));
  sky130_fd_sc_hd__a221oi_1 _16267_ (.A1(\g_in[2].u_voq.g_voq[3].u_fifo.memory[2] [1]),
@@ -30032,7 +29931,7 @@ module switch_top (clk,
     .A3(_03256_),
     .B1(\egress_out[1].u_egress.ques.fifo_empty [1]),
     .Y(_04109_));
- sky130_fd_sc_hd__nor2_1 _16271_ (.A(net83),
+ sky130_fd_sc_hd__nor2_1 _16271_ (.A(_02010_),
     .B(_04109_),
     .Y(\egress_out[1].u_egress.ques.g_class[1].u_fifo.empty_next ));
  sky130_fd_sc_hd__clkbuf_1 _16272_ (.A(\u_sched.g_out[3].gp [0]),
@@ -30140,7 +30039,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__nand2_1 _16302_ (.A(_04124_),
     .B(_04132_),
     .Y(_00874_));
- sky130_fd_sc_hd__clkbuf_2 _16303_ (.A(_04023_),
+ sky130_fd_sc_hd__clkbuf_1 _16303_ (.A(_04023_),
     .X(_04133_));
  sky130_fd_sc_hd__nor3_4 _16304_ (.A(\egress_out[1].u_egress.ques.g_class[2].u_fifo.full ),
     .B(_11576_),
@@ -30353,7 +30252,7 @@ module switch_top (clk,
     .A2(_04176_),
     .B1(_04178_),
     .Y(_00872_));
- sky130_fd_sc_hd__clkbuf_2 _16360_ (.A(_02189_),
+ sky130_fd_sc_hd__clkbuf_1 _16360_ (.A(_02189_),
     .X(_04179_));
  sky130_fd_sc_hd__nand4_1 _16361_ (.A(\egress_out[1].u_egress.ques.g_class[3].u_fifo.count [0]),
     .B(\egress_out[1].u_egress.ques.g_class[3].u_fifo.count [1]),
@@ -30417,12 +30316,12 @@ module switch_top (clk,
     .Y(_11557_));
  sky130_fd_sc_hd__buf_1 _16379_ (.A(\egress_out[1].u_egress.ques.g_class[5].u_fifo.wr_ptr [0]),
     .X(_04192_));
- sky130_fd_sc_hd__a21oi_1 _16380_ (.A1(net55),
+ sky130_fd_sc_hd__a21oi_1 _16380_ (.A1(_01633_),
     .A2(_03750_),
     .B1(_04192_),
     .Y(_04193_));
  sky130_fd_sc_hd__nand3_1 _16381_ (.A(_04192_),
-    .B(net55),
+    .B(_01633_),
     .C(_03750_),
     .Y(_04194_));
  sky130_fd_sc_hd__nor2b_1 _16382_ (.A(_04193_),
@@ -30590,7 +30489,7 @@ module switch_top (clk,
     .Y(_04236_));
  sky130_fd_sc_hd__clkbuf_1 _16432_ (.A(_04211_),
     .X(_04237_));
- sky130_fd_sc_hd__nand2_4 _16433_ (.A(eg_in_valid[0]),
+ sky130_fd_sc_hd__nand2_1 _16433_ (.A(eg_in_valid[0]),
     .B(eg_in_data[2]),
     .Y(_11561_));
  sky130_fd_sc_hd__nand2_1 _16434_ (.A(in_data[15]),
@@ -30625,20 +30524,20 @@ module switch_top (clk,
     .S(_04065_),
     .Y(_04243_));
  sky130_fd_sc_hd__or3_4 _16441_ (.A(\egress_out[2].u_egress.ques.g_class[1].u_fifo.full ),
-    .B(_11433_),
-    .C(_11292_),
+    .B(_11292_),
+    .C(_11433_),
     .X(_04244_));
- sky130_fd_sc_hd__nor2_4 _16442_ (.A(_04088_),
+ sky130_fd_sc_hd__nor2_1 _16442_ (.A(_04088_),
     .B(_04244_),
     .Y(_04245_));
  sky130_fd_sc_hd__nor2_1 _16443_ (.A(_04068_),
     .B(_04245_),
     .Y(_04246_));
- sky130_fd_sc_hd__nor3_4 _16444_ (.A(\egress_out[0].u_egress.ques.g_class[6].u_fifo.full ),
+ sky130_fd_sc_hd__nor3_2 _16444_ (.A(\egress_out[0].u_egress.ques.g_class[6].u_fifo.full ),
     .B(_11560_),
     .C(_11561_),
     .Y(_11562_));
- sky130_fd_sc_hd__buf_6 _16445_ (.A(_04246_),
+ sky130_fd_sc_hd__buf_2 _16445_ (.A(_04246_),
     .X(_04247_));
  sky130_fd_sc_hd__a22oi_1 _16446_ (.A1(_02554_),
     .A2(_04245_),
@@ -30907,7 +30806,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__nor2_1 _16517_ (.A(_01629_),
     .B(_04301_),
     .Y(\egress_out[1].u_egress.ques.g_class[5].u_fifo.full_next ));
- sky130_fd_sc_hd__nor2_1 _16518_ (.A(net55),
+ sky130_fd_sc_hd__nor2_1 _16518_ (.A(_01633_),
     .B(_03750_),
     .Y(\egress_out[1].u_egress.ques.g_class[5].u_fifo.empty_next ));
  sky130_fd_sc_hd__buf_1 _16519_ (.A(\egress_out[2].u_egress.ques.g_class[0].u_fifo.wr_ptr [1]),
@@ -31049,7 +30948,7 @@ module switch_top (clk,
     .B2(\egress_out[3].u_egress.ques.fifo_head [74]),
     .C1(_04327_),
     .X(_00859_));
- sky130_fd_sc_hd__buf_4 _16553_ (.A(_04015_),
+ sky130_fd_sc_hd__buf_1 _16553_ (.A(_04015_),
     .X(_04328_));
  sky130_fd_sc_hd__nand4_1 _16554_ (.A(\egress_out[1].u_egress.ques.g_class[6].u_fifo.count [0]),
     .B(\egress_out[1].u_egress.ques.g_class[6].u_fifo.count [1]),
@@ -31190,7 +31089,7 @@ module switch_top (clk,
     .C1(_04355_),
     .C2(_11378_),
     .Y(_04356_));
- sky130_fd_sc_hd__clkbuf_8 _16589_ (.A(eg_in_data[16]),
+ sky130_fd_sc_hd__clkbuf_2 _16589_ (.A(eg_in_data[16]),
     .X(_11574_));
  sky130_fd_sc_hd__nand2_1 _16590_ (.A(_04345_),
     .B(_04356_),
@@ -31233,7 +31132,7 @@ module switch_top (clk,
     .B1(_11421_),
     .B2(\egress_out[2].u_egress.ques.g_class[5].u_fifo.memory[7] [14]),
     .Y(_04364_));
- sky130_fd_sc_hd__buf_6 _16600_ (.A(eg_in_data[17]),
+ sky130_fd_sc_hd__buf_2 _16600_ (.A(eg_in_data[17]),
     .X(_11575_));
  sky130_fd_sc_hd__o211ai_1 _16601_ (.A1(_11401_),
     .A2(_04363_),
@@ -31321,7 +31220,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__nand2_1 _16621_ (.A(_04372_),
     .B(_04382_),
     .Y(\u_xbar.out_data [0]));
- sky130_fd_sc_hd__nand2b_4 _16622_ (.A_N(eg_in_data[18]),
+ sky130_fd_sc_hd__nand2b_1 _16622_ (.A_N(eg_in_data[18]),
     .B(eg_in_valid[1]),
     .Y(_11577_));
  sky130_fd_sc_hd__nand2_1 _16623_ (.A(_01807_),
@@ -31361,7 +31260,7 @@ module switch_top (clk,
     .B1(_02828_),
     .B2(\egress_out[0].u_egress.ques.g_class[3].u_fifo.memory[6] [11]),
     .Y(_04391_));
- sky130_fd_sc_hd__clkbuf_4 _16633_ (.A(_11577_),
+ sky130_fd_sc_hd__clkbuf_1 _16633_ (.A(_11577_),
     .X(_11578_));
  sky130_fd_sc_hd__nand3_1 _16634_ (.A(_02832_),
     .B(_04390_),
@@ -31470,8 +31369,8 @@ module switch_top (clk,
     .D_N(\egress_out[1].u_egress.ques.g_class[7].u_fifo.count [0]),
     .X(_04415_));
  sky130_fd_sc_hd__nor3_2 _16663_ (.A(_04017_),
-    .B(_04415_),
-    .C(_02986_),
+    .B(_02986_),
+    .C(_04415_),
     .Y(_04416_));
  sky130_fd_sc_hd__nor2_1 _16664_ (.A(\egress_out[1].u_egress.ques.fifo_empty [7]),
     .B(_04416_),
@@ -31610,7 +31509,7 @@ module switch_top (clk,
     .B1(_04442_),
     .B2(\egress_out[2].u_egress.ques.g_class[1].u_fifo.full ),
     .X(_04443_));
- sky130_fd_sc_hd__nand3_4 _16700_ (.A(\egress_out[1].u_egress.ques.fifo_empty [0]),
+ sky130_fd_sc_hd__nand3_2 _16700_ (.A(\egress_out[1].u_egress.ques.fifo_empty [0]),
     .B(\egress_out[1].u_egress.ques.fifo_empty [1]),
     .C(out_ready[1]),
     .Y(_11584_));
@@ -31620,7 +31519,7 @@ module switch_top (clk,
     .B2(\egress_out[2].u_egress.ques.g_class[3].u_fifo.full ),
     .C1(_04443_),
     .Y(_04444_));
- sky130_fd_sc_hd__nand3_2 _16702_ (.A(_04436_),
+ sky130_fd_sc_hd__nand3_1 _16702_ (.A(_04436_),
     .B(_04439_),
     .C(_04444_),
     .Y(drop[2]));
@@ -31665,7 +31564,7 @@ module switch_top (clk,
     .A2(_04448_),
     .B1(_04454_),
     .Y(_04455_));
- sky130_fd_sc_hd__nand2_2 _16715_ (.A(_04447_),
+ sky130_fd_sc_hd__nand2_1 _16715_ (.A(_04447_),
     .B(_04455_),
     .Y(out_data[47]));
  sky130_fd_sc_hd__buf_1 _16716_ (.A(\g_in[1].u_voq.g_voq[3].u_fifo.wr_ptr [2]),
@@ -31766,7 +31665,7 @@ module switch_top (clk,
     .B(_11450_),
     .C(_03310_),
     .X(_04476_));
- sky130_fd_sc_hd__nor2_4 _16741_ (.A(_03309_),
+ sky130_fd_sc_hd__nor2_1 _16741_ (.A(_03309_),
     .B(_04476_),
     .Y(_04477_));
  sky130_fd_sc_hd__nor2_1 _16742_ (.A(_03151_),
@@ -31808,7 +31707,7 @@ module switch_top (clk,
     .X(_11589_));
  sky130_fd_sc_hd__clkbuf_1 _16756_ (.A(_04487_),
     .X(_04488_));
- sky130_fd_sc_hd__nor3_2 _16757_ (.A(_04017_),
+ sky130_fd_sc_hd__nor3_1 _16757_ (.A(_04017_),
     .B(\egress_out[1].u_egress.ques.fifo_empty [7]),
     .C(_02986_),
     .Y(_04489_));
@@ -31881,7 +31780,7 @@ module switch_top (clk,
     .X(_04502_));
  sky130_fd_sc_hd__clkbuf_1 _16777_ (.A(_11590_),
     .X(_11591_));
- sky130_fd_sc_hd__nand2_2 _16778_ (.A(\egress_out[1].u_egress.ques.g_class[7].u_fifo.wr_ptr [0]),
+ sky130_fd_sc_hd__nand2_1 _16778_ (.A(\egress_out[1].u_egress.ques.g_class[7].u_fifo.wr_ptr [0]),
     .B(_04395_),
     .Y(_04503_));
  sky130_fd_sc_hd__nor3_1 _16779_ (.A(\egress_out[1].u_egress.ques.fifo_empty [7]),
@@ -31894,7 +31793,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__nand2b_1 _16781_ (.A_N(\egress_out[1].u_egress.ques.g_class[7].u_fifo.wr_ptr [2]),
     .B(_04502_),
     .Y(_04506_));
- sky130_fd_sc_hd__nor2_4 _16782_ (.A(_04503_),
+ sky130_fd_sc_hd__nor2_2 _16782_ (.A(_04503_),
     .B(_04506_),
     .Y(_01195_));
  sky130_fd_sc_hd__a22o_1 _16783_ (.A1(\egress_out[1].u_egress.ques.g_class[7].u_fifo.wr_ptr [2]),
@@ -32423,7 +32322,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__and2_1 _16921_ (.A(_03279_),
     .B(_03281_),
     .X(_04612_));
- sky130_fd_sc_hd__nand2_4 _16922_ (.A(_11393_),
+ sky130_fd_sc_hd__nand2_1 _16922_ (.A(_11393_),
     .B(_11394_),
     .Y(_11603_));
  sky130_fd_sc_hd__nand2_1 _16923_ (.A(\g_in[3].u_voq.g_voq[2].u_fifo.wr_ptr [0]),
@@ -32462,7 +32361,7 @@ module switch_top (clk,
     .S0(_11235_),
     .S1(_11233_),
     .X(_04618_));
- sky130_fd_sc_hd__nand2_4 _16933_ (.A(eg_in_valid[3]),
+ sky130_fd_sc_hd__nand2_2 _16933_ (.A(eg_in_valid[3]),
     .B(eg_in_data[50]),
     .Y(_11604_));
  sky130_fd_sc_hd__mux4_2 _16934_ (.A0(\g_in[2].u_voq.g_voq[0].u_fifo.memory[1] [8]),
@@ -32514,7 +32413,7 @@ module switch_top (clk,
     .B1(_04413_),
     .B2(\g_in[2].u_voq.fifo_head [9]),
     .Y(_04626_));
- sky130_fd_sc_hd__or3_4 _16944_ (.A(\egress_out[3].u_egress.ques.g_class[7].u_fifo.full ),
+ sky130_fd_sc_hd__or3_1 _16944_ (.A(\egress_out[3].u_egress.ques.g_class[7].u_fifo.full ),
     .B(_11603_),
     .C(_11604_),
     .X(_11605_));
@@ -32556,7 +32455,7 @@ module switch_top (clk,
     .B2(\egress_out[0].u_egress.ques.g_class[3].u_fifo.memory[2] [5]),
     .C1(_02838_),
     .Y(_04635_));
- sky130_fd_sc_hd__clkbuf_16 _16955_ (.A(_11605_),
+ sky130_fd_sc_hd__clkbuf_4 _16955_ (.A(_11605_),
     .X(_01456_));
  sky130_fd_sc_hd__o21ai_1 _16956_ (.A1(_02819_),
     .A2(_04634_),
@@ -32615,7 +32514,7 @@ module switch_top (clk,
     .B2(\g_in[2].u_voq.fifo_head [10]),
     .C1(_04644_),
     .X(_00829_));
- sky130_fd_sc_hd__nor2_1 _16969_ (.A(net53),
+ sky130_fd_sc_hd__nor2_1 _16969_ (.A(_02167_),
     .B(_02461_),
     .Y(\egress_out[2].u_egress.ques.g_class[4].u_fifo.empty_next ));
  sky130_fd_sc_hd__or3_4 _16970_ (.A(\egress_out[1].u_egress.ques.g_class[7].u_fifo.full ),
@@ -33040,7 +32939,7 @@ module switch_top (clk,
     .Y(_00818_));
  sky130_fd_sc_hd__clkbuf_1 _17089_ (.A(\egress_out[3].u_egress.ques.g_class[7].u_fifo.rd_ptr [0]),
     .X(_01468_));
- sky130_fd_sc_hd__buf_4 _17090_ (.A(\egress_out[1].u_egress.ques.g_class[6].u_fifo.wr_ptr [0]),
+ sky130_fd_sc_hd__buf_1 _17090_ (.A(\egress_out[1].u_egress.ques.g_class[6].u_fifo.wr_ptr [0]),
     .X(_04738_));
  sky130_fd_sc_hd__nand2_2 _17091_ (.A(_04738_),
     .B(_02983_),
@@ -33050,7 +32949,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__nand2_1 _17093_ (.A(_04740_),
     .B(\egress_out[1].u_egress.ques.g_class[6].u_fifo.wr_ptr [2]),
     .Y(_04741_));
- sky130_fd_sc_hd__nor2_8 _17094_ (.A(_04739_),
+ sky130_fd_sc_hd__nor2_4 _17094_ (.A(_04739_),
     .B(_04741_),
     .Y(_01191_));
  sky130_fd_sc_hd__and3_1 _17095_ (.A(_04738_),
@@ -33428,7 +33327,7 @@ module switch_top (clk,
     .B1(_04829_),
     .Y(_00810_));
  sky130_fd_sc_hd__nor2_1 _17206_ (.A(_02278_),
-    .B(net94),
+    .B(_02280_),
     .Y(\egress_out[2].u_egress.ques.g_class[7].u_fifo.empty_next ));
  sky130_fd_sc_hd__nand2_1 _17207_ (.A(\egress_out[2].u_egress.ques.fifo_head [71]),
     .B(_02873_),
@@ -33673,7 +33572,7 @@ module switch_top (clk,
     .X(_04882_));
  sky130_fd_sc_hd__a31o_1 _17273_ (.A1(\egress_out[1].u_egress.ques.g_class[0].u_fifo.count [1]),
     .A2(\egress_out[1].u_egress.ques.g_class[0].u_fifo.count [0]),
-    .A3(net60),
+    .A3(_02005_),
     .B1(\egress_out[1].u_egress.ques.g_class[0].u_fifo.count [2]),
     .X(_04883_));
  sky130_fd_sc_hd__nand2_1 _17274_ (.A(_04095_),
@@ -33803,7 +33702,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__nor2_1 _17306_ (.A(\egress_out[3].u_egress.ques.fifo_empty [7]),
     .B(_01462_),
     .Y(_04909_));
- sky130_fd_sc_hd__clkbuf_2 _17307_ (.A(_04909_),
+ sky130_fd_sc_hd__clkbuf_1 _17307_ (.A(_04909_),
     .X(_04910_));
  sky130_fd_sc_hd__nand2_2 _17308_ (.A(\egress_out[3].u_egress.ques.fifo_empty [4]),
     .B(_01457_),
@@ -33811,7 +33710,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__nor2_2 _17309_ (.A(\egress_out[3].u_egress.ques.fifo_empty [5]),
     .B(_04911_),
     .Y(_04912_));
- sky130_fd_sc_hd__buf_2 _17310_ (.A(_04912_),
+ sky130_fd_sc_hd__buf_1 _17310_ (.A(_04912_),
     .X(_04913_));
  sky130_fd_sc_hd__o21ai_1 _17311_ (.A1(_01470_),
     .A2(\egress_out[3].u_egress.ques.g_class[7].u_fifo.memory[4] [12]),
@@ -33825,7 +33724,7 @@ module switch_top (clk,
     .Y(_04915_));
  sky130_fd_sc_hd__buf_1 _17314_ (.A(_04915_),
     .X(_04916_));
- sky130_fd_sc_hd__clkbuf_2 _17315_ (.A(_02033_),
+ sky130_fd_sc_hd__clkbuf_1 _17315_ (.A(_02033_),
     .X(_04917_));
  sky130_fd_sc_hd__a222oi_1 _17316_ (.A1(\egress_out[3].u_egress.ques.fifo_head [79]),
     .A2(_04914_),
@@ -33841,7 +33740,7 @@ module switch_top (clk,
     .X(_04920_));
  sky130_fd_sc_hd__clkbuf_1 _17319_ (.A(_02805_),
     .X(_04921_));
- sky130_fd_sc_hd__nor2b_4 _17320_ (.A(\egress_out[3].u_egress.ques.fifo_empty [6]),
+ sky130_fd_sc_hd__nor2b_2 _17320_ (.A(\egress_out[3].u_egress.ques.fifo_empty [6]),
     .B_N(_01800_),
     .Y(_04922_));
  sky130_fd_sc_hd__clkbuf_8 _17321_ (.A(_04922_),
@@ -33852,11 +33751,11 @@ module switch_top (clk,
     .A2(_04920_),
     .B1(_04921_),
     .B2(\egress_out[3].u_egress.ques.fifo_head [47]),
-    .C1(net32),
+    .C1(_04923_),
     .C2(\egress_out[3].u_egress.ques.fifo_head [111]),
     .Y(_04924_));
- sky130_fd_sc_hd__nand2_1 _17324_ (.A(_04924_),
-    .B(_04918_),
+ sky130_fd_sc_hd__nand2_1 _17324_ (.A(_04918_),
+    .B(_04924_),
     .Y(_04925_));
  sky130_fd_sc_hd__a221o_2 _17325_ (.A1(\egress_out[3].u_egress.ques.fifo_head [127]),
     .A2(_04910_),
@@ -33866,7 +33765,7 @@ module switch_top (clk,
     .X(out_data[63]));
  sky130_fd_sc_hd__buf_1 _17326_ (.A(\g_in[3].u_voq.g_voq[1].u_fifo.wr_ptr [1]),
     .X(_04926_));
- sky130_fd_sc_hd__nand2_2 _17327_ (.A(\g_in[3].u_voq.g_voq[1].u_fifo.wr_ptr [0]),
+ sky130_fd_sc_hd__nand2_1 _17327_ (.A(\g_in[3].u_voq.g_voq[1].u_fifo.wr_ptr [0]),
     .B(_02016_),
     .Y(_04927_));
  sky130_fd_sc_hd__nor2_1 _17328_ (.A(_04162_),
@@ -34013,7 +33912,7 @@ module switch_top (clk,
     .X(_04957_));
  sky130_fd_sc_hd__nand4_1 _17369_ (.A(_11454_),
     .B(_04957_),
-    .C(net87),
+    .C(_11451_),
     .D(_11453_),
     .Y(_04958_));
  sky130_fd_sc_hd__xnor2_1 _17370_ (.A(\egress_out[0].u_egress.ques.g_class[0].u_fifo.wr_ptr [2]),
@@ -34068,7 +33967,7 @@ module switch_top (clk,
     .B(_11258_),
     .C(_04458_),
     .Y(_01387_));
- sky130_fd_sc_hd__nand2_4 _17383_ (.A(_04192_),
+ sky130_fd_sc_hd__nand2_2 _17383_ (.A(_04192_),
     .B(_01633_),
     .Y(_04968_));
  sky130_fd_sc_hd__buf_1 _17384_ (.A(\egress_out[1].u_egress.ques.g_class[5].u_fifo.wr_ptr [1]),
@@ -34081,7 +33980,7 @@ module switch_top (clk,
     .Y(_01183_));
  sky130_fd_sc_hd__a41oi_1 _17387_ (.A1(_04192_),
     .A2(_04969_),
-    .A3(net55),
+    .A3(_01633_),
     .A4(_03750_),
     .B1(\egress_out[1].u_egress.ques.g_class[5].u_fifo.wr_ptr [2]),
     .Y(_04971_));
@@ -34366,7 +34265,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__nor2_1 _17460_ (.A(_05026_),
     .B(_05027_),
     .Y(_00792_));
- sky130_fd_sc_hd__clkbuf_2 _17461_ (.A(_04921_),
+ sky130_fd_sc_hd__clkbuf_1 _17461_ (.A(_04921_),
     .X(_05028_));
  sky130_fd_sc_hd__nand4_1 _17462_ (.A(\egress_out[3].u_egress.ques.g_class[2].u_fifo.count [0]),
     .B(\egress_out[3].u_egress.ques.g_class[2].u_fifo.count [1]),
@@ -34553,7 +34452,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__nand2_1 _17510_ (.A(\egress_out[3].u_egress.ques.g_class[1].u_fifo.memory[7] [15]),
     .B(_02283_),
     .Y(_05066_));
- sky130_fd_sc_hd__clkbuf_2 _17511_ (.A(in_dst[0]),
+ sky130_fd_sc_hd__clkbuf_1 _17511_ (.A(in_dst[0]),
     .X(_01505_));
  sky130_fd_sc_hd__nand2_1 _17512_ (.A(\egress_out[3].u_egress.ques.g_class[1].u_fifo.memory[6] [15]),
     .B(_02304_),
@@ -34652,9 +34551,9 @@ module switch_top (clk,
  sky130_fd_sc_hd__xnor2_1 _17536_ (.A(\g_in[3].u_voq.g_voq[0].u_fifo.wr_ptr [2]),
     .B(_05086_),
     .Y(_00787_));
- sky130_fd_sc_hd__buf_2 _17537_ (.A(_04914_),
+ sky130_fd_sc_hd__buf_1 _17537_ (.A(_04914_),
     .X(_05087_));
- sky130_fd_sc_hd__clkbuf_2 _17538_ (.A(_05087_),
+ sky130_fd_sc_hd__clkbuf_1 _17538_ (.A(_05087_),
     .X(_05088_));
  sky130_fd_sc_hd__nand4_1 _17539_ (.A(\egress_out[3].u_egress.ques.g_class[4].u_fifo.count [0]),
     .B(\egress_out[3].u_egress.ques.g_class[4].u_fifo.count [1]),
@@ -34941,7 +34840,7 @@ module switch_top (clk,
     .A2(_05144_),
     .B1(_05145_),
     .Y(_00780_));
- sky130_fd_sc_hd__clkbuf_8 _17613_ (.A(_04913_),
+ sky130_fd_sc_hd__clkbuf_2 _17613_ (.A(_04913_),
     .X(_05146_));
  sky130_fd_sc_hd__nor3_2 _17614_ (.A(\egress_out[3].u_egress.ques.g_class[5].u_fifo.full ),
     .B(_11604_),
@@ -35255,7 +35154,7 @@ module switch_top (clk,
     .X(_05224_));
  sky130_fd_sc_hd__clkbuf_1 _17711_ (.A(_01522_),
     .X(_01523_));
- sky130_fd_sc_hd__nand4_1 _17712_ (.A(net25),
+ sky130_fd_sc_hd__nand4_1 _17712_ (.A(_03519_),
     .B(_05219_),
     .C(_05221_),
     .D(_05223_),
@@ -35263,7 +35162,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__nand2_1 _17713_ (.A(_05224_),
     .B(_05225_),
     .Y(\egress_out[0].u_egress.ques.g_class[5].u_fifo.count_next [2]));
- sky130_fd_sc_hd__buf_12 _17714_ (.A(_04923_),
+ sky130_fd_sc_hd__buf_6 _17714_ (.A(_04923_),
     .X(_05226_));
  sky130_fd_sc_hd__nand4_1 _17715_ (.A(\egress_out[3].u_egress.ques.g_class[6].u_fifo.count [1]),
     .B(\egress_out[3].u_egress.ques.g_class[6].u_fifo.count [0]),
@@ -35366,7 +35265,7 @@ module switch_top (clk,
     .B1(_05245_),
     .B2(\g_in[2].u_voq.g_voq[0].u_fifo.wr_ptr [2]),
     .X(_00771_));
- sky130_fd_sc_hd__buf_2 _17743_ (.A(_04909_),
+ sky130_fd_sc_hd__buf_1 _17743_ (.A(_04909_),
     .X(_05246_));
  sky130_fd_sc_hd__clkbuf_1 _17744_ (.A(_01525_),
     .X(_01526_));
@@ -36018,9 +35917,9 @@ module switch_top (clk,
  sky130_fd_sc_hd__nand2_1 _17910_ (.A(\g_in[1].u_voq.fifo_head [55]),
     .B(_02021_),
     .Y(_05375_));
- sky130_fd_sc_hd__and3_1 _17911_ (.A(_11564_),
+ sky130_fd_sc_hd__and3_1 _17911_ (.A(\egress_out[0].u_egress.ques.fifo_empty [2]),
     .B(\egress_out[0].u_egress.ques.fifo_empty [3]),
-    .C(\egress_out[0].u_egress.ques.fifo_empty [2]),
+    .C(_11564_),
     .X(_01540_));
  sky130_fd_sc_hd__a222oi_1 _17912_ (.A1(\g_in[1].u_voq.fifo_head [7]),
     .A2(_01551_),
@@ -36148,7 +36047,7 @@ module switch_top (clk,
     .B2(\egress_out[0].u_egress.ques.g_class[0].u_fifo.memory[3] [8]),
     .C1(_04853_),
     .Y(_05403_));
- sky130_fd_sc_hd__buf_2 _17944_ (.A(_01542_),
+ sky130_fd_sc_hd__buf_1 _17944_ (.A(_01542_),
     .X(_01543_));
  sky130_fd_sc_hd__clkbuf_1 _17945_ (.A(_03432_),
     .X(_05404_));
@@ -37171,7 +37070,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__xnor2_1 _18213_ (.A(_02130_),
     .B(_03701_),
     .Y(\g_in[0].u_voq.g_voq[3].u_fifo.count_next [0]));
- sky130_fd_sc_hd__nand2_2 _18214_ (.A(_01803_),
+ sky130_fd_sc_hd__nand2_1 _18214_ (.A(_01803_),
     .B(_01799_),
     .Y(_05613_));
  sky130_fd_sc_hd__buf_1 _18215_ (.A(\egress_out[3].u_egress.ques.g_class[6].u_fifo.wr_ptr [1]),
@@ -37374,7 +37273,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__nor2b_1 _18273_ (.A(_01801_),
     .B_N(_04922_),
     .Y(_05659_));
- sky130_fd_sc_hd__buf_4 _18274_ (.A(_05659_),
+ sky130_fd_sc_hd__buf_2 _18274_ (.A(_05659_),
     .X(_05660_));
  sky130_fd_sc_hd__clkbuf_1 _18275_ (.A(\egress_out[3].u_egress.ques.g_class[6].u_fifo.rd_ptr [1]),
     .X(_05661_));
@@ -37854,7 +37753,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__xor2_1 _18402_ (.A(\g_in[3].u_voq.g_voq[2].u_fifo.wr_ptr [0]),
     .B(_04612_),
     .X(_00721_));
- sky130_fd_sc_hd__or3_4 _18403_ (.A(\egress_out[2].u_egress.ques.g_class[6].u_fifo.full ),
+ sky130_fd_sc_hd__or3_1 _18403_ (.A(\egress_out[2].u_egress.ques.g_class[6].u_fifo.full ),
     .B(_11435_),
     .C(_01694_),
     .X(_05762_));
@@ -38285,11 +38184,11 @@ module switch_top (clk,
     .A1(_05849_),
     .S(_02077_),
     .Y(_05850_));
- sky130_fd_sc_hd__or3_4 _18513_ (.A(\egress_out[1].u_egress.ques.g_class[3].u_fifo.full ),
+ sky130_fd_sc_hd__or3_1 _18513_ (.A(\egress_out[1].u_egress.ques.g_class[3].u_fifo.full ),
     .B(_11578_),
     .C(_02191_),
     .X(_05851_));
- sky130_fd_sc_hd__clkbuf_16 _18514_ (.A(_05851_),
+ sky130_fd_sc_hd__clkbuf_2 _18514_ (.A(_05851_),
     .X(_05852_));
  sky130_fd_sc_hd__nor2_4 _18515_ (.A(_02190_),
     .B(_05852_),
@@ -38520,13 +38419,13 @@ module switch_top (clk,
  sky130_fd_sc_hd__nand2_1 _18583_ (.A(_05903_),
     .B(_05904_),
     .Y(_05905_));
- sky130_fd_sc_hd__nand2_2 _18584_ (.A(\g_in[0].u_voq.g_voq[3].u_fifo.wr_ptr [0]),
+ sky130_fd_sc_hd__nand2_1 _18584_ (.A(\g_in[0].u_voq.g_voq[3].u_fifo.wr_ptr [0]),
     .B(_01893_),
     .Y(_05906_));
  sky130_fd_sc_hd__buf_1 _18585_ (.A(\g_in[0].u_voq.g_voq[3].u_fifo.wr_ptr [1]),
     .X(_05907_));
- sky130_fd_sc_hd__nor3b_4 _18586_ (.A(_05903_),
-    .B(_05906_),
+ sky130_fd_sc_hd__nor3b_4 _18586_ (.A(_05906_),
+    .B(_05903_),
     .C_N(_05907_),
     .Y(_01355_));
  sky130_fd_sc_hd__nand2_1 _18587_ (.A(_01890_),
@@ -38551,7 +38450,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__xnor2_1 _18594_ (.A(_05910_),
     .B(_05912_),
     .Y(_00708_));
- sky130_fd_sc_hd__nand2_2 _18595_ (.A(\egress_out[3].u_egress.ques.g_class[5].u_fifo.wr_ptr [0]),
+ sky130_fd_sc_hd__nand2_1 _18595_ (.A(\egress_out[3].u_egress.ques.g_class[5].u_fifo.wr_ptr [0]),
     .B(_05147_),
     .Y(_05913_));
  sky130_fd_sc_hd__buf_1 _18596_ (.A(\egress_out[3].u_egress.ques.g_class[5].u_fifo.wr_ptr [1]),
@@ -38610,7 +38509,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__buf_1 _18609_ (.A(\egress_out[1].u_egress.ques.g_class[1].u_fifo.wr_ptr [0]),
     .X(_05923_));
  sky130_fd_sc_hd__and3_1 _18610_ (.A(_05923_),
-    .B(net83),
+    .B(_02010_),
     .C(_04109_),
     .X(_05924_));
  sky130_fd_sc_hd__a21oi_1 _18611_ (.A1(_01598_),
@@ -38956,7 +38855,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__buf_1 _18697_ (.A(\egress_out[0].u_egress.ques.g_class[3].u_fifo.wr_ptr [0]),
     .X(_05990_));
  sky130_fd_sc_hd__nand3_1 _18698_ (.A(_05990_),
-    .B(net77),
+    .B(_02815_),
     .C(_02813_),
     .Y(_05991_));
  sky130_fd_sc_hd__nand2b_1 _18699_ (.A_N(\egress_out[0].u_egress.ques.g_class[3].u_fifo.wr_ptr [2]),
@@ -39227,10 +39126,10 @@ module switch_top (clk,
     .B(_06048_),
     .C(_06050_),
     .Y(_00688_));
- sky130_fd_sc_hd__nand2b_2 _18775_ (.A_N(\egress_out[1].u_egress.ques.g_class[4].u_fifo.full ),
+ sky130_fd_sc_hd__nand2b_1 _18775_ (.A_N(\egress_out[1].u_egress.ques.g_class[4].u_fifo.full ),
     .B(_04009_),
     .Y(_06051_));
- sky130_fd_sc_hd__nor2_2 _18776_ (.A(_06051_),
+ sky130_fd_sc_hd__nor2_1 _18776_ (.A(_06051_),
     .B(_04263_),
     .Y(_06052_));
  sky130_fd_sc_hd__clkbuf_1 _18777_ (.A(_11474_),
@@ -39303,7 +39202,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__nor2_2 _18796_ (.A(_05906_),
     .B(_06065_),
     .Y(_01359_));
- sky130_fd_sc_hd__nand2_4 _18797_ (.A(_02180_),
+ sky130_fd_sc_hd__nand2_1 _18797_ (.A(_02180_),
     .B(_02181_),
     .Y(_06066_));
  sky130_fd_sc_hd__nor3_4 _18798_ (.A(\egress_out[3].u_egress.ques.g_class[7].u_fifo.wr_ptr [2]),
@@ -39311,14 +39210,14 @@ module switch_top (clk,
     .C(_06066_),
     .Y(_01321_));
  sky130_fd_sc_hd__nor3_4 _18799_ (.A(_02180_),
-    .B(_02184_),
-    .C(_01456_),
+    .B(_01456_),
+    .C(_02184_),
     .Y(_01322_));
  sky130_fd_sc_hd__o21ai_1 _18800_ (.A1(_01604_),
     .A2(_01613_),
     .B1(_01615_),
     .Y(_01616_));
- sky130_fd_sc_hd__nor2_8 _18801_ (.A(_06066_),
+ sky130_fd_sc_hd__nor2_2 _18801_ (.A(_06066_),
     .B(_02184_),
     .Y(_01323_));
  sky130_fd_sc_hd__nand2b_1 _18802_ (.A_N(\g_in[0].u_voq.g_voq[0].u_fifo.wr_ptr [0]),
@@ -39331,23 +39230,23 @@ module switch_top (clk,
     .B(\egress_out[3].u_egress.ques.g_class[7].u_fifo.wr_ptr [2]),
     .Y(_06068_));
  sky130_fd_sc_hd__nor3_4 _18805_ (.A(_02180_),
-    .B(_06068_),
-    .C(_01456_),
+    .B(_01456_),
+    .C(_06068_),
     .Y(_01324_));
- sky130_fd_sc_hd__nor2_8 _18806_ (.A(_06066_),
+ sky130_fd_sc_hd__nor2_2 _18806_ (.A(_06066_),
     .B(_06068_),
     .Y(_01325_));
  sky130_fd_sc_hd__nand2_1 _18807_ (.A(\egress_out[3].u_egress.ques.g_class[7].u_fifo.wr_ptr [2]),
     .B(_02183_),
     .Y(_06069_));
  sky130_fd_sc_hd__nor3_4 _18808_ (.A(_02180_),
-    .B(_06069_),
-    .C(_01456_),
+    .B(_01456_),
+    .C(_06069_),
     .Y(_01326_));
- sky130_fd_sc_hd__nor2_8 _18809_ (.A(_06066_),
+ sky130_fd_sc_hd__nor2_2 _18809_ (.A(_06066_),
     .B(_06069_),
     .Y(_01327_));
- sky130_fd_sc_hd__or3_4 _18810_ (.A(\egress_out[3].u_egress.ques.g_class[6].u_fifo.full ),
+ sky130_fd_sc_hd__or3_1 _18810_ (.A(\egress_out[3].u_egress.ques.g_class[6].u_fifo.full ),
     .B(_11604_),
     .C(_01798_),
     .X(_06070_));
@@ -39358,7 +39257,7 @@ module switch_top (clk,
     .C(_05614_),
     .D(_06070_),
     .Y(_01312_));
- sky130_fd_sc_hd__or3_4 _18813_ (.A(_01891_),
+ sky130_fd_sc_hd__or3_1 _18813_ (.A(_01891_),
     .B(\g_in[0].u_voq.g_voq[3].u_fifo.wr_ptr [0]),
     .C(_01892_),
     .X(_06071_));
@@ -39372,9 +39271,9 @@ module switch_top (clk,
  sky130_fd_sc_hd__nand2b_1 _18816_ (.A_N(\egress_out[3].u_egress.ques.g_class[6].u_fifo.wr_ptr [2]),
     .B(_05614_),
     .Y(_06072_));
- sky130_fd_sc_hd__nor3_4 _18817_ (.A(_01803_),
-    .B(_06072_),
-    .C(_06070_),
+ sky130_fd_sc_hd__nor3_2 _18817_ (.A(_01803_),
+    .B(_06070_),
+    .C(_06072_),
     .Y(_01314_));
  sky130_fd_sc_hd__nor2_2 _18818_ (.A(_05264_),
     .B(_06067_),
@@ -39385,9 +39284,9 @@ module switch_top (clk,
  sky130_fd_sc_hd__nand2b_1 _18820_ (.A_N(_05614_),
     .B(\egress_out[3].u_egress.ques.g_class[6].u_fifo.wr_ptr [2]),
     .Y(_06073_));
- sky130_fd_sc_hd__nor3_4 _18821_ (.A(_01803_),
-    .B(_06073_),
-    .C(_06070_),
+ sky130_fd_sc_hd__nor3_2 _18821_ (.A(_01803_),
+    .B(_06070_),
+    .C(_06073_),
     .Y(_01316_));
  sky130_fd_sc_hd__a21oi_1 _18822_ (.A1(_01611_),
     .A2(_01616_),
@@ -39396,22 +39295,22 @@ module switch_top (clk,
  sky130_fd_sc_hd__nor2_2 _18823_ (.A(_05613_),
     .B(_06073_),
     .Y(_01317_));
- sky130_fd_sc_hd__nor3_4 _18824_ (.A(_01803_),
-    .B(_05615_),
-    .C(_06070_),
+ sky130_fd_sc_hd__nor3_2 _18824_ (.A(_01803_),
+    .B(_06070_),
+    .C(_05615_),
     .Y(_01318_));
- sky130_fd_sc_hd__nand2b_4 _18825_ (.A_N(\egress_out[3].u_egress.ques.g_class[5].u_fifo.wr_ptr [0]),
+ sky130_fd_sc_hd__nand2b_1 _18825_ (.A_N(\egress_out[3].u_egress.ques.g_class[5].u_fifo.wr_ptr [0]),
     .B(_05147_),
     .Y(_06074_));
- sky130_fd_sc_hd__nor3_4 _18826_ (.A(_05914_),
+ sky130_fd_sc_hd__nor3_2 _18826_ (.A(_05914_),
     .B(\egress_out[3].u_egress.ques.g_class[5].u_fifo.wr_ptr [2]),
     .C(_06074_),
     .Y(_01304_));
- sky130_fd_sc_hd__nor3_4 _18827_ (.A(_05914_),
+ sky130_fd_sc_hd__nor3_2 _18827_ (.A(_05914_),
     .B(\egress_out[3].u_egress.ques.g_class[5].u_fifo.wr_ptr [2]),
     .C(_05913_),
     .Y(_01305_));
- sky130_fd_sc_hd__nand2b_4 _18828_ (.A_N(\g_in[2].u_voq.g_voq[1].u_fifo.wr_ptr [0]),
+ sky130_fd_sc_hd__nand2b_1 _18828_ (.A_N(\g_in[2].u_voq.g_voq[1].u_fifo.wr_ptr [0]),
     .B(_02071_),
     .Y(_06075_));
  sky130_fd_sc_hd__nor2_2 _18829_ (.A(_02614_),
@@ -39507,7 +39406,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__nor2_2 _18857_ (.A(_06079_),
     .B(_06082_),
     .Y(_01303_));
- sky130_fd_sc_hd__or3_4 _18858_ (.A(\egress_out[3].u_egress.ques.g_class[3].u_fifo.full ),
+ sky130_fd_sc_hd__or3_1 _18858_ (.A(\egress_out[3].u_egress.ques.g_class[3].u_fifo.full ),
     .B(_11396_),
     .C(_11603_),
     .X(_06083_));
@@ -39522,7 +39421,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__xnor2_1 _18861_ (.A(_11354_),
     .B(_06084_),
     .Y(\g_in[1].u_voq.g_voq[0].u_fifo.count_next [0]));
- sky130_fd_sc_hd__nand2_2 _18862_ (.A(_02030_),
+ sky130_fd_sc_hd__nand2_1 _18862_ (.A(_02030_),
     .B(_02035_),
     .Y(_06085_));
  sky130_fd_sc_hd__nor3_4 _18863_ (.A(\egress_out[3].u_egress.ques.g_class[3].u_fifo.wr_ptr [2]),
@@ -39533,42 +39432,42 @@ module switch_top (clk,
     .B(_02029_),
     .Y(_06086_));
  sky130_fd_sc_hd__nor3_4 _18865_ (.A(_02030_),
-    .B(_06086_),
-    .C(_06083_),
+    .B(_06083_),
+    .C(_06086_),
     .Y(_01290_));
  sky130_fd_sc_hd__buf_1 _18866_ (.A(_01621_),
     .X(_01622_));
- sky130_fd_sc_hd__nor2_8 _18867_ (.A(_06085_),
+ sky130_fd_sc_hd__nor2_2 _18867_ (.A(_06085_),
     .B(_06086_),
     .Y(_01291_));
  sky130_fd_sc_hd__nand2b_1 _18868_ (.A_N(_02029_),
     .B(\egress_out[3].u_egress.ques.g_class[3].u_fifo.wr_ptr [2]),
     .Y(_06087_));
  sky130_fd_sc_hd__nor3_4 _18869_ (.A(_02030_),
-    .B(_06087_),
-    .C(_06083_),
+    .B(_06083_),
+    .C(_06087_),
     .Y(_01292_));
- sky130_fd_sc_hd__nor2_4 _18870_ (.A(_06085_),
+ sky130_fd_sc_hd__nor2_2 _18870_ (.A(_06085_),
     .B(_06087_),
     .Y(_01293_));
  sky130_fd_sc_hd__nand2_1 _18871_ (.A(\egress_out[3].u_egress.ques.g_class[3].u_fifo.wr_ptr [2]),
     .B(_02029_),
     .Y(_06088_));
  sky130_fd_sc_hd__nor3_4 _18872_ (.A(_02030_),
-    .B(_06088_),
-    .C(_06083_),
+    .B(_06083_),
+    .C(_06088_),
     .Y(_01294_));
- sky130_fd_sc_hd__nor2_4 _18873_ (.A(_06085_),
+ sky130_fd_sc_hd__nor2_2 _18873_ (.A(_06085_),
     .B(_06088_),
     .Y(_01295_));
- sky130_fd_sc_hd__nand2b_4 _18874_ (.A_N(\egress_out[3].u_egress.ques.g_class[2].u_fifo.wr_ptr [0]),
+ sky130_fd_sc_hd__nand2b_1 _18874_ (.A_N(\egress_out[3].u_egress.ques.g_class[2].u_fifo.wr_ptr [0]),
     .B(_02808_),
     .Y(_06089_));
  sky130_fd_sc_hd__nor3_4 _18875_ (.A(\egress_out[3].u_egress.ques.g_class[2].u_fifo.wr_ptr [2]),
     .B(_02804_),
     .C(_06089_),
     .Y(_01280_));
- sky130_fd_sc_hd__nand2_2 _18876_ (.A(\egress_out[3].u_egress.ques.g_class[2].u_fifo.wr_ptr [0]),
+ sky130_fd_sc_hd__nand2_1 _18876_ (.A(\egress_out[3].u_egress.ques.g_class[2].u_fifo.wr_ptr [0]),
     .B(_02808_),
     .Y(_06090_));
  sky130_fd_sc_hd__o22ai_1 _18877_ (.A1(in_data[26]),
@@ -39583,34 +39482,34 @@ module switch_top (clk,
  sky130_fd_sc_hd__nand2b_1 _18879_ (.A_N(\egress_out[3].u_egress.ques.g_class[2].u_fifo.wr_ptr [2]),
     .B(_02804_),
     .Y(_06091_));
- sky130_fd_sc_hd__nor2_4 _18880_ (.A(_06089_),
+ sky130_fd_sc_hd__nor2_2 _18880_ (.A(_06089_),
     .B(_06091_),
     .Y(_01282_));
- sky130_fd_sc_hd__nor2_4 _18881_ (.A(_06090_),
+ sky130_fd_sc_hd__nor2_2 _18881_ (.A(_06090_),
     .B(_06091_),
     .Y(_01283_));
  sky130_fd_sc_hd__nand2b_1 _18882_ (.A_N(_02804_),
     .B(\egress_out[3].u_egress.ques.g_class[2].u_fifo.wr_ptr [2]),
     .Y(_06092_));
- sky130_fd_sc_hd__nor2_4 _18883_ (.A(_06089_),
+ sky130_fd_sc_hd__nor2_2 _18883_ (.A(_06089_),
     .B(_06092_),
     .Y(_01284_));
- sky130_fd_sc_hd__nor2_4 _18884_ (.A(_06090_),
+ sky130_fd_sc_hd__nor2_2 _18884_ (.A(_06090_),
     .B(_06092_),
     .Y(_01285_));
  sky130_fd_sc_hd__nand2_1 _18885_ (.A(\egress_out[3].u_egress.ques.g_class[2].u_fifo.wr_ptr [2]),
     .B(_02804_),
     .Y(_06093_));
- sky130_fd_sc_hd__nor2_4 _18886_ (.A(_06089_),
+ sky130_fd_sc_hd__nor2_2 _18886_ (.A(_06089_),
     .B(_06093_),
     .Y(_01286_));
- sky130_fd_sc_hd__nor2_8 _18887_ (.A(_06090_),
+ sky130_fd_sc_hd__nor2_2 _18887_ (.A(_06090_),
     .B(_06093_),
     .Y(_01287_));
  sky130_fd_sc_hd__nor2_1 _18888_ (.A(_01618_),
     .B(_01623_),
     .Y(_01047_));
- sky130_fd_sc_hd__nand2b_4 _18889_ (.A_N(\egress_out[3].u_egress.ques.g_class[1].u_fifo.wr_ptr [0]),
+ sky130_fd_sc_hd__nand2b_1 _18889_ (.A_N(\egress_out[3].u_egress.ques.g_class[1].u_fifo.wr_ptr [0]),
     .B(_02260_),
     .Y(_06094_));
  sky130_fd_sc_hd__nor3_4 _18890_ (.A(\egress_out[3].u_egress.ques.g_class[1].u_fifo.wr_ptr [2]),
@@ -39623,11 +39522,11 @@ module switch_top (clk,
  sky130_fd_sc_hd__nor2_2 _18892_ (.A(_04849_),
     .B(_06095_),
     .Y(_01391_));
- sky130_fd_sc_hd__nor3b_4 _18893_ (.A(_06071_),
+ sky130_fd_sc_hd__nor3b_2 _18893_ (.A(_06071_),
     .B(_05903_),
     .C_N(_05907_),
     .Y(_01354_));
- sky130_fd_sc_hd__nand2_2 _18894_ (.A(\egress_out[3].u_egress.ques.g_class[1].u_fifo.wr_ptr [0]),
+ sky130_fd_sc_hd__nand2_1 _18894_ (.A(\egress_out[3].u_egress.ques.g_class[1].u_fifo.wr_ptr [0]),
     .B(_02260_),
     .Y(_06096_));
  sky130_fd_sc_hd__nor3_4 _18895_ (.A(\egress_out[3].u_egress.ques.g_class[1].u_fifo.wr_ptr [2]),
@@ -39685,12 +39584,12 @@ module switch_top (clk,
  sky130_fd_sc_hd__nand2_1 _18911_ (.A(\egress_out[1].u_egress.ques.fifo_empty [2]),
     .B(\egress_out[1].u_egress.ques.fifo_empty [3]),
     .Y(_01625_));
- sky130_fd_sc_hd__nand2_2 _18912_ (.A(_11390_),
+ sky130_fd_sc_hd__nand2_1 _18912_ (.A(_11390_),
     .B(_11397_),
     .Y(_06102_));
  sky130_fd_sc_hd__nor3_4 _18913_ (.A(\egress_out[3].u_egress.ques.g_class[0].u_fifo.wr_ptr [2]),
-    .B(_06102_),
-    .C(_11389_),
+    .B(_11389_),
+    .C(_06102_),
     .Y(_01265_));
  sky130_fd_sc_hd__nand2b_1 _18914_ (.A_N(\egress_out[3].u_egress.ques.g_class[0].u_fifo.wr_ptr [2]),
     .B(_11389_),
@@ -39703,10 +39602,10 @@ module switch_top (clk,
     .B(_11258_),
     .C(_05019_),
     .Y(_01388_));
- sky130_fd_sc_hd__nor2_4 _18917_ (.A(_06102_),
+ sky130_fd_sc_hd__nor2_2 _18917_ (.A(_06102_),
     .B(_06103_),
     .Y(_01267_));
- sky130_fd_sc_hd__nor3_4 _18918_ (.A(_05903_),
+ sky130_fd_sc_hd__nor3_2 _18918_ (.A(_05903_),
     .B(_05907_),
     .C(_05906_),
     .Y(_01353_));
@@ -39717,10 +39616,10 @@ module switch_top (clk,
     .B(_06101_),
     .C(_06104_),
     .Y(_01268_));
- sky130_fd_sc_hd__nor2_4 _18921_ (.A(_06102_),
+ sky130_fd_sc_hd__nor2_2 _18921_ (.A(_06102_),
     .B(_06104_),
     .Y(_01269_));
- sky130_fd_sc_hd__nor2_4 _18922_ (.A(_11584_),
+ sky130_fd_sc_hd__nor2_2 _18922_ (.A(_11584_),
     .B(_01625_),
     .Y(_01626_));
  sky130_fd_sc_hd__nand2_1 _18923_ (.A(\egress_out[3].u_egress.ques.g_class[0].u_fifo.wr_ptr [2]),
@@ -39730,7 +39629,7 @@ module switch_top (clk,
     .B(_06101_),
     .C(_06105_),
     .Y(_01270_));
- sky130_fd_sc_hd__nor2_4 _18925_ (.A(_06102_),
+ sky130_fd_sc_hd__nor2_2 _18925_ (.A(_06102_),
     .B(_06105_),
     .Y(_01271_));
  sky130_fd_sc_hd__nor4_4 _18926_ (.A(_02276_),
@@ -39738,12 +39637,12 @@ module switch_top (clk,
     .C(\egress_out[2].u_egress.ques.g_class[7].u_fifo.wr_ptr [2]),
     .D(_02555_),
     .Y(_01256_));
- sky130_fd_sc_hd__nand2_2 _18927_ (.A(_02277_),
+ sky130_fd_sc_hd__nand2_1 _18927_ (.A(_02277_),
     .B(_02280_),
     .Y(_06106_));
  sky130_fd_sc_hd__nor3_4 _18928_ (.A(_02276_),
-    .B(_06106_),
-    .C(\egress_out[2].u_egress.ques.g_class[7].u_fifo.wr_ptr [2]),
+    .B(\egress_out[2].u_egress.ques.g_class[7].u_fifo.wr_ptr [2]),
+    .C(_06106_),
     .Y(_01257_));
  sky130_fd_sc_hd__nor2_2 _18929_ (.A(_02677_),
     .B(_06075_),
@@ -39764,7 +39663,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__nor2_2 _18934_ (.A(_04456_),
     .B(_06108_),
     .Y(_01386_));
- sky130_fd_sc_hd__nor2_4 _18935_ (.A(_06106_),
+ sky130_fd_sc_hd__nor2_2 _18935_ (.A(_06106_),
     .B(_06107_),
     .Y(_01259_));
  sky130_fd_sc_hd__nand2b_1 _18936_ (.A_N(_02276_),
@@ -39774,7 +39673,7 @@ module switch_top (clk,
     .B(_02555_),
     .C(_06109_),
     .Y(_01260_));
- sky130_fd_sc_hd__nor2_4 _18938_ (.A(_06106_),
+ sky130_fd_sc_hd__nor2_2 _18938_ (.A(_06106_),
     .B(_06109_),
     .Y(_01261_));
  sky130_fd_sc_hd__nand2_1 _18939_ (.A(_02276_),
@@ -39784,7 +39683,7 @@ module switch_top (clk,
     .B(_02555_),
     .C(_06110_),
     .Y(_01262_));
- sky130_fd_sc_hd__nor2_4 _18941_ (.A(_06106_),
+ sky130_fd_sc_hd__nor2_2 _18941_ (.A(_06106_),
     .B(_06110_),
     .Y(_01263_));
  sky130_fd_sc_hd__mux4_2 _18942_ (.A0(\egress_out[1].u_egress.ques.g_class[1].u_fifo.memory[0] [7]),
@@ -39822,7 +39721,7 @@ module switch_top (clk,
     .C(\egress_out[2].u_egress.ques.g_class[6].u_fifo.wr_ptr [0]),
     .D(_05762_),
     .Y(_01248_));
- sky130_fd_sc_hd__nor3_4 _18949_ (.A(_05903_),
+ sky130_fd_sc_hd__nor3_2 _18949_ (.A(_05903_),
     .B(_05907_),
     .C(_06071_),
     .Y(_01352_));
@@ -39831,8 +39730,8 @@ module switch_top (clk,
     .C(_02672_),
     .Y(_01249_));
  sky130_fd_sc_hd__nor3_4 _18951_ (.A(\egress_out[2].u_egress.ques.g_class[6].u_fifo.wr_ptr [0]),
-    .B(_02675_),
-    .C(_05762_),
+    .B(_05762_),
+    .C(_02675_),
     .Y(_01250_));
  sky130_fd_sc_hd__nor4_4 _18952_ (.A(_11251_),
     .B(_11260_),
@@ -39843,10 +39742,10 @@ module switch_top (clk,
     .B(\egress_out[2].u_egress.ques.g_class[6].u_fifo.wr_ptr [2]),
     .Y(_06115_));
  sky130_fd_sc_hd__nor3_4 _18954_ (.A(\egress_out[2].u_egress.ques.g_class[6].u_fifo.wr_ptr [0]),
-    .B(_06115_),
-    .C(_05762_),
+    .B(_05762_),
+    .C(_06115_),
     .Y(_01252_));
- sky130_fd_sc_hd__buf_2 _18955_ (.A(_01628_),
+ sky130_fd_sc_hd__buf_1 _18955_ (.A(_01628_),
     .X(_01629_));
  sky130_fd_sc_hd__nor2_2 _18956_ (.A(_02672_),
     .B(_06115_),
@@ -39855,8 +39754,8 @@ module switch_top (clk,
     .B(_02671_),
     .Y(_06116_));
  sky130_fd_sc_hd__nor3_4 _18958_ (.A(\egress_out[2].u_egress.ques.g_class[6].u_fifo.wr_ptr [0]),
-    .B(_06116_),
-    .C(_05762_),
+    .B(_05762_),
+    .C(_06116_),
     .Y(_01254_));
  sky130_fd_sc_hd__nor2_2 _18959_ (.A(_02672_),
     .B(_06116_),
@@ -39867,34 +39766,34 @@ module switch_top (clk,
     .D(_03153_),
     .Y(_01240_));
  sky130_fd_sc_hd__nor3_4 _18961_ (.A(_02974_),
-    .B(_02977_),
-    .C(\egress_out[2].u_egress.ques.g_class[5].u_fifo.wr_ptr [2]),
+    .B(\egress_out[2].u_egress.ques.g_class[5].u_fifo.wr_ptr [2]),
+    .C(_02977_),
     .Y(_01241_));
- sky130_fd_sc_hd__nor3_4 _18962_ (.A(_02975_),
+ sky130_fd_sc_hd__nor3_2 _18962_ (.A(_02975_),
     .B(_03153_),
     .C(_02978_),
     .Y(_01242_));
  sky130_fd_sc_hd__nand2b_1 _18963_ (.A_N(_02974_),
     .B(\egress_out[2].u_egress.ques.g_class[5].u_fifo.wr_ptr [2]),
     .Y(_06117_));
- sky130_fd_sc_hd__nor3_4 _18964_ (.A(_02975_),
+ sky130_fd_sc_hd__nor3_2 _18964_ (.A(_02975_),
     .B(_03153_),
     .C(_06117_),
     .Y(_01244_));
- sky130_fd_sc_hd__nor2_4 _18965_ (.A(_02977_),
+ sky130_fd_sc_hd__nor2_2 _18965_ (.A(_02977_),
     .B(_06117_),
     .Y(_01245_));
- sky130_fd_sc_hd__nand2b_4 _18966_ (.A_N(_11575_),
+ sky130_fd_sc_hd__nand2b_1 _18966_ (.A_N(_11575_),
     .B(_11574_),
     .Y(_01630_));
  sky130_fd_sc_hd__nand2_1 _18967_ (.A(_02974_),
     .B(\egress_out[2].u_egress.ques.g_class[5].u_fifo.wr_ptr [2]),
     .Y(_06118_));
- sky130_fd_sc_hd__nor3_4 _18968_ (.A(_02975_),
+ sky130_fd_sc_hd__nor3_2 _18968_ (.A(_02975_),
     .B(_03153_),
     .C(_06118_),
     .Y(_01246_));
- sky130_fd_sc_hd__nor2_4 _18969_ (.A(_02977_),
+ sky130_fd_sc_hd__nor2_2 _18969_ (.A(_02977_),
     .B(_06118_),
     .Y(_01247_));
  sky130_fd_sc_hd__nor2_1 _18970_ (.A(\egress_out[0].u_egress.ques.fifo_head [75]),
@@ -39947,14 +39846,14 @@ module switch_top (clk,
     .C(_03244_),
     .D(_02868_),
     .Y(_01232_));
- sky130_fd_sc_hd__nand2_4 _18982_ (.A(_03244_),
+ sky130_fd_sc_hd__nand2_2 _18982_ (.A(_03244_),
     .B(_02167_),
     .Y(_06128_));
  sky130_fd_sc_hd__nor3_4 _18983_ (.A(\egress_out[2].u_egress.ques.g_class[4].u_fifo.wr_ptr [2]),
     .B(_06128_),
     .C(\egress_out[2].u_egress.ques.g_class[4].u_fifo.wr_ptr [1]),
     .Y(_01233_));
- sky130_fd_sc_hd__nor3_4 _18984_ (.A(_03244_),
+ sky130_fd_sc_hd__nor3_2 _18984_ (.A(_03244_),
     .B(_02868_),
     .C(_03246_),
     .Y(_01234_));
@@ -39964,11 +39863,11 @@ module switch_top (clk,
  sky130_fd_sc_hd__nand2_1 _18986_ (.A(\egress_out[2].u_egress.ques.g_class[4].u_fifo.wr_ptr [2]),
     .B(_03247_),
     .Y(_06129_));
- sky130_fd_sc_hd__nor3_4 _18987_ (.A(_03244_),
+ sky130_fd_sc_hd__nor3_2 _18987_ (.A(_03244_),
     .B(_02868_),
     .C(_06129_),
     .Y(_01236_));
- sky130_fd_sc_hd__clkbuf_4 _18988_ (.A(_01631_),
+ sky130_fd_sc_hd__clkbuf_1 _18988_ (.A(_01631_),
     .X(_01632_));
  sky130_fd_sc_hd__nor2_4 _18989_ (.A(_06128_),
     .B(_06129_),
@@ -39976,7 +39875,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__nand2_1 _18990_ (.A(\egress_out[2].u_egress.ques.g_class[4].u_fifo.wr_ptr [2]),
     .B(\egress_out[2].u_egress.ques.g_class[4].u_fifo.wr_ptr [1]),
     .Y(_06130_));
- sky130_fd_sc_hd__nor3_4 _18991_ (.A(_03244_),
+ sky130_fd_sc_hd__nor3_2 _18991_ (.A(_03244_),
     .B(_02868_),
     .C(_06130_),
     .Y(_01238_));
@@ -40002,9 +39901,9 @@ module switch_top (clk,
  sky130_fd_sc_hd__nand2_1 _18998_ (.A(\egress_out[0].u_egress.ques.g_class[4].u_fifo.memory[7] [12]),
     .B(_04679_),
     .Y(_06136_));
- sky130_fd_sc_hd__nor3_4 _18999_ (.A(\egress_out[1].u_egress.ques.g_class[5].u_fifo.full ),
-    .B(_01632_),
-    .C(_01630_),
+ sky130_fd_sc_hd__nor3_2 _18999_ (.A(\egress_out[1].u_egress.ques.g_class[5].u_fifo.full ),
+    .B(_01630_),
+    .C(_01632_),
     .Y(_01633_));
  sky130_fd_sc_hd__nand4_1 _19000_ (.A(_04674_),
     .B(_06134_),
@@ -40054,7 +39953,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__nor2_2 _19012_ (.A(_04549_),
     .B(_06144_),
     .Y(_01383_));
- sky130_fd_sc_hd__nand2_4 _19013_ (.A(_03556_),
+ sky130_fd_sc_hd__nand2_2 _19013_ (.A(_03556_),
     .B(_03559_),
     .Y(_06145_));
  sky130_fd_sc_hd__nor3_4 _19014_ (.A(\egress_out[2].u_egress.ques.g_class[3].u_fifo.wr_ptr [2]),
@@ -40065,8 +39964,8 @@ module switch_top (clk,
     .B(_03555_),
     .Y(_06146_));
  sky130_fd_sc_hd__nor3_4 _19016_ (.A(_03556_),
-    .B(_06146_),
-    .C(_03759_),
+    .B(_03759_),
+    .C(_06146_),
     .Y(_01226_));
  sky130_fd_sc_hd__nor2_4 _19017_ (.A(_06145_),
     .B(_06146_),
@@ -40081,8 +39980,8 @@ module switch_top (clk,
     .B(\egress_out[2].u_egress.ques.g_class[3].u_fifo.wr_ptr [2]),
     .Y(_06148_));
  sky130_fd_sc_hd__nor3_4 _19021_ (.A(_03556_),
-    .B(_06148_),
-    .C(_03759_),
+    .B(_03759_),
+    .C(_06148_),
     .Y(_01228_));
  sky130_fd_sc_hd__nand2_1 _19022_ (.A(\egress_out[1].u_egress.ques.g_class[5].u_fifo.count [0]),
     .B(_01633_),
@@ -40094,8 +39993,8 @@ module switch_top (clk,
     .B(_03555_),
     .Y(_06149_));
  sky130_fd_sc_hd__nor3_4 _19025_ (.A(_03556_),
-    .B(_06149_),
-    .C(_03759_),
+    .B(_03759_),
+    .C(_06149_),
     .Y(_01230_));
  sky130_fd_sc_hd__nor2_4 _19026_ (.A(_06145_),
     .B(_06149_),
@@ -40105,7 +40004,7 @@ module switch_top (clk,
     .C(\egress_out[2].u_egress.ques.g_class[2].u_fifo.wr_ptr [2]),
     .D(_04029_),
     .Y(_01216_));
- sky130_fd_sc_hd__nand2_4 _19028_ (.A(_03840_),
+ sky130_fd_sc_hd__nand2_2 _19028_ (.A(_03840_),
     .B(_02219_),
     .Y(_06150_));
  sky130_fd_sc_hd__nor3_4 _19029_ (.A(\egress_out[2].u_egress.ques.g_class[2].u_fifo.wr_ptr [1]),
@@ -40113,8 +40012,8 @@ module switch_top (clk,
     .C(\egress_out[2].u_egress.ques.g_class[2].u_fifo.wr_ptr [2]),
     .Y(_01217_));
  sky130_fd_sc_hd__nor3_4 _19030_ (.A(_03840_),
-    .B(_03843_),
-    .C(_04029_),
+    .B(_04029_),
+    .C(_03843_),
     .Y(_01218_));
  sky130_fd_sc_hd__nor2_2 _19031_ (.A(_04622_),
     .B(_06147_),
@@ -40129,8 +40028,8 @@ module switch_top (clk,
     .B(\egress_out[2].u_egress.ques.g_class[2].u_fifo.wr_ptr [2]),
     .Y(_06151_));
  sky130_fd_sc_hd__nor3_4 _19035_ (.A(_03840_),
-    .B(_06151_),
-    .C(_04029_),
+    .B(_04029_),
+    .C(_06151_),
     .Y(_01220_));
  sky130_fd_sc_hd__nor2_4 _19036_ (.A(_06150_),
     .B(_06151_),
@@ -40139,8 +40038,8 @@ module switch_top (clk,
     .B(\egress_out[2].u_egress.ques.g_class[2].u_fifo.wr_ptr [2]),
     .Y(_06152_));
  sky130_fd_sc_hd__nor3_4 _19038_ (.A(_03840_),
-    .B(_06152_),
-    .C(_04029_),
+    .B(_04029_),
+    .C(_06152_),
     .Y(_01222_));
  sky130_fd_sc_hd__nand2_1 _19039_ (.A(_02465_),
     .B(\g_in[2].u_voq.g_voq[1].u_fifo.wr_ptr [2]),
@@ -40157,8 +40056,8 @@ module switch_top (clk,
     .D(_04244_),
     .Y(_01208_));
  sky130_fd_sc_hd__nor3_4 _19043_ (.A(_04086_),
-    .B(_04092_),
-    .C(\egress_out[2].u_egress.ques.g_class[1].u_fifo.wr_ptr [2]),
+    .B(\egress_out[2].u_egress.ques.g_class[1].u_fifo.wr_ptr [2]),
+    .C(_04092_),
     .Y(_01209_));
  sky130_fd_sc_hd__nand4_1 _19044_ (.A(\egress_out[1].u_egress.ques.g_class[5].u_fifo.count [0]),
     .B(\egress_out[1].u_egress.ques.g_class[5].u_fifo.count [1]),
@@ -40166,8 +40065,8 @@ module switch_top (clk,
     .D(_01633_),
     .Y(_01637_));
  sky130_fd_sc_hd__nor3_4 _19045_ (.A(_04087_),
-    .B(_04093_),
-    .C(_04244_),
+    .B(_04244_),
+    .C(_04093_),
     .Y(_01210_));
  sky130_fd_sc_hd__nor2_2 _19046_ (.A(_04594_),
     .B(_06147_),
@@ -40176,20 +40075,20 @@ module switch_top (clk,
     .B(\egress_out[2].u_egress.ques.g_class[1].u_fifo.wr_ptr [2]),
     .Y(_06154_));
  sky130_fd_sc_hd__nor3_4 _19048_ (.A(_04087_),
-    .B(_06154_),
-    .C(_04244_),
+    .B(_04244_),
+    .C(_06154_),
     .Y(_01212_));
- sky130_fd_sc_hd__nor2_4 _19049_ (.A(_04092_),
+ sky130_fd_sc_hd__nor2_2 _19049_ (.A(_04092_),
     .B(_06154_),
     .Y(_01213_));
  sky130_fd_sc_hd__nand2_1 _19050_ (.A(_04086_),
     .B(\egress_out[2].u_egress.ques.g_class[1].u_fifo.wr_ptr [2]),
     .Y(_06155_));
  sky130_fd_sc_hd__nor3_4 _19051_ (.A(_04087_),
-    .B(_06155_),
-    .C(_04244_),
+    .B(_04244_),
+    .C(_06155_),
     .Y(_01214_));
- sky130_fd_sc_hd__nor2_4 _19052_ (.A(_04092_),
+ sky130_fd_sc_hd__nor2_2 _19052_ (.A(_04092_),
     .B(_06155_),
     .Y(_01215_));
  sky130_fd_sc_hd__nand2_1 _19053_ (.A(\g_in[0].u_voq.fifo_head [36]),
@@ -40202,7 +40101,7 @@ module switch_top (clk,
     .Y(_06157_));
  sky130_fd_sc_hd__a31o_1 _19055_ (.A1(\egress_out[1].u_egress.ques.g_class[5].u_fifo.count [0]),
     .A2(\egress_out[1].u_egress.ques.g_class[5].u_fifo.count [1]),
-    .A3(net55),
+    .A3(_01633_),
     .B1(\egress_out[1].u_egress.ques.g_class[5].u_fifo.count [2]),
     .X(_01638_));
  sky130_fd_sc_hd__nand2_1 _19056_ (.A(\g_in[0].u_voq.fifo_head [52]),
@@ -40272,17 +40171,17 @@ module switch_top (clk,
     .C(_04303_),
     .D(_11294_),
     .Y(_01200_));
- sky130_fd_sc_hd__nand2_4 _19072_ (.A(_04303_),
+ sky130_fd_sc_hd__nand2_1 _19072_ (.A(_04303_),
     .B(_03260_),
     .Y(_06171_));
  sky130_fd_sc_hd__nor3_4 _19073_ (.A(\egress_out[2].u_egress.ques.g_class[0].u_fifo.wr_ptr [2]),
-    .B(_06171_),
-    .C(_04302_),
+    .B(_04302_),
+    .C(_06171_),
     .Y(_01201_));
  sky130_fd_sc_hd__nand2b_1 _19074_ (.A_N(\egress_out[2].u_egress.ques.g_class[0].u_fifo.wr_ptr [2]),
     .B(_04302_),
     .Y(_06172_));
- sky130_fd_sc_hd__nor3_4 _19075_ (.A(_04303_),
+ sky130_fd_sc_hd__nor3_2 _19075_ (.A(_04303_),
     .B(_11294_),
     .C(_06172_),
     .Y(_01202_));
@@ -40294,7 +40193,7 @@ module switch_top (clk,
     .A3(_01636_),
     .B1(_01639_),
     .X(_01640_));
- sky130_fd_sc_hd__nor2_4 _19078_ (.A(_06171_),
+ sky130_fd_sc_hd__nor2_2 _19078_ (.A(_06171_),
     .B(_06172_),
     .Y(_01203_));
  sky130_fd_sc_hd__nor3_2 _19079_ (.A(_04548_),
@@ -40304,21 +40203,21 @@ module switch_top (clk,
  sky130_fd_sc_hd__nand2b_1 _19080_ (.A_N(_04302_),
     .B(\egress_out[2].u_egress.ques.g_class[0].u_fifo.wr_ptr [2]),
     .Y(_06173_));
- sky130_fd_sc_hd__nor3_4 _19081_ (.A(_04303_),
+ sky130_fd_sc_hd__nor3_2 _19081_ (.A(_04303_),
     .B(_11294_),
     .C(_06173_),
     .Y(_01204_));
- sky130_fd_sc_hd__nor2_4 _19082_ (.A(_06171_),
+ sky130_fd_sc_hd__nor2_2 _19082_ (.A(_06171_),
     .B(_06173_),
     .Y(_01205_));
  sky130_fd_sc_hd__nand2_1 _19083_ (.A(\egress_out[2].u_egress.ques.g_class[0].u_fifo.wr_ptr [2]),
     .B(_04302_),
     .Y(_06174_));
- sky130_fd_sc_hd__nor3_4 _19084_ (.A(_04303_),
+ sky130_fd_sc_hd__nor3_2 _19084_ (.A(_04303_),
     .B(_11294_),
     .C(_06174_),
     .Y(_01206_));
- sky130_fd_sc_hd__nor2_4 _19085_ (.A(_06171_),
+ sky130_fd_sc_hd__nor2_2 _19085_ (.A(_06171_),
     .B(_06174_),
     .Y(_01207_));
  sky130_fd_sc_hd__nor4_4 _19086_ (.A(\egress_out[1].u_egress.ques.g_class[7].u_fifo.wr_ptr [2]),
@@ -40402,8 +40301,8 @@ module switch_top (clk,
     .B(\egress_out[1].u_egress.ques.g_class[7].u_fifo.wr_ptr [2]),
     .Y(_06188_));
  sky130_fd_sc_hd__nor3_4 _19107_ (.A(\egress_out[1].u_egress.ques.g_class[7].u_fifo.wr_ptr [0]),
-    .B(_06188_),
-    .C(_04645_),
+    .B(_04645_),
+    .C(_06188_),
     .Y(_01196_));
  sky130_fd_sc_hd__nor2_2 _19108_ (.A(_04503_),
     .B(_06188_),
@@ -40439,8 +40338,8 @@ module switch_top (clk,
     .B(_04740_),
     .Y(_06191_));
  sky130_fd_sc_hd__nor3_4 _19118_ (.A(_04738_),
-    .B(_06191_),
-    .C(_03041_),
+    .B(_03041_),
+    .C(_06191_),
     .Y(_01186_));
  sky130_fd_sc_hd__nor2_4 _19119_ (.A(_04739_),
     .B(_06191_),
@@ -40453,8 +40352,8 @@ module switch_top (clk,
  sky130_fd_sc_hd__clkbuf_1 _19122_ (.A(_01642_),
     .X(_01643_));
  sky130_fd_sc_hd__nor3_4 _19123_ (.A(_04738_),
-    .B(_06192_),
-    .C(_03041_),
+    .B(_03041_),
+    .C(_06192_),
     .Y(_01188_));
  sky130_fd_sc_hd__nor2_4 _19124_ (.A(_04739_),
     .B(_06192_),
@@ -40540,8 +40439,8 @@ module switch_top (clk,
     .B(_04969_),
     .Y(_06207_));
  sky130_fd_sc_hd__nor3_4 _19148_ (.A(_04192_),
-    .B(_06207_),
-    .C(net67),
+    .B(_03749_),
+    .C(_06207_),
     .Y(_01178_));
  sky130_fd_sc_hd__nor2_4 _19149_ (.A(_04968_),
     .B(_06207_),
@@ -40557,8 +40456,8 @@ module switch_top (clk,
     .B(\egress_out[1].u_egress.ques.g_class[5].u_fifo.wr_ptr [2]),
     .Y(_06209_));
  sky130_fd_sc_hd__nor3_4 _19153_ (.A(_04192_),
-    .B(_06209_),
-    .C(net67),
+    .B(_03749_),
+    .C(_06209_),
     .Y(_01180_));
  sky130_fd_sc_hd__nor2_4 _19154_ (.A(_04968_),
     .B(_06209_),
@@ -40566,20 +40465,20 @@ module switch_top (clk,
  sky130_fd_sc_hd__buf_1 _19155_ (.A(_01645_),
     .X(_01646_));
  sky130_fd_sc_hd__nor3_4 _19156_ (.A(_04192_),
-    .B(_04970_),
-    .C(net67),
+    .B(_03749_),
+    .C(_04970_),
     .Y(_01182_));
  sky130_fd_sc_hd__nor4_4 _19157_ (.A(\egress_out[1].u_egress.ques.g_class[4].u_fifo.wr_ptr [2]),
     .B(_05215_),
     .C(_05216_),
     .D(_06051_),
     .Y(_01168_));
- sky130_fd_sc_hd__nand2_4 _19158_ (.A(_05216_),
+ sky130_fd_sc_hd__nand2_1 _19158_ (.A(_05216_),
     .B(_02710_),
     .Y(_06210_));
  sky130_fd_sc_hd__nor3_4 _19159_ (.A(\egress_out[1].u_egress.ques.g_class[4].u_fifo.wr_ptr [2]),
-    .B(_06210_),
-    .C(_05215_),
+    .B(_05215_),
+    .C(_06210_),
     .Y(_01169_));
  sky130_fd_sc_hd__nor2_2 _19160_ (.A(_06190_),
     .B(_06206_),
@@ -40587,14 +40486,14 @@ module switch_top (clk,
  sky130_fd_sc_hd__nand2b_1 _19161_ (.A_N(\egress_out[1].u_egress.ques.g_class[4].u_fifo.wr_ptr [2]),
     .B(_05215_),
     .Y(_06211_));
- sky130_fd_sc_hd__nor3_4 _19162_ (.A(_05216_),
+ sky130_fd_sc_hd__nor3_2 _19162_ (.A(_05216_),
     .B(_06051_),
     .C(_06211_),
     .Y(_01170_));
  sky130_fd_sc_hd__nor2_2 _19163_ (.A(_04314_),
     .B(_06208_),
     .Y(_01372_));
- sky130_fd_sc_hd__nor2_4 _19164_ (.A(_06210_),
+ sky130_fd_sc_hd__nor2_2 _19164_ (.A(_06210_),
     .B(_06211_),
     .Y(_01171_));
  sky130_fd_sc_hd__nand2b_1 _19165_ (.A_N(_05215_),
@@ -40602,21 +40501,21 @@ module switch_top (clk,
     .Y(_06212_));
  sky130_fd_sc_hd__buf_1 _19166_ (.A(_01645_),
     .X(_01647_));
- sky130_fd_sc_hd__nor3_4 _19167_ (.A(_05216_),
+ sky130_fd_sc_hd__nor3_2 _19167_ (.A(_05216_),
     .B(_06051_),
     .C(_06212_),
     .Y(_01172_));
- sky130_fd_sc_hd__nor2_4 _19168_ (.A(_06210_),
+ sky130_fd_sc_hd__nor2_2 _19168_ (.A(_06210_),
     .B(_06212_),
     .Y(_01173_));
  sky130_fd_sc_hd__nand2_1 _19169_ (.A(\egress_out[1].u_egress.ques.g_class[4].u_fifo.wr_ptr [2]),
     .B(_05215_),
     .Y(_06213_));
- sky130_fd_sc_hd__nor3_4 _19170_ (.A(_05216_),
+ sky130_fd_sc_hd__nor3_2 _19170_ (.A(_05216_),
     .B(_06051_),
     .C(_06213_),
     .Y(_01174_));
- sky130_fd_sc_hd__nor2_4 _19171_ (.A(_06210_),
+ sky130_fd_sc_hd__nor2_2 _19171_ (.A(_06210_),
     .B(_06213_),
     .Y(_01175_));
  sky130_fd_sc_hd__nor4_4 _19172_ (.A(\egress_out[1].u_egress.ques.g_class[3].u_fifo.wr_ptr [2]),
@@ -40624,7 +40523,7 @@ module switch_top (clk,
     .C(_02187_),
     .D(_05852_),
     .Y(_01160_));
- sky130_fd_sc_hd__nand2_4 _19173_ (.A(_02188_),
+ sky130_fd_sc_hd__nand2_1 _19173_ (.A(_02188_),
     .B(_02192_),
     .Y(_06214_));
  sky130_fd_sc_hd__nor3_4 _19174_ (.A(\egress_out[1].u_egress.ques.g_class[3].u_fifo.wr_ptr [2]),
@@ -40643,7 +40542,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__nor2_2 _19178_ (.A(_04274_),
     .B(_06208_),
     .Y(_01370_));
- sky130_fd_sc_hd__nor2_8 _19179_ (.A(_06214_),
+ sky130_fd_sc_hd__nor2_2 _19179_ (.A(_06214_),
     .B(_06215_),
     .Y(_01163_));
  sky130_fd_sc_hd__nand2b_1 _19180_ (.A_N(_02187_),
@@ -40653,7 +40552,7 @@ module switch_top (clk,
     .B(_06216_),
     .C(_05852_),
     .Y(_01164_));
- sky130_fd_sc_hd__nor2_8 _19182_ (.A(_06214_),
+ sky130_fd_sc_hd__nor2_2 _19182_ (.A(_06214_),
     .B(_06216_),
     .Y(_01165_));
  sky130_fd_sc_hd__nand2_1 _19183_ (.A(\egress_out[1].u_egress.ques.g_class[3].u_fifo.wr_ptr [2]),
@@ -40663,7 +40562,7 @@ module switch_top (clk,
     .B(_06217_),
     .C(_05852_),
     .Y(_01166_));
- sky130_fd_sc_hd__nor2_8 _19185_ (.A(_06214_),
+ sky130_fd_sc_hd__nor2_2 _19185_ (.A(_06214_),
     .B(_06217_),
     .Y(_01167_));
  sky130_fd_sc_hd__nand2_1 _19186_ (.A(\egress_out[0].u_egress.ques.fifo_head [78]),
@@ -40726,7 +40625,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__nor2_2 _19201_ (.A(_03204_),
     .B(_06228_),
     .Y(_01347_));
- sky130_fd_sc_hd__nand2_4 _19202_ (.A(_05943_),
+ sky130_fd_sc_hd__nand2_2 _19202_ (.A(_05943_),
     .B(_04134_),
     .Y(_06229_));
  sky130_fd_sc_hd__nor3_4 _19203_ (.A(\egress_out[1].u_egress.ques.g_class[2].u_fifo.wr_ptr [2]),
@@ -40797,39 +40696,39 @@ module switch_top (clk,
     .A2(\g_in[1].u_voq.g_voq[3].u_fifo.memory[4] [4]),
     .B1(_01651_),
     .Y(_01652_));
- sky130_fd_sc_hd__nand2_2 _19222_ (.A(_05923_),
+ sky130_fd_sc_hd__nand2_1 _19222_ (.A(_05923_),
     .B(_02010_),
     .Y(_06235_));
  sky130_fd_sc_hd__nor3_4 _19223_ (.A(\egress_out[1].u_egress.ques.g_class[1].u_fifo.wr_ptr [2]),
-    .B(_06235_),
-    .C(_05922_),
+    .B(_05922_),
+    .C(_06235_),
     .Y(_01145_));
  sky130_fd_sc_hd__nand2b_1 _19224_ (.A_N(\egress_out[1].u_egress.ques.g_class[1].u_fifo.wr_ptr [2]),
     .B(_05922_),
     .Y(_06236_));
  sky130_fd_sc_hd__nor3_4 _19225_ (.A(_05923_),
-    .B(_06236_),
-    .C(_04843_),
+    .B(_04843_),
+    .C(_06236_),
     .Y(_01146_));
- sky130_fd_sc_hd__nor2_4 _19226_ (.A(_06235_),
+ sky130_fd_sc_hd__nor2_2 _19226_ (.A(_06235_),
     .B(_06236_),
     .Y(_01147_));
  sky130_fd_sc_hd__nand2b_1 _19227_ (.A_N(_05922_),
     .B(\egress_out[1].u_egress.ques.g_class[1].u_fifo.wr_ptr [2]),
     .Y(_06237_));
  sky130_fd_sc_hd__nor3_4 _19228_ (.A(_05923_),
-    .B(_06237_),
-    .C(_04843_),
+    .B(_04843_),
+    .C(_06237_),
     .Y(_01148_));
- sky130_fd_sc_hd__nor2_4 _19229_ (.A(_06235_),
+ sky130_fd_sc_hd__nor2_2 _19229_ (.A(_06235_),
     .B(_06237_),
     .Y(_01149_));
  sky130_fd_sc_hd__nand2_1 _19230_ (.A(\egress_out[1].u_egress.ques.g_class[1].u_fifo.wr_ptr [2]),
     .B(_05922_),
     .Y(_06238_));
  sky130_fd_sc_hd__nor3_4 _19231_ (.A(_05923_),
-    .B(_06238_),
-    .C(_04843_),
+    .B(_04843_),
+    .C(_06238_),
     .Y(_01150_));
  sky130_fd_sc_hd__buf_2 _19232_ (.A(\g_in[2].u_voq.g_voq[0].u_fifo.rd_ptr [0]),
     .X(_11237_));
@@ -40838,7 +40737,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__and2_1 _19234_ (.A(_01649_),
     .B(_01644_),
     .X(_01653_));
- sky130_fd_sc_hd__nor2_4 _19235_ (.A(_06235_),
+ sky130_fd_sc_hd__nor2_2 _19235_ (.A(_06235_),
     .B(_06238_),
     .Y(_01151_));
  sky130_fd_sc_hd__xor2_1 _19236_ (.A(_05215_),
@@ -40854,7 +40753,7 @@ module switch_top (clk,
     .C(_02002_),
     .D(_06239_),
     .Y(_01136_));
- sky130_fd_sc_hd__nand2_4 _19239_ (.A(_02002_),
+ sky130_fd_sc_hd__nand2_2 _19239_ (.A(_02002_),
     .B(_02005_),
     .Y(_06240_));
  sky130_fd_sc_hd__nor3_4 _19240_ (.A(\egress_out[1].u_egress.ques.g_class[0].u_fifo.wr_ptr [2]),
@@ -40865,8 +40764,8 @@ module switch_top (clk,
     .B(_02001_),
     .Y(_06241_));
  sky130_fd_sc_hd__nor3_4 _19242_ (.A(_02002_),
-    .B(_06241_),
-    .C(_06239_),
+    .B(_06239_),
+    .C(_06241_),
     .Y(_01138_));
  sky130_fd_sc_hd__nor2_4 _19243_ (.A(_06240_),
     .B(_06241_),
@@ -40881,8 +40780,8 @@ module switch_top (clk,
     .B(\egress_out[1].u_egress.ques.g_class[0].u_fifo.wr_ptr [2]),
     .Y(_06242_));
  sky130_fd_sc_hd__nor3_4 _19247_ (.A(_02002_),
-    .B(_06242_),
-    .C(_06239_),
+    .B(_06239_),
+    .C(_06242_),
     .Y(_01140_));
  sky130_fd_sc_hd__nor2_4 _19248_ (.A(_06240_),
     .B(_06242_),
@@ -40891,8 +40790,8 @@ module switch_top (clk,
     .B(_02001_),
     .Y(_06243_));
  sky130_fd_sc_hd__nor3_4 _19250_ (.A(_02002_),
-    .B(_06243_),
-    .C(_06239_),
+    .B(_06239_),
+    .C(_06243_),
     .Y(_01142_));
  sky130_fd_sc_hd__nor2_4 _19251_ (.A(_06240_),
     .B(_06243_),
@@ -40934,24 +40833,24 @@ module switch_top (clk,
  sky130_fd_sc_hd__nor2_2 _19262_ (.A(_03894_),
     .B(_06250_),
     .Y(_01367_));
- sky130_fd_sc_hd__nand2_2 _19263_ (.A(_02893_),
+ sky130_fd_sc_hd__nand2_1 _19263_ (.A(_02893_),
     .B(_02896_),
     .Y(_06251_));
- sky130_fd_sc_hd__nor3_4 _19264_ (.A(_06251_),
+ sky130_fd_sc_hd__nor3_4 _19264_ (.A(\egress_out[0].u_egress.ques.g_class[7].u_fifo.wr_ptr [2]),
     .B(_02892_),
-    .C(\egress_out[0].u_egress.ques.g_class[7].u_fifo.wr_ptr [2]),
+    .C(_06251_),
     .Y(_01129_));
  sky130_fd_sc_hd__nand2b_1 _19265_ (.A_N(\egress_out[0].u_egress.ques.g_class[7].u_fifo.wr_ptr [2]),
     .B(_02892_),
     .Y(_06252_));
  sky130_fd_sc_hd__nor3_4 _19266_ (.A(_02893_),
-    .B(_06252_),
-    .C(net151),
+    .B(_03378_),
+    .C(_06252_),
     .Y(_01130_));
  sky130_fd_sc_hd__nand2_1 _19267_ (.A(\g_in[1].u_voq.g_voq[3].u_fifo.memory[7] [4]),
     .B(_01655_),
     .Y(_01656_));
- sky130_fd_sc_hd__nor2_4 _19268_ (.A(_06251_),
+ sky130_fd_sc_hd__nor2_2 _19268_ (.A(_06251_),
     .B(_06252_),
     .Y(_01131_));
  sky130_fd_sc_hd__nand2b_1 _19269_ (.A_N(\g_in[1].u_voq.g_voq[0].u_fifo.wr_ptr [0]),
@@ -40964,20 +40863,20 @@ module switch_top (clk,
     .B(\egress_out[0].u_egress.ques.g_class[7].u_fifo.wr_ptr [2]),
     .Y(_06254_));
  sky130_fd_sc_hd__nor3_4 _19272_ (.A(_02893_),
-    .B(_06254_),
-    .C(net151),
+    .B(_03378_),
+    .C(_06254_),
     .Y(_01132_));
- sky130_fd_sc_hd__nor2_4 _19273_ (.A(_06251_),
+ sky130_fd_sc_hd__nor2_2 _19273_ (.A(_06251_),
     .B(_06254_),
     .Y(_01133_));
  sky130_fd_sc_hd__nand2_1 _19274_ (.A(\egress_out[0].u_egress.ques.g_class[7].u_fifo.wr_ptr [2]),
     .B(_02892_),
     .Y(_06255_));
  sky130_fd_sc_hd__nor3_4 _19275_ (.A(_02893_),
-    .B(_06255_),
-    .C(net151),
+    .B(_03378_),
+    .C(_06255_),
     .Y(_01134_));
- sky130_fd_sc_hd__nor2_4 _19276_ (.A(_06251_),
+ sky130_fd_sc_hd__nor2_2 _19276_ (.A(_06251_),
     .B(_06255_),
     .Y(_01135_));
  sky130_fd_sc_hd__nor4_4 _19277_ (.A(_11570_),
@@ -40993,68 +40892,68 @@ module switch_top (clk,
     .C(_06190_),
     .Y(_01344_));
  sky130_fd_sc_hd__nor3_4 _19280_ (.A(\egress_out[0].u_egress.ques.g_class[6].u_fifo.wr_ptr [2]),
-    .B(_03551_),
-    .C(_03552_),
+    .B(_03552_),
+    .C(_03551_),
     .Y(_01121_));
  sky130_fd_sc_hd__nand2b_1 _19281_ (.A_N(\egress_out[0].u_egress.ques.g_class[6].u_fifo.wr_ptr [2]),
     .B(_03552_),
     .Y(_06256_));
  sky130_fd_sc_hd__nor3_4 _19282_ (.A(_11570_),
-    .B(_06256_),
-    .C(_04072_),
+    .B(_04072_),
+    .C(_06256_),
     .Y(_01122_));
  sky130_fd_sc_hd__nor2_2 _19283_ (.A(_04000_),
     .B(_06253_),
     .Y(_01364_));
- sky130_fd_sc_hd__nor2_4 _19284_ (.A(_03551_),
+ sky130_fd_sc_hd__nor2_2 _19284_ (.A(_03551_),
     .B(_06256_),
     .Y(_01123_));
  sky130_fd_sc_hd__nand2b_1 _19285_ (.A_N(_03552_),
     .B(\egress_out[0].u_egress.ques.g_class[6].u_fifo.wr_ptr [2]),
     .Y(_06257_));
  sky130_fd_sc_hd__nor3_4 _19286_ (.A(_11570_),
-    .B(_06257_),
-    .C(_04072_),
+    .B(_04072_),
+    .C(_06257_),
     .Y(_01124_));
- sky130_fd_sc_hd__nor2_4 _19287_ (.A(_03551_),
+ sky130_fd_sc_hd__nor2_2 _19287_ (.A(_03551_),
     .B(_06257_),
     .Y(_01125_));
  sky130_fd_sc_hd__nor3_4 _19288_ (.A(_11570_),
-    .B(_03553_),
-    .C(_04072_),
+    .B(_04072_),
+    .C(_03553_),
     .Y(_01126_));
  sky130_fd_sc_hd__clkbuf_1 _19289_ (.A(_01657_),
     .X(_01658_));
- sky130_fd_sc_hd__nand2b_4 _19290_ (.A_N(\egress_out[0].u_egress.ques.g_class[5].u_fifo.wr_ptr [0]),
+ sky130_fd_sc_hd__nand2b_1 _19290_ (.A_N(\egress_out[0].u_egress.ques.g_class[5].u_fifo.wr_ptr [0]),
     .B(_03855_),
     .Y(_06258_));
  sky130_fd_sc_hd__nor3_4 _19291_ (.A(\egress_out[0].u_egress.ques.g_class[5].u_fifo.wr_ptr [2]),
-    .B(_06258_),
-    .C(\egress_out[0].u_egress.ques.g_class[5].u_fifo.wr_ptr [1]),
+    .B(\egress_out[0].u_egress.ques.g_class[5].u_fifo.wr_ptr [1]),
+    .C(_06258_),
     .Y(_01112_));
- sky130_fd_sc_hd__nand2_4 _19292_ (.A(\egress_out[0].u_egress.ques.g_class[5].u_fifo.wr_ptr [0]),
+ sky130_fd_sc_hd__nand2_1 _19292_ (.A(\egress_out[0].u_egress.ques.g_class[5].u_fifo.wr_ptr [0]),
     .B(_03855_),
     .Y(_06259_));
  sky130_fd_sc_hd__nor3_4 _19293_ (.A(\egress_out[0].u_egress.ques.g_class[5].u_fifo.wr_ptr [2]),
     .B(\egress_out[0].u_egress.ques.g_class[5].u_fifo.wr_ptr [1]),
     .C(_06259_),
     .Y(_01113_));
- sky130_fd_sc_hd__nor2_4 _19294_ (.A(_04196_),
+ sky130_fd_sc_hd__nor2_2 _19294_ (.A(_04196_),
     .B(_06258_),
     .Y(_01114_));
  sky130_fd_sc_hd__nor2_2 _19295_ (.A(_03980_),
     .B(_06253_),
     .Y(_01362_));
- sky130_fd_sc_hd__nor2_4 _19296_ (.A(_06259_),
+ sky130_fd_sc_hd__nor2_2 _19296_ (.A(_06259_),
     .B(_04196_),
     .Y(_01115_));
  sky130_fd_sc_hd__nand2_1 _19297_ (.A(\egress_out[0].u_egress.ques.g_class[5].u_fifo.wr_ptr [2]),
     .B(_04197_),
     .Y(_06260_));
- sky130_fd_sc_hd__nor2_4 _19298_ (.A(_06258_),
+ sky130_fd_sc_hd__nor2_2 _19298_ (.A(_06258_),
     .B(_06260_),
     .Y(_01116_));
- sky130_fd_sc_hd__nor2_4 _19299_ (.A(_06259_),
+ sky130_fd_sc_hd__nor2_2 _19299_ (.A(_06259_),
     .B(_06260_),
     .Y(_01117_));
  sky130_fd_sc_hd__clkbuf_1 _19300_ (.A(_01658_),
@@ -41062,10 +40961,10 @@ module switch_top (clk,
  sky130_fd_sc_hd__nand2_1 _19301_ (.A(\egress_out[0].u_egress.ques.g_class[5].u_fifo.wr_ptr [2]),
     .B(\egress_out[0].u_egress.ques.g_class[5].u_fifo.wr_ptr [1]),
     .Y(_06261_));
- sky130_fd_sc_hd__nor2_4 _19302_ (.A(_06258_),
+ sky130_fd_sc_hd__nor2_2 _19302_ (.A(_06258_),
     .B(_06261_),
     .Y(_01118_));
- sky130_fd_sc_hd__nor2_4 _19303_ (.A(_06259_),
+ sky130_fd_sc_hd__nor2_2 _19303_ (.A(_06259_),
     .B(_06261_),
     .Y(_01119_));
  sky130_fd_sc_hd__nor4_4 _19304_ (.A(_04778_),
@@ -41074,14 +40973,14 @@ module switch_top (clk,
     .D(_04107_),
     .Y(_01104_));
  sky130_fd_sc_hd__nor4b_4 _19305_ (.A(_04778_),
-    .B(_04107_),
-    .C(_04776_),
+    .B(_04776_),
+    .C(_04107_),
     .D_N(_04105_),
     .Y(_01105_));
  sky130_fd_sc_hd__nand2_1 _19306_ (.A(_04776_),
     .B(_04108_),
     .Y(_06262_));
- sky130_fd_sc_hd__nor2_8 _19307_ (.A(_04778_),
+ sky130_fd_sc_hd__nor2_2 _19307_ (.A(_04778_),
     .B(_06262_),
     .Y(_01106_));
  sky130_fd_sc_hd__xnor2_1 _19308_ (.A(\egress_out[3].u_egress.ques.g_class[6].u_fifo.count [0]),
@@ -41098,8 +40997,8 @@ module switch_top (clk,
     .B(_01659_),
     .Y(_01660_));
  sky130_fd_sc_hd__nor4b_4 _19312_ (.A(_04105_),
-    .B(_04107_),
-    .C(_04776_),
+    .B(_04776_),
+    .C(_04107_),
     .D_N(_04778_),
     .Y(_01108_));
  sky130_fd_sc_hd__and4b_1 _19313_ (.A_N(_04776_),
@@ -41107,7 +41006,7 @@ module switch_top (clk,
     .C(_04778_),
     .D(_04105_),
     .X(_01109_));
- sky130_fd_sc_hd__and3_4 _19314_ (.A(_04778_),
+ sky130_fd_sc_hd__and3_1 _19314_ (.A(_04778_),
     .B(_04776_),
     .C(_04108_),
     .X(_01110_));
@@ -41125,43 +41024,43 @@ module switch_top (clk,
  sky130_fd_sc_hd__xor2_1 _19318_ (.A(_02136_),
     .B(_05231_),
     .X(_00678_));
- sky130_fd_sc_hd__nand2_2 _19319_ (.A(_05990_),
+ sky130_fd_sc_hd__nand2_1 _19319_ (.A(_05990_),
     .B(_02815_),
     .Y(_06265_));
  sky130_fd_sc_hd__nor3_4 _19320_ (.A(\egress_out[0].u_egress.ques.g_class[3].u_fifo.wr_ptr [1]),
-    .B(_06265_),
-    .C(\egress_out[0].u_egress.ques.g_class[3].u_fifo.wr_ptr [2]),
+    .B(\egress_out[0].u_egress.ques.g_class[3].u_fifo.wr_ptr [2]),
+    .C(_06265_),
     .Y(_01097_));
  sky130_fd_sc_hd__nor3_4 _19321_ (.A(_05990_),
-    .B(_05992_),
-    .C(_02843_),
+    .B(_02843_),
+    .C(_05992_),
     .Y(_01098_));
  sky130_fd_sc_hd__nand4_1 _19322_ (.A(_01643_),
     .B(_01652_),
     .C(_01656_),
     .D(_01660_),
     .Y(_01661_));
- sky130_fd_sc_hd__nor2_4 _19323_ (.A(_06265_),
+ sky130_fd_sc_hd__nor2_2 _19323_ (.A(_06265_),
     .B(_05992_),
     .Y(_01099_));
  sky130_fd_sc_hd__nand2_1 _19324_ (.A(_05993_),
     .B(\egress_out[0].u_egress.ques.g_class[3].u_fifo.wr_ptr [2]),
     .Y(_06266_));
  sky130_fd_sc_hd__nor3_4 _19325_ (.A(_05990_),
-    .B(_06266_),
-    .C(_02843_),
+    .B(_02843_),
+    .C(_06266_),
     .Y(_01100_));
- sky130_fd_sc_hd__nor2_4 _19326_ (.A(_06265_),
+ sky130_fd_sc_hd__nor2_2 _19326_ (.A(_06265_),
     .B(_06266_),
     .Y(_01101_));
  sky130_fd_sc_hd__nand2_1 _19327_ (.A(\egress_out[0].u_egress.ques.g_class[3].u_fifo.wr_ptr [1]),
     .B(\egress_out[0].u_egress.ques.g_class[3].u_fifo.wr_ptr [2]),
     .Y(_06267_));
  sky130_fd_sc_hd__nor3_4 _19328_ (.A(_05990_),
-    .B(_06267_),
-    .C(_02843_),
+    .B(_02843_),
+    .C(_06267_),
     .Y(_01102_));
- sky130_fd_sc_hd__nor2_4 _19329_ (.A(_06265_),
+ sky130_fd_sc_hd__nor2_2 _19329_ (.A(_06265_),
     .B(_06267_),
     .Y(_01103_));
  sky130_fd_sc_hd__nand2_1 _19330_ (.A(_03411_),
@@ -41177,37 +41076,37 @@ module switch_top (clk,
     .Y(_01088_));
  sky130_fd_sc_hd__clkbuf_1 _19333_ (.A(_01650_),
     .X(_01662_));
- sky130_fd_sc_hd__nand2_4 _19334_ (.A(_04099_),
+ sky130_fd_sc_hd__nand2_1 _19334_ (.A(_04099_),
     .B(_03683_),
     .Y(_06269_));
  sky130_fd_sc_hd__nor3_4 _19335_ (.A(\egress_out[0].u_egress.ques.g_class[2].u_fifo.wr_ptr [2]),
-    .B(_06269_),
-    .C(_04098_),
+    .B(_04098_),
+    .C(_06269_),
     .Y(_01089_));
  sky130_fd_sc_hd__nand2b_1 _19336_ (.A_N(\egress_out[0].u_egress.ques.g_class[2].u_fifo.wr_ptr [2]),
     .B(_04098_),
     .Y(_06270_));
- sky130_fd_sc_hd__nor3_4 _19337_ (.A(_04099_),
+ sky130_fd_sc_hd__nor3_2 _19337_ (.A(_04099_),
     .B(_01820_),
     .C(_06270_),
     .Y(_01090_));
- sky130_fd_sc_hd__nor2_4 _19338_ (.A(_06269_),
+ sky130_fd_sc_hd__nor2_2 _19338_ (.A(_06269_),
     .B(_06270_),
     .Y(_01091_));
  sky130_fd_sc_hd__nand2b_1 _19339_ (.A_N(_04098_),
     .B(\egress_out[0].u_egress.ques.g_class[2].u_fifo.wr_ptr [2]),
     .Y(_06271_));
- sky130_fd_sc_hd__nor3_4 _19340_ (.A(_04099_),
+ sky130_fd_sc_hd__nor3_2 _19340_ (.A(_04099_),
     .B(_01820_),
     .C(_06271_),
     .Y(_01092_));
- sky130_fd_sc_hd__nor2_4 _19341_ (.A(_06269_),
+ sky130_fd_sc_hd__nor2_2 _19341_ (.A(_06269_),
     .B(_06271_),
     .Y(_01093_));
  sky130_fd_sc_hd__nand2_1 _19342_ (.A(\egress_out[0].u_egress.ques.g_class[2].u_fifo.wr_ptr [2]),
     .B(_04098_),
     .Y(_06272_));
- sky130_fd_sc_hd__nor3_4 _19343_ (.A(_04099_),
+ sky130_fd_sc_hd__nor3_2 _19343_ (.A(_04099_),
     .B(_01820_),
     .C(_06272_),
     .Y(_01094_));
@@ -41219,7 +41118,7 @@ module switch_top (clk,
     .Y(_11287_));
  sky130_fd_sc_hd__buf_2 _19345_ (.A(_01645_),
     .X(_01663_));
- sky130_fd_sc_hd__nor2_4 _19346_ (.A(_06269_),
+ sky130_fd_sc_hd__nor2_2 _19346_ (.A(_06269_),
     .B(_06272_),
     .Y(_01095_));
  sky130_fd_sc_hd__nor4_4 _19347_ (.A(\egress_out[0].u_egress.ques.g_class[1].u_fifo.wr_ptr [2]),
@@ -41233,7 +41132,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__nor2_2 _19349_ (.A(_03391_),
     .B(_06273_),
     .Y(_01423_));
- sky130_fd_sc_hd__nand2_2 _19350_ (.A(_03308_),
+ sky130_fd_sc_hd__nand2_1 _19350_ (.A(_03308_),
     .B(_03311_),
     .Y(_06274_));
  sky130_fd_sc_hd__nor3_4 _19351_ (.A(\egress_out[0].u_egress.ques.g_class[1].u_fifo.wr_ptr [2]),
@@ -41243,7 +41142,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__nand2b_1 _19352_ (.A_N(\egress_out[0].u_egress.ques.g_class[1].u_fifo.wr_ptr [2]),
     .B(_03307_),
     .Y(_06275_));
- sky130_fd_sc_hd__nor3_4 _19353_ (.A(_03308_),
+ sky130_fd_sc_hd__nor3_2 _19353_ (.A(_03308_),
     .B(_04476_),
     .C(_06275_),
     .Y(_01082_));
@@ -41264,7 +41163,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__nand2b_1 _19358_ (.A_N(_03307_),
     .B(\egress_out[0].u_egress.ques.g_class[1].u_fifo.wr_ptr [2]),
     .Y(_06277_));
- sky130_fd_sc_hd__nor3_4 _19359_ (.A(_03308_),
+ sky130_fd_sc_hd__nor3_2 _19359_ (.A(_03308_),
     .B(_04476_),
     .C(_06277_),
     .Y(_01084_));
@@ -41274,7 +41173,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__nand2_1 _19361_ (.A(\egress_out[0].u_egress.ques.g_class[1].u_fifo.wr_ptr [2]),
     .B(_03307_),
     .Y(_06278_));
- sky130_fd_sc_hd__nor3_4 _19362_ (.A(_03308_),
+ sky130_fd_sc_hd__nor3_2 _19362_ (.A(_03308_),
     .B(_04476_),
     .C(_06278_),
     .Y(_01086_));
@@ -41294,34 +41193,34 @@ module switch_top (clk,
     .Y(_01072_));
  sky130_fd_sc_hd__clkbuf_1 _19367_ (.A(_01654_),
     .X(_01665_));
- sky130_fd_sc_hd__nand2_4 _19368_ (.A(_11454_),
+ sky130_fd_sc_hd__nand2_1 _19368_ (.A(_11454_),
     .B(_11451_),
     .Y(_06280_));
  sky130_fd_sc_hd__nor3_4 _19369_ (.A(\egress_out[0].u_egress.ques.g_class[0].u_fifo.wr_ptr [2]),
-    .B(_06280_),
-    .C(_04957_),
+    .B(_04957_),
+    .C(_06280_),
     .Y(_01073_));
  sky130_fd_sc_hd__nand2b_1 _19370_ (.A_N(\egress_out[0].u_egress.ques.g_class[0].u_fifo.wr_ptr [2]),
     .B(_04957_),
     .Y(_06281_));
- sky130_fd_sc_hd__nor3_4 _19371_ (.A(_11454_),
+ sky130_fd_sc_hd__nor3_2 _19371_ (.A(_11454_),
     .B(_03427_),
     .C(_06281_),
     .Y(_01074_));
  sky130_fd_sc_hd__nor2_2 _19372_ (.A(_03658_),
     .B(_06276_),
     .Y(_01420_));
- sky130_fd_sc_hd__nor2_4 _19373_ (.A(_06280_),
+ sky130_fd_sc_hd__nor2_2 _19373_ (.A(_06280_),
     .B(_06281_),
     .Y(_01075_));
  sky130_fd_sc_hd__nand2b_1 _19374_ (.A_N(_04957_),
     .B(\egress_out[0].u_egress.ques.g_class[0].u_fifo.wr_ptr [2]),
     .Y(_06282_));
- sky130_fd_sc_hd__nor3_4 _19375_ (.A(_11454_),
+ sky130_fd_sc_hd__nor3_2 _19375_ (.A(_11454_),
     .B(_03427_),
     .C(_06282_),
     .Y(_01076_));
- sky130_fd_sc_hd__nor2_4 _19376_ (.A(_06280_),
+ sky130_fd_sc_hd__nor2_2 _19376_ (.A(_06280_),
     .B(_06282_),
     .Y(_01077_));
  sky130_fd_sc_hd__nand2_1 _19377_ (.A(\g_in[0].u_voq.g_voq[1].u_fifo.wr_ptr [0]),
@@ -41336,7 +41235,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__nand2_1 _19380_ (.A(\egress_out[0].u_egress.ques.g_class[0].u_fifo.wr_ptr [2]),
     .B(_04957_),
     .Y(_06284_));
- sky130_fd_sc_hd__nor3_4 _19381_ (.A(_11454_),
+ sky130_fd_sc_hd__nor3_2 _19381_ (.A(_11454_),
     .B(_03427_),
     .C(_06284_),
     .Y(_01078_));
@@ -41344,7 +41243,7 @@ module switch_top (clk,
     .B(\g_in[2].u_voq.g_voq[2].u_fifo.wr_ptr [2]),
     .C(_06078_),
     .Y(_01408_));
- sky130_fd_sc_hd__nor2_4 _19383_ (.A(_06280_),
+ sky130_fd_sc_hd__nor2_2 _19383_ (.A(_06280_),
     .B(_06284_),
     .Y(_01079_));
  sky130_fd_sc_hd__nand2b_1 _19384_ (.A_N(\g_in[3].u_voq.g_voq[0].u_fifo.wr_ptr [0]),
@@ -41421,7 +41320,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__nor2_2 _19406_ (.A(_06230_),
     .B(_06286_),
     .Y(_01342_));
- sky130_fd_sc_hd__nor3_4 _19407_ (.A(\g_in[3].u_voq.g_voq[1].u_fifo.wr_ptr [2]),
+ sky130_fd_sc_hd__nor3_2 _19407_ (.A(\g_in[3].u_voq.g_voq[1].u_fifo.wr_ptr [2]),
     .B(_04926_),
     .C(_04927_),
     .Y(_01433_));
@@ -41638,7 +41537,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__nor2_2 _19470_ (.A(_06078_),
     .B(_06314_),
     .Y(_01414_));
- sky130_fd_sc_hd__nor3_4 _19471_ (.A(_02465_),
+ sky130_fd_sc_hd__nor3_2 _19471_ (.A(_02465_),
     .B(\g_in[2].u_voq.g_voq[1].u_fifo.wr_ptr [2]),
     .C(_06075_),
     .Y(_01400_));
@@ -42010,7 +41909,7 @@ module switch_top (clk,
     .B2(\egress_out[2].u_egress.ques.g_class[2].u_fifo.memory[2] [2]),
     .C1(_03818_),
     .Y(_06385_));
- sky130_fd_sc_hd__clkbuf_16 _19566_ (.A(eg_in_data[32]),
+ sky130_fd_sc_hd__clkbuf_2 _19566_ (.A(eg_in_data[32]),
     .X(_11289_));
  sky130_fd_sc_hd__nand2_1 _19567_ (.A(_01681_),
     .B(_11239_),
@@ -42446,7 +42345,7 @@ module switch_top (clk,
     .B2(\egress_out[1].u_egress.ques.g_class[2].u_fifo.memory[3] [11]),
     .C1(_11598_),
     .Y(_06469_));
- sky130_fd_sc_hd__clkbuf_8 _19677_ (.A(eg_in_data[33]),
+ sky130_fd_sc_hd__clkbuf_2 _19677_ (.A(eg_in_data[33]),
     .X(_11290_));
  sky130_fd_sc_hd__nor2_1 _19678_ (.A(_01689_),
     .B(_01690_),
@@ -42539,7 +42438,7 @@ module switch_top (clk,
     .A2(_06486_),
     .B1(_11512_),
     .Y(_06487_));
- sky130_fd_sc_hd__nand3_4 _19700_ (.A(\egress_out[2].u_egress.ques.fifo_empty [4]),
+ sky130_fd_sc_hd__nand3_2 _19700_ (.A(\egress_out[2].u_egress.ques.fifo_empty [4]),
     .B(\egress_out[2].u_egress.ques.fifo_empty [5]),
     .C(_11426_),
     .Y(_01692_));
@@ -42680,7 +42579,7 @@ module switch_top (clk,
     .A2(_06509_),
     .B1(_06513_),
     .Y(_06514_));
- sky130_fd_sc_hd__nor3_4 _19733_ (.A(\egress_out[2].u_egress.ques.g_class[6].u_fifo.full ),
+ sky130_fd_sc_hd__nor3_2 _19733_ (.A(\egress_out[2].u_egress.ques.g_class[6].u_fifo.full ),
     .B(_11435_),
     .C(_01694_),
     .Y(_01695_));
@@ -43338,7 +43237,7 @@ module switch_top (clk,
     .A2(_05618_),
     .B1(_04682_),
     .Y(_06644_));
- sky130_fd_sc_hd__clkbuf_8 _19899_ (.A(_11291_),
+ sky130_fd_sc_hd__clkbuf_1 _19899_ (.A(_11291_),
     .X(_11292_));
  sky130_fd_sc_hd__clkbuf_1 _19900_ (.A(_01709_),
     .X(_01710_));
@@ -44228,7 +44127,7 @@ module switch_top (clk,
     .B1(_03029_),
     .B2(\egress_out[1].u_egress.ques.g_class[6].u_fifo.memory[7] [2]),
     .Y(_06818_));
- sky130_fd_sc_hd__nand2b_2 _20121_ (.A_N(\egress_out[2].u_egress.ques.g_class[0].u_fifo.full ),
+ sky130_fd_sc_hd__nand2b_1 _20121_ (.A_N(\egress_out[2].u_egress.ques.g_class[0].u_fifo.full ),
     .B(_11293_),
     .Y(_11294_));
  sky130_fd_sc_hd__nand2b_1 _20122_ (.A_N(_11345_),
@@ -44264,7 +44163,7 @@ module switch_top (clk,
     .X(_06825_));
  sky130_fd_sc_hd__a31o_1 _20131_ (.A1(\egress_out[0].u_egress.ques.g_class[3].u_fifo.count [0]),
     .A2(\egress_out[0].u_egress.ques.g_class[3].u_fifo.count [1]),
-    .A3(net77),
+    .A3(_02815_),
     .B1(\egress_out[0].u_egress.ques.g_class[3].u_fifo.count [2]),
     .X(_06826_));
  sky130_fd_sc_hd__nand2_1 _20132_ (.A(_03754_),
@@ -47220,7 +47119,7 @@ module switch_top (clk,
     .Y(_01785_));
  sky130_fd_sc_hd__a31o_1 _20823_ (.A1(\egress_out[1].u_egress.ques.g_class[1].u_fifo.count [1]),
     .A2(\egress_out[1].u_egress.ques.g_class[1].u_fifo.count [0]),
-    .A3(net83),
+    .A3(_02010_),
     .B1(\egress_out[1].u_egress.ques.g_class[1].u_fifo.count [2]),
     .X(_07350_));
  sky130_fd_sc_hd__nand2_1 _20824_ (.A(_04102_),
@@ -48019,9 +47918,9 @@ module switch_top (clk,
     .X(_07496_));
  sky130_fd_sc_hd__clkbuf_1 _21010_ (.A(_11300_),
     .X(_11301_));
- sky130_fd_sc_hd__and3_1 _21011_ (.A(_01457_),
+ sky130_fd_sc_hd__and3_1 _21011_ (.A(\egress_out[3].u_egress.ques.fifo_empty [4]),
     .B(\egress_out[3].u_egress.ques.fifo_empty [5]),
-    .C(\egress_out[3].u_egress.ques.fifo_empty [4]),
+    .C(_01457_),
     .X(_01800_));
  sky130_fd_sc_hd__mux2i_1 _21012_ (.A0(_07495_),
     .A1(_07496_),
@@ -48165,7 +48064,7 @@ module switch_top (clk,
     .X(_00498_));
  sky130_fd_sc_hd__buf_1 _21044_ (.A(\egress_out[3].u_egress.ques.g_class[6].u_fifo.wr_ptr [0]),
     .X(_01803_));
- sky130_fd_sc_hd__clkbuf_2 _21045_ (.A(_01697_),
+ sky130_fd_sc_hd__clkbuf_1 _21045_ (.A(_01697_),
     .X(_07522_));
  sky130_fd_sc_hd__nand2_1 _21046_ (.A(\egress_out[2].u_egress.ques.g_class[6].u_fifo.count [0]),
     .B(_01695_),
@@ -49089,7 +48988,7 @@ module switch_top (clk,
     .Y(_07693_));
  sky130_fd_sc_hd__buf_1 _21265_ (.A(_04213_),
     .X(_07694_));
- sky130_fd_sc_hd__or3_4 _21266_ (.A(\egress_out[0].u_egress.ques.g_class[2].u_fifo.full ),
+ sky130_fd_sc_hd__or3_1 _21266_ (.A(\egress_out[0].u_egress.ques.g_class[2].u_fifo.full ),
     .B(_11449_),
     .C(_11560_),
     .X(_01820_));
@@ -49219,7 +49118,7 @@ module switch_top (clk,
     .Y(_07720_));
  sky130_fd_sc_hd__clkbuf_1 _21298_ (.A(_03468_),
     .X(_07721_));
- sky130_fd_sc_hd__nor2_2 _21299_ (.A(_01820_),
+ sky130_fd_sc_hd__nor2_1 _21299_ (.A(_01820_),
     .B(_01822_),
     .Y(_01823_));
  sky130_fd_sc_hd__a221oi_1 _21300_ (.A1(\g_in[0].u_voq.g_voq[0].u_fifo.memory[3] [4]),
@@ -49857,7 +49756,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__nand2b_1 _21454_ (.A_N(\g_in[2].u_voq.fifo_empty [0]),
     .B(\u_sched.acc_grant [8]),
     .Y(_11239_));
- sky130_fd_sc_hd__buf_6 _21455_ (.A(\egress_out[3].u_egress.ques.fifo_empty [0]),
+ sky130_fd_sc_hd__buf_4 _21455_ (.A(\egress_out[3].u_egress.ques.fifo_empty [0]),
     .X(_11305_));
  sky130_fd_sc_hd__clkbuf_1 _21456_ (.A(_01836_),
     .X(_01837_));
@@ -50247,7 +50146,7 @@ module switch_top (clk,
     .B1(_07912_),
     .Y(_00443_));
  sky130_fd_sc_hd__a21oi_1 _21550_ (.A1(_02895_),
-    .A2(net82),
+    .A2(_02896_),
     .B1(_02893_),
     .Y(_07913_));
  sky130_fd_sc_hd__nor2_1 _21551_ (.A(_02897_),
@@ -50316,7 +50215,7 @@ module switch_top (clk,
     .Y(_00440_));
  sky130_fd_sc_hd__buf_2 _21565_ (.A(_04064_),
     .X(_07924_));
- sky130_fd_sc_hd__and3_4 _21566_ (.A(_11305_),
+ sky130_fd_sc_hd__and3_1 _21566_ (.A(_11305_),
     .B(\egress_out[3].u_egress.ques.fifo_empty [1]),
     .C(\egress_out[3].u_egress.ques.fifo_empty [2]),
     .X(_11306_));
@@ -52455,7 +52354,7 @@ module switch_top (clk,
     .S0(_02080_),
     .S1(_02078_),
     .X(_08301_));
- sky130_fd_sc_hd__nand3_2 _22077_ (.A(in_valid[0]),
+ sky130_fd_sc_hd__nand3_1 _22077_ (.A(in_valid[0]),
     .B(in_dst[1]),
     .C(_01505_),
     .Y(_01892_));
@@ -52501,7 +52400,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__nand2_1 _22087_ (.A(\g_in[3].u_voq.fifo_head [13]),
     .B(_11339_),
     .Y(_08309_));
- sky130_fd_sc_hd__nor2_4 _22088_ (.A(_01891_),
+ sky130_fd_sc_hd__nor2_1 _22088_ (.A(_01891_),
     .B(_01892_),
     .Y(_01893_));
  sky130_fd_sc_hd__a222oi_1 _22089_ (.A1(\g_in[3].u_voq.fifo_head [29]),
@@ -52734,7 +52633,7 @@ module switch_top (clk,
     .Y(_08354_));
  sky130_fd_sc_hd__buf_2 _22144_ (.A(_01897_),
     .X(_01898_));
- sky130_fd_sc_hd__nor2_2 _22145_ (.A(_06070_),
+ sky130_fd_sc_hd__nor2_1 _22145_ (.A(_06070_),
     .B(_01802_),
     .Y(_08355_));
  sky130_fd_sc_hd__a21oi_1 _22146_ (.A1(\egress_out[3].u_egress.ques.fifo_head [97]),
@@ -53883,8 +53782,8 @@ module switch_top (clk,
     .B2(\egress_out[0].u_egress.ques.fifo_head [80]),
     .C1(_08588_),
     .Y(_08589_));
- sky130_fd_sc_hd__nand2_2 _22442_ (.A(_08589_),
-    .B(_08582_),
+ sky130_fd_sc_hd__nand2_1 _22442_ (.A(_08582_),
+    .B(_08589_),
     .Y(out_data[0]));
  sky130_fd_sc_hd__buf_1 _22443_ (.A(_01922_),
     .X(_01923_));
@@ -53914,7 +53813,7 @@ module switch_top (clk,
     .A2(_01543_),
     .B1(_08594_),
     .Y(_08595_));
- sky130_fd_sc_hd__nand2_2 _22450_ (.A(_08590_),
+ sky130_fd_sc_hd__nand2_1 _22450_ (.A(_08590_),
     .B(_08595_),
     .Y(out_data[1]));
  sky130_fd_sc_hd__a222oi_1 _22451_ (.A1(\egress_out[0].u_egress.ques.fifo_head [50]),
@@ -53942,7 +53841,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__nand2_1 _22456_ (.A(_08596_),
     .B(_08598_),
     .Y(_08599_));
- sky130_fd_sc_hd__a221o_2 _22457_ (.A1(\egress_out[0].u_egress.ques.fifo_head [98]),
+ sky130_fd_sc_hd__a221o_1 _22457_ (.A1(\egress_out[0].u_egress.ques.fifo_head [98]),
     .A2(_03669_),
     .B1(_08583_),
     .B2(\egress_out[0].u_egress.ques.fifo_head [114]),
@@ -53965,7 +53864,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__nand2_1 _22460_ (.A(_08600_),
     .B(_08601_),
     .Y(_08602_));
- sky130_fd_sc_hd__a221o_2 _22461_ (.A1(\egress_out[0].u_egress.ques.fifo_head [99]),
+ sky130_fd_sc_hd__a221o_1 _22461_ (.A1(\egress_out[0].u_egress.ques.fifo_head [99]),
     .A2(_03669_),
     .B1(_08583_),
     .B2(\egress_out[0].u_egress.ques.fifo_head [115]),
@@ -53998,14 +53897,14 @@ module switch_top (clk,
     .C1(\egress_out[0].u_egress.ques.fifo_head [116]),
     .C2(_03171_),
     .Y(_08607_));
- sky130_fd_sc_hd__nand2_2 _22468_ (.A(_08606_),
+ sky130_fd_sc_hd__nand2_1 _22468_ (.A(_08606_),
     .B(_08607_),
     .Y(out_data[4]));
  sky130_fd_sc_hd__a222oi_1 _22469_ (.A1(\egress_out[0].u_egress.ques.fifo_head [53]),
     .A2(_03515_),
     .B1(_08592_),
     .B2(\egress_out[0].u_egress.ques.fifo_head [21]),
-    .C1(net25),
+    .C1(_03519_),
     .C2(\egress_out[0].u_egress.ques.fifo_head [85]),
     .Y(_08608_));
  sky130_fd_sc_hd__a222oi_1 _22470_ (.A1(\egress_out[0].u_egress.ques.fifo_head [37]),
@@ -54018,7 +53917,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__nand2_1 _22471_ (.A(_08608_),
     .B(_08609_),
     .Y(_08610_));
- sky130_fd_sc_hd__a221o_2 _22472_ (.A1(\egress_out[0].u_egress.ques.fifo_head [101]),
+ sky130_fd_sc_hd__a221o_1 _22472_ (.A1(\egress_out[0].u_egress.ques.fifo_head [101]),
     .A2(_03669_),
     .B1(_08583_),
     .B2(\egress_out[0].u_egress.ques.fifo_head [117]),
@@ -54041,7 +53940,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__nand2_1 _22475_ (.A(_08611_),
     .B(_08612_),
     .Y(_08613_));
- sky130_fd_sc_hd__a221o_2 _22476_ (.A1(\egress_out[0].u_egress.ques.fifo_head [102]),
+ sky130_fd_sc_hd__a221o_1 _22476_ (.A1(\egress_out[0].u_egress.ques.fifo_head [102]),
     .A2(_03669_),
     .B1(_08583_),
     .B2(\egress_out[0].u_egress.ques.fifo_head [118]),
@@ -54066,7 +53965,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__nand2_1 _22480_ (.A(_08614_),
     .B(_08615_),
     .Y(_08616_));
- sky130_fd_sc_hd__a221o_2 _22481_ (.A1(\egress_out[0].u_egress.ques.fifo_head [103]),
+ sky130_fd_sc_hd__a221o_1 _22481_ (.A1(\egress_out[0].u_egress.ques.fifo_head [103]),
     .A2(_03669_),
     .B1(_08583_),
     .B2(\egress_out[0].u_egress.ques.fifo_head [119]),
@@ -54096,7 +53995,7 @@ module switch_top (clk,
     .C1(_03510_),
     .C2(\egress_out[0].u_egress.ques.fifo_head [24]),
     .Y(_08621_));
- sky130_fd_sc_hd__nand2_2 _22487_ (.A(_08620_),
+ sky130_fd_sc_hd__nand2_1 _22487_ (.A(_08620_),
     .B(_08621_),
     .Y(out_data[8]));
  sky130_fd_sc_hd__clkbuf_1 _22488_ (.A(_01926_),
@@ -54125,7 +54024,7 @@ module switch_top (clk,
     .C1(_03171_),
     .C2(\egress_out[0].u_egress.ques.fifo_head [121]),
     .Y(_08626_));
- sky130_fd_sc_hd__nand2_2 _22494_ (.A(_08625_),
+ sky130_fd_sc_hd__nand2_1 _22494_ (.A(_08625_),
     .B(_08626_),
     .Y(out_data[9]));
  sky130_fd_sc_hd__a222oi_1 _22495_ (.A1(\egress_out[0].u_egress.ques.fifo_head [58]),
@@ -54145,7 +54044,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__nand2_1 _22497_ (.A(_08627_),
     .B(_08628_),
     .Y(_08629_));
- sky130_fd_sc_hd__a221o_2 _22498_ (.A1(\egress_out[0].u_egress.ques.fifo_head [106]),
+ sky130_fd_sc_hd__a221o_1 _22498_ (.A1(\egress_out[0].u_egress.ques.fifo_head [106]),
     .A2(_03669_),
     .B1(_08583_),
     .B2(\egress_out[0].u_egress.ques.fifo_head [122]),
@@ -54158,7 +54057,7 @@ module switch_top (clk,
     .A2(_02812_),
     .B1(_08592_),
     .B2(\egress_out[0].u_egress.ques.fifo_head [27]),
-    .C1(net25),
+    .C1(_03519_),
     .C2(\egress_out[0].u_egress.ques.fifo_head [91]),
     .Y(_08630_));
  sky130_fd_sc_hd__a222oi_1 _22501_ (.A1(\egress_out[0].u_egress.ques.fifo_head [43]),
@@ -54171,7 +54070,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__nand2_1 _22502_ (.A(_08630_),
     .B(_08631_),
     .Y(_08632_));
- sky130_fd_sc_hd__a221o_2 _22503_ (.A1(\egress_out[0].u_egress.ques.fifo_head [107]),
+ sky130_fd_sc_hd__a221o_1 _22503_ (.A1(\egress_out[0].u_egress.ques.fifo_head [107]),
     .A2(_03669_),
     .B1(_08583_),
     .B2(\egress_out[0].u_egress.ques.fifo_head [123]),
@@ -54201,7 +54100,7 @@ module switch_top (clk,
     .A2(_01543_),
     .B1(_08636_),
     .Y(_08637_));
- sky130_fd_sc_hd__nand2_2 _22509_ (.A(_08633_),
+ sky130_fd_sc_hd__nand2_1 _22509_ (.A(_08633_),
     .B(_08637_),
     .Y(out_data[12]));
  sky130_fd_sc_hd__clkbuf_1 _22510_ (.A(_01928_),
@@ -54210,7 +54109,7 @@ module switch_top (clk,
     .A2(_02812_),
     .B1(_08592_),
     .B2(\egress_out[0].u_egress.ques.fifo_head [29]),
-    .C1(net25),
+    .C1(_03519_),
     .C2(\egress_out[0].u_egress.ques.fifo_head [93]),
     .Y(_08638_));
  sky130_fd_sc_hd__a222oi_1 _22512_ (.A1(\egress_out[0].u_egress.ques.fifo_head [45]),
@@ -54248,12 +54147,12 @@ module switch_top (clk,
     .Y(_08644_));
  sky130_fd_sc_hd__a222oi_1 _22519_ (.A1(\egress_out[0].u_egress.ques.fifo_head [62]),
     .A2(_03516_),
-    .B1(net25),
+    .B1(_03519_),
     .B2(\egress_out[0].u_egress.ques.fifo_head [94]),
     .C1(\egress_out[0].u_egress.ques.fifo_head [126]),
     .C2(_03171_),
     .Y(_08645_));
- sky130_fd_sc_hd__nand2_2 _22520_ (.A(_08644_),
+ sky130_fd_sc_hd__nand2_1 _22520_ (.A(_08644_),
     .B(_08645_),
     .Y(out_data[14]));
  sky130_fd_sc_hd__buf_1 _22521_ (.A(\g_in[1].u_voq.g_voq[1].u_fifo.rd_ptr [2]),
@@ -54443,8 +54342,8 @@ module switch_top (clk,
     .C(\g_in[2].u_voq.g_voq[0].u_fifo.count [3]),
     .D_N(\g_in[2].u_voq.g_voq[0].u_fifo.count [0]),
     .Y(_11240_));
- sky130_fd_sc_hd__and3_1 _22566_ (.A(\egress_out[2].u_egress.ques.fifo_empty [1]),
-    .B(\egress_out[2].u_egress.ques.fifo_empty [0]),
+ sky130_fd_sc_hd__and3_1 _22566_ (.A(\egress_out[2].u_egress.ques.fifo_empty [0]),
+    .B(\egress_out[2].u_egress.ques.fifo_empty [1]),
     .C(out_ready[2]),
     .X(_11314_));
  sky130_fd_sc_hd__clkbuf_1 _22567_ (.A(_01930_),
@@ -54794,7 +54693,7 @@ module switch_top (clk,
     .Y(_08743_));
  sky130_fd_sc_hd__clkbuf_1 _22657_ (.A(_02008_),
     .X(_08744_));
- sky130_fd_sc_hd__clkbuf_2 _22658_ (.A(_02189_),
+ sky130_fd_sc_hd__clkbuf_1 _22658_ (.A(_02189_),
     .X(_08745_));
  sky130_fd_sc_hd__a22oi_1 _22659_ (.A1(\egress_out[1].u_egress.ques.fifo_head [16]),
     .A2(_08744_),
@@ -54818,7 +54717,7 @@ module switch_top (clk,
     .B2(\egress_out[1].u_egress.ques.fifo_head [112]),
     .C1(_08748_),
     .X(out_data[16]));
- sky130_fd_sc_hd__clkbuf_4 _22663_ (.A(_04489_),
+ sky130_fd_sc_hd__clkbuf_1 _22663_ (.A(_04489_),
     .X(_08749_));
  sky130_fd_sc_hd__a222oi_1 _22664_ (.A1(\egress_out[1].u_egress.ques.fifo_head [17]),
     .A2(_02009_),
@@ -54846,7 +54745,7 @@ module switch_top (clk,
     .A2(_04328_),
     .B1(_08753_),
     .Y(_08754_));
- sky130_fd_sc_hd__nand2_2 _22670_ (.A(_08750_),
+ sky130_fd_sc_hd__nand2_1 _22670_ (.A(_08750_),
     .B(_08754_),
     .Y(out_data[17]));
  sky130_fd_sc_hd__a222oi_1 _22671_ (.A1(\egress_out[1].u_egress.ques.fifo_head [34]),
@@ -54873,7 +54772,7 @@ module switch_top (clk,
     .A2(_04328_),
     .B1(_08758_),
     .Y(_08759_));
- sky130_fd_sc_hd__nand2_2 _22676_ (.A(_08755_),
+ sky130_fd_sc_hd__nand2_1 _22676_ (.A(_08755_),
     .B(_08759_),
     .Y(out_data[18]));
  sky130_fd_sc_hd__nand2_1 _22677_ (.A(\egress_out[2].u_egress.ques.fifo_empty [2]),
@@ -54906,7 +54805,7 @@ module switch_top (clk,
     .A2(_04328_),
     .B1(_08763_),
     .Y(_08764_));
- sky130_fd_sc_hd__nand2_2 _22684_ (.A(_08760_),
+ sky130_fd_sc_hd__nand2_1 _22684_ (.A(_08760_),
     .B(_08764_),
     .Y(out_data[19]));
  sky130_fd_sc_hd__a222oi_1 _22685_ (.A1(\egress_out[1].u_egress.ques.fifo_head [36]),
@@ -54935,7 +54834,7 @@ module switch_top (clk,
     .A2(_04328_),
     .B1(_08768_),
     .Y(_08769_));
- sky130_fd_sc_hd__nand2_2 _22691_ (.A(_08765_),
+ sky130_fd_sc_hd__nand2_1 _22691_ (.A(_08765_),
     .B(_08769_),
     .Y(out_data[20]));
  sky130_fd_sc_hd__nand2_1 _22692_ (.A(\egress_out[1].u_egress.ques.fifo_head [85]),
@@ -55018,7 +54917,7 @@ module switch_top (clk,
     .A2(_04328_),
     .B1(_08781_),
     .Y(_08782_));
- sky130_fd_sc_hd__nand2_2 _22708_ (.A(_08778_),
+ sky130_fd_sc_hd__nand2_1 _22708_ (.A(_08778_),
     .B(_08782_),
     .Y(out_data[23]));
  sky130_fd_sc_hd__a222oi_1 _22709_ (.A1(\egress_out[1].u_egress.ques.fifo_head [40]),
@@ -55126,7 +55025,7 @@ module switch_top (clk,
     .B(_08798_),
     .C(_08799_),
     .Y(_08800_));
- sky130_fd_sc_hd__a221o_2 _22732_ (.A1(\egress_out[1].u_egress.ques.fifo_head [107]),
+ sky130_fd_sc_hd__a221o_1 _22732_ (.A1(\egress_out[1].u_egress.ques.fifo_head [107]),
     .A2(_04016_),
     .B1(_04018_),
     .B2(\egress_out[1].u_egress.ques.fifo_head [123]),
@@ -55601,7 +55500,7 @@ module switch_top (clk,
     .A1(\g_in[1].u_voq.g_voq[3].u_fifo.memory[5] [8]),
     .S(_01645_),
     .Y(_01958_));
- sky130_fd_sc_hd__nand2_1 _22845_ (.A(net53),
+ sky130_fd_sc_hd__nand2_1 _22845_ (.A(_02167_),
     .B(_02461_),
     .Y(_08873_));
  sky130_fd_sc_hd__xnor2_1 _22846_ (.A(_03244_),
@@ -55681,7 +55580,7 @@ module switch_top (clk,
     .B2(\egress_out[2].u_egress.ques.fifo_head [112]),
     .C1(_08887_),
     .X(out_data[32]));
- sky130_fd_sc_hd__clkbuf_2 _22864_ (.A(_02165_),
+ sky130_fd_sc_hd__clkbuf_1 _22864_ (.A(_02165_),
     .X(_08888_));
  sky130_fd_sc_hd__nand2_1 _22865_ (.A(\egress_out[2].u_egress.ques.fifo_head [65]),
     .B(_08888_),
@@ -55745,7 +55644,7 @@ module switch_top (clk,
     .B1(_01951_),
     .B2(in_data[24]),
     .Y(_01961_));
- sky130_fd_sc_hd__nand2_2 _22878_ (.A(_08897_),
+ sky130_fd_sc_hd__nand2_1 _22878_ (.A(_08897_),
     .B(_08898_),
     .Y(out_data[34]));
  sky130_fd_sc_hd__a222oi_1 _22879_ (.A1(\egress_out[2].u_egress.ques.fifo_head [51]),
@@ -55792,7 +55691,7 @@ module switch_top (clk,
     .A2(_04448_),
     .B1_N(_08904_),
     .Y(_08905_));
- sky130_fd_sc_hd__nand3_2 _22887_ (.A(_08902_),
+ sky130_fd_sc_hd__nand3_1 _22887_ (.A(_08902_),
     .B(_08903_),
     .C(_08905_),
     .Y(out_data[36]));
@@ -55856,7 +55755,7 @@ module switch_top (clk,
     .A1(\g_in[1].u_voq.g_voq[3].u_fifo.memory[5] [9]),
     .S(_01647_),
     .Y(_01962_));
- sky130_fd_sc_hd__nand2_2 _22901_ (.A(_08913_),
+ sky130_fd_sc_hd__nand2_1 _22901_ (.A(_08913_),
     .B(_08914_),
     .Y(out_data[38]));
  sky130_fd_sc_hd__nand2_1 _22902_ (.A(\egress_out[2].u_egress.ques.fifo_head [71]),
@@ -55913,7 +55812,7 @@ module switch_top (clk,
     .A2(_04448_),
     .B1(_08922_),
     .Y(_08923_));
- sky130_fd_sc_hd__nand2_2 _22913_ (.A(_08919_),
+ sky130_fd_sc_hd__nand2_1 _22913_ (.A(_08919_),
     .B(_08923_),
     .Y(out_data[40]));
  sky130_fd_sc_hd__nand2_1 _22914_ (.A(\egress_out[2].u_egress.ques.fifo_head [89]),
@@ -56020,7 +55919,7 @@ module switch_top (clk,
     .A1(\g_in[1].u_voq.g_voq[3].u_fifo.memory[1] [9]),
     .S(_01663_),
     .Y(_01965_));
- sky130_fd_sc_hd__nand2_2 _22934_ (.A(_08934_),
+ sky130_fd_sc_hd__nand2_1 _22934_ (.A(_08934_),
     .B(_08938_),
     .Y(out_data[44]));
  sky130_fd_sc_hd__a222oi_1 _22935_ (.A1(\egress_out[2].u_egress.ques.fifo_head [61]),
@@ -56065,7 +55964,7 @@ module switch_top (clk,
     .B(_08943_),
     .C(_08944_),
     .Y(_08945_));
- sky130_fd_sc_hd__a221o_2 _22943_ (.A1(\egress_out[2].u_egress.ques.fifo_head [110]),
+ sky130_fd_sc_hd__a221o_1 _22943_ (.A1(\egress_out[2].u_egress.ques.fifo_head [110]),
     .A2(_01697_),
     .B1(_02211_),
     .B2(\egress_out[2].u_egress.ques.fifo_head [126]),
@@ -56610,22 +56509,22 @@ module switch_top (clk,
  sky130_fd_sc_hd__nand2_1 _23063_ (.A(_09031_),
     .B(_09032_),
     .Y(_09033_));
- sky130_fd_sc_hd__a221oi_2 _23064_ (.A1(\egress_out[3].u_egress.ques.fifo_head [64]),
+ sky130_fd_sc_hd__a221oi_1 _23064_ (.A1(\egress_out[3].u_egress.ques.fifo_head [64]),
     .A2(_05088_),
     .B1(_05246_),
     .B2(\egress_out[3].u_egress.ques.fifo_head [112]),
     .C1(_09033_),
     .Y(_09034_));
- sky130_fd_sc_hd__a22oi_4 _23065_ (.A1(_05226_),
-    .A2(\egress_out[3].u_egress.ques.fifo_head [96]),
+ sky130_fd_sc_hd__a22oi_1 _23065_ (.A1(\egress_out[3].u_egress.ques.fifo_head [96]),
+    .A2(_05226_),
     .B1(_05146_),
     .B2(\egress_out[3].u_egress.ques.fifo_head [80]),
     .Y(_09035_));
  sky130_fd_sc_hd__nand2_1 _23066_ (.A(\g_in[3].u_voq.fifo_head [46]),
     .B(_11343_),
     .Y(_01976_));
- sky130_fd_sc_hd__nand2_4 _23067_ (.A(_09035_),
-    .B(_09034_),
+ sky130_fd_sc_hd__nand2_2 _23067_ (.A(_09034_),
+    .B(_09035_),
     .Y(out_data[48]));
  sky130_fd_sc_hd__nand2_1 _23068_ (.A(\egress_out[3].u_egress.ques.fifo_head [1]),
     .B(_04941_),
@@ -56640,19 +56539,19 @@ module switch_top (clk,
  sky130_fd_sc_hd__nand2_1 _23070_ (.A(_09036_),
     .B(_09037_),
     .Y(_09038_));
- sky130_fd_sc_hd__a221oi_2 _23071_ (.A1(\egress_out[3].u_egress.ques.fifo_head [65]),
+ sky130_fd_sc_hd__a221oi_1 _23071_ (.A1(\egress_out[3].u_egress.ques.fifo_head [65]),
     .A2(_05088_),
     .B1(_05246_),
     .B2(\egress_out[3].u_egress.ques.fifo_head [113]),
     .C1(_09038_),
     .Y(_09039_));
- sky130_fd_sc_hd__a22oi_4 _23072_ (.A1(_05226_),
-    .A2(\egress_out[3].u_egress.ques.fifo_head [97]),
+ sky130_fd_sc_hd__a22oi_1 _23072_ (.A1(\egress_out[3].u_egress.ques.fifo_head [97]),
+    .A2(_05226_),
     .B1(_05146_),
     .B2(\egress_out[3].u_egress.ques.fifo_head [81]),
     .Y(_09040_));
- sky130_fd_sc_hd__nand2_4 _23073_ (.A(_09040_),
-    .B(_09039_),
+ sky130_fd_sc_hd__nand2_2 _23073_ (.A(_09039_),
+    .B(_09040_),
     .Y(out_data[49]));
  sky130_fd_sc_hd__a22oi_1 _23074_ (.A1(\egress_out[3].u_egress.ques.fifo_head [114]),
     .A2(_05246_),
@@ -56680,9 +56579,9 @@ module switch_top (clk,
     .C1(_11349_),
     .C2(\g_in[3].u_voq.fifo_head [62]),
     .Y(_01977_));
- sky130_fd_sc_hd__nand3_2 _23078_ (.A(_09043_),
+ sky130_fd_sc_hd__nand3_1 _23078_ (.A(_09041_),
     .B(_09042_),
-    .C(_09041_),
+    .C(_09043_),
     .Y(out_data[50]));
  sky130_fd_sc_hd__a22o_1 _23079_ (.A1(\egress_out[3].u_egress.ques.fifo_head [3]),
     .A2(_04920_),
@@ -56701,12 +56600,12 @@ module switch_top (clk,
     .B2(\egress_out[3].u_egress.ques.fifo_head [115]),
     .C1(_09045_),
     .Y(_09046_));
- sky130_fd_sc_hd__a22oi_4 _23082_ (.A1(\egress_out[3].u_egress.ques.fifo_head [99]),
+ sky130_fd_sc_hd__a22oi_1 _23082_ (.A1(\egress_out[3].u_egress.ques.fifo_head [99]),
     .A2(_05226_),
     .B1(_05146_),
     .B2(\egress_out[3].u_egress.ques.fifo_head [83]),
     .Y(_09047_));
- sky130_fd_sc_hd__nand2_4 _23083_ (.A(_09046_),
+ sky130_fd_sc_hd__nand2_2 _23083_ (.A(_09046_),
     .B(_09047_),
     .Y(out_data[51]));
  sky130_fd_sc_hd__a22oi_1 _23084_ (.A1(\egress_out[3].u_egress.ques.fifo_head [116]),
@@ -56728,9 +56627,9 @@ module switch_top (clk,
     .C1(\egress_out[3].u_egress.ques.fifo_head [4]),
     .C2(_04941_),
     .Y(_09050_));
- sky130_fd_sc_hd__nand3_2 _23087_ (.A(_09050_),
+ sky130_fd_sc_hd__nand3_1 _23087_ (.A(_09048_),
     .B(_09049_),
-    .C(_09048_),
+    .C(_09050_),
     .Y(out_data[52]));
  sky130_fd_sc_hd__nand2_1 _23088_ (.A(_01976_),
     .B(_01977_),
@@ -56754,12 +56653,12 @@ module switch_top (clk,
     .B2(\egress_out[3].u_egress.ques.fifo_head [117]),
     .C1(_09053_),
     .Y(_09054_));
- sky130_fd_sc_hd__a22oi_4 _23093_ (.A1(\egress_out[3].u_egress.ques.fifo_head [101]),
+ sky130_fd_sc_hd__a22oi_1 _23093_ (.A1(\egress_out[3].u_egress.ques.fifo_head [101]),
     .A2(_05226_),
     .B1(_05146_),
     .B2(\egress_out[3].u_egress.ques.fifo_head [85]),
     .Y(_09055_));
- sky130_fd_sc_hd__nand2_4 _23094_ (.A(_09054_),
+ sky130_fd_sc_hd__nand2_2 _23094_ (.A(_09054_),
     .B(_09055_),
     .Y(out_data[53]));
  sky130_fd_sc_hd__a22oi_1 _23095_ (.A1(\egress_out[3].u_egress.ques.fifo_head [118]),
@@ -56781,9 +56680,9 @@ module switch_top (clk,
     .C1(\egress_out[3].u_egress.ques.fifo_head [6]),
     .C2(_04941_),
     .Y(_09058_));
- sky130_fd_sc_hd__nand3_2 _23098_ (.A(_09058_),
+ sky130_fd_sc_hd__nand3_1 _23098_ (.A(_09056_),
     .B(_09057_),
-    .C(_09056_),
+    .C(_09058_),
     .Y(out_data[54]));
  sky130_fd_sc_hd__nand2_1 _23099_ (.A(\g_in[1].u_voq.fifo_head [14]),
     .B(_11353_),
@@ -56805,12 +56704,12 @@ module switch_top (clk,
     .B2(\egress_out[3].u_egress.ques.fifo_head [119]),
     .C1(_09060_),
     .Y(_09061_));
- sky130_fd_sc_hd__a22oi_4 _23103_ (.A1(\egress_out[3].u_egress.ques.fifo_head [103]),
+ sky130_fd_sc_hd__a22oi_1 _23103_ (.A1(\egress_out[3].u_egress.ques.fifo_head [103]),
     .A2(_05226_),
     .B1(_05146_),
     .B2(\egress_out[3].u_egress.ques.fifo_head [87]),
     .Y(_09062_));
- sky130_fd_sc_hd__nand2_4 _23104_ (.A(_09061_),
+ sky130_fd_sc_hd__nand2_2 _23104_ (.A(_09061_),
     .B(_09062_),
     .Y(out_data[55]));
  sky130_fd_sc_hd__nand2_1 _23105_ (.A(\egress_out[3].u_egress.ques.fifo_head [8]),
@@ -56832,14 +56731,14 @@ module switch_top (clk,
     .B2(\egress_out[3].u_egress.ques.fifo_head [120]),
     .C1(_09065_),
     .Y(_09066_));
- sky130_fd_sc_hd__a22oi_4 _23109_ (.A1(\egress_out[3].u_egress.ques.fifo_head [104]),
+ sky130_fd_sc_hd__a22oi_1 _23109_ (.A1(\egress_out[3].u_egress.ques.fifo_head [104]),
     .A2(_05226_),
     .B1(_05146_),
     .B2(\egress_out[3].u_egress.ques.fifo_head [88]),
     .Y(_09067_));
  sky130_fd_sc_hd__clkbuf_1 _23110_ (.A(_11357_),
     .X(_01980_));
- sky130_fd_sc_hd__nand2_4 _23111_ (.A(_09066_),
+ sky130_fd_sc_hd__nand2_2 _23111_ (.A(_09066_),
     .B(_09067_),
     .Y(out_data[56]));
  sky130_fd_sc_hd__a22oi_1 _23112_ (.A1(\egress_out[3].u_egress.ques.fifo_head [121]),
@@ -56861,10 +56760,10 @@ module switch_top (clk,
     .C1(\egress_out[3].u_egress.ques.fifo_head [9]),
     .C2(_04920_),
     .Y(_09070_));
- sky130_fd_sc_hd__and2_4 _23115_ (.A(_09069_),
+ sky130_fd_sc_hd__and2_1 _23115_ (.A(_09069_),
     .B(_09070_),
     .X(_09071_));
- sky130_fd_sc_hd__nand2_8 _23116_ (.A(_09068_),
+ sky130_fd_sc_hd__nand2_2 _23116_ (.A(_09068_),
     .B(_09071_),
     .Y(out_data[57]));
  sky130_fd_sc_hd__a22o_1 _23117_ (.A1(\egress_out[3].u_egress.ques.fifo_head [10]),
@@ -56884,7 +56783,7 @@ module switch_top (clk,
     .B2(\egress_out[3].u_egress.ques.fifo_head [122]),
     .C1(_09073_),
     .Y(_09074_));
- sky130_fd_sc_hd__a22oi_4 _23120_ (.A1(\egress_out[3].u_egress.ques.fifo_head [106]),
+ sky130_fd_sc_hd__a22oi_1 _23120_ (.A1(\egress_out[3].u_egress.ques.fifo_head [106]),
     .A2(_05226_),
     .B1(_05146_),
     .B2(\egress_out[3].u_egress.ques.fifo_head [90]),
@@ -56899,7 +56798,7 @@ module switch_top (clk,
     .C1(\g_in[1].u_voq.fifo_head [30]),
     .C2(_01980_),
     .Y(_01981_));
- sky130_fd_sc_hd__nand2_4 _23123_ (.A(_09074_),
+ sky130_fd_sc_hd__nand2_2 _23123_ (.A(_09074_),
     .B(_09075_),
     .Y(out_data[58]));
  sky130_fd_sc_hd__a22o_1 _23124_ (.A1(\egress_out[3].u_egress.ques.fifo_head [11]),
@@ -56919,12 +56818,12 @@ module switch_top (clk,
     .B2(\egress_out[3].u_egress.ques.fifo_head [123]),
     .C1(_09077_),
     .Y(_09078_));
- sky130_fd_sc_hd__a22oi_4 _23127_ (.A1(\egress_out[3].u_egress.ques.fifo_head [107]),
+ sky130_fd_sc_hd__a22oi_1 _23127_ (.A1(\egress_out[3].u_egress.ques.fifo_head [107]),
     .A2(_05226_),
     .B1(_05146_),
     .B2(\egress_out[3].u_egress.ques.fifo_head [91]),
     .Y(_09079_));
- sky130_fd_sc_hd__nand2_4 _23128_ (.A(_09078_),
+ sky130_fd_sc_hd__nand2_2 _23128_ (.A(_09078_),
     .B(_09079_),
     .Y(out_data[59]));
  sky130_fd_sc_hd__a222oi_1 _23129_ (.A1(\egress_out[3].u_egress.ques.fifo_head [76]),
@@ -56972,10 +56871,10 @@ module switch_top (clk,
     .C1(\egress_out[3].u_egress.ques.fifo_head [13]),
     .C2(_04920_),
     .Y(_09085_));
- sky130_fd_sc_hd__and2_4 _23137_ (.A(_09084_),
+ sky130_fd_sc_hd__and2_1 _23137_ (.A(_09084_),
     .B(_09085_),
     .X(_09086_));
- sky130_fd_sc_hd__nand2_4 _23138_ (.A(_09083_),
+ sky130_fd_sc_hd__nand2_1 _23138_ (.A(_09083_),
     .B(_09086_),
     .Y(out_data[61]));
  sky130_fd_sc_hd__nand2_1 _23139_ (.A(\egress_out[3].u_egress.ques.fifo_head [62]),
@@ -56998,13 +56897,13 @@ module switch_top (clk,
     .C1(_09089_),
     .Y(_09090_));
  sky130_fd_sc_hd__a22oi_1 _23143_ (.A1(\egress_out[3].u_egress.ques.fifo_head [110]),
-    .A2(net32),
+    .A2(_04923_),
     .B1(_04913_),
     .B2(\egress_out[3].u_egress.ques.fifo_head [94]),
     .Y(_09091_));
  sky130_fd_sc_hd__buf_1 _23144_ (.A(_11357_),
     .X(_01983_));
- sky130_fd_sc_hd__nand2_2 _23145_ (.A(_09090_),
+ sky130_fd_sc_hd__nand2_1 _23145_ (.A(_09090_),
     .B(_09091_),
     .Y(out_data[62]));
  sky130_fd_sc_hd__mux4_2 _23146_ (.A0(\g_in[3].u_voq.g_voq[2].u_fifo.memory[2] [6]),
@@ -57479,7 +57378,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__nand2_1 _23251_ (.A(_09156_),
     .B(_09166_),
     .Y(_00285_));
- sky130_fd_sc_hd__nand2_1 _23252_ (.A(net77),
+ sky130_fd_sc_hd__nand2_1 _23252_ (.A(_02815_),
     .B(_02813_),
     .Y(_09167_));
  sky130_fd_sc_hd__xnor2_1 _23253_ (.A(_05990_),
@@ -58173,7 +58072,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__nand4_1 _23421_ (.A(_02001_),
     .B(_02002_),
     .C(_02004_),
-    .D(net60),
+    .D(_02005_),
     .Y(_02006_));
  sky130_fd_sc_hd__o21ai_1 _23422_ (.A1(_02056_),
     .A2(\g_in[2].u_voq.g_voq[1].u_fifo.memory[4] [7]),
@@ -58396,9 +58295,9 @@ module switch_top (clk,
  sky130_fd_sc_hd__nand2_1 _23476_ (.A(_05834_),
     .B(_06169_),
     .Y(_09338_));
- sky130_fd_sc_hd__nor3_4 _23477_ (.A(\egress_out[1].u_egress.ques.g_class[1].u_fifo.full ),
-    .B(_01630_),
-    .C(_11577_),
+ sky130_fd_sc_hd__nor3_2 _23477_ (.A(\egress_out[1].u_egress.ques.g_class[1].u_fifo.full ),
+    .B(_11577_),
+    .C(_01630_),
     .Y(_02010_));
  sky130_fd_sc_hd__a21oi_1 _23478_ (.A1(_06156_),
     .A2(_06157_),
@@ -58700,7 +58599,7 @@ module switch_top (clk,
  sky130_fd_sc_hd__nor2_1 _23553_ (.A(_07238_),
     .B(_09396_),
     .Y(_09397_));
- sky130_fd_sc_hd__nor3b_4 _23554_ (.A(_02015_),
+ sky130_fd_sc_hd__nor3b_2 _23554_ (.A(_02015_),
     .B(\g_in[3].u_voq.g_voq[1].u_fifo.full ),
     .C_N(_11245_),
     .Y(_02016_));
@@ -59194,35 +59093,35 @@ module switch_top (clk,
     .Y(_09491_));
  sky130_fd_sc_hd__edfxtp_1 _23676_ (.CLK(clk),
     .D(net10),
-    .DE(net122),
+    .DE(_01320_),
     .Q(\egress_out[3].u_egress.ques.g_class[7].u_fifo.memory[0] [0]));
  sky130_fd_sc_hd__edfxtp_1 _23677_ (.CLK(clk),
     .D(net),
-    .DE(net122),
+    .DE(_01320_),
     .Q(\egress_out[3].u_egress.ques.g_class[7].u_fifo.memory[0] [1]));
  sky130_fd_sc_hd__edfxtp_1 _23678_ (.CLK(clk),
-    .D(net96),
-    .DE(net122),
+    .D(eg_in_data[50]),
+    .DE(_01320_),
     .Q(\egress_out[3].u_egress.ques.g_class[7].u_fifo.memory[0] [2]));
  sky130_fd_sc_hd__edfxtp_1 _23679_ (.CLK(clk),
     .D(eg_in_data[51]),
-    .DE(net122),
+    .DE(_01320_),
     .Q(\egress_out[3].u_egress.ques.g_class[7].u_fifo.memory[0] [3]));
  sky130_fd_sc_hd__edfxtp_1 _23680_ (.CLK(clk),
     .D(eg_in_data[52]),
-    .DE(net122),
+    .DE(_01320_),
     .Q(\egress_out[3].u_egress.ques.g_class[7].u_fifo.memory[0] [4]));
  sky130_fd_sc_hd__edfxtp_1 _23681_ (.CLK(clk),
     .D(eg_in_data[53]),
-    .DE(net122),
+    .DE(_01320_),
     .Q(\egress_out[3].u_egress.ques.g_class[7].u_fifo.memory[0] [5]));
  sky130_fd_sc_hd__edfxtp_1 _23682_ (.CLK(clk),
     .D(eg_in_data[54]),
-    .DE(net122),
+    .DE(_01320_),
     .Q(\egress_out[3].u_egress.ques.g_class[7].u_fifo.memory[0] [6]));
  sky130_fd_sc_hd__edfxtp_1 _23683_ (.CLK(clk),
     .D(eg_in_data[55]),
-    .DE(net122),
+    .DE(_01320_),
     .Q(\egress_out[3].u_egress.ques.g_class[7].u_fifo.memory[0] [7]));
  sky130_fd_sc_hd__edfxtp_1 _23684_ (.CLK(clk),
     .D(eg_in_data[56]),
@@ -59258,35 +59157,35 @@ module switch_top (clk,
     .Q(\egress_out[3].u_egress.ques.g_class[7].u_fifo.memory[0] [15]));
  sky130_fd_sc_hd__edfxtp_1 _23692_ (.CLK(clk),
     .D(net10),
-    .DE(net47),
+    .DE(_01321_),
     .Q(\egress_out[3].u_egress.ques.g_class[7].u_fifo.memory[1] [0]));
  sky130_fd_sc_hd__edfxtp_1 _23693_ (.CLK(clk),
     .D(net),
-    .DE(net47),
+    .DE(_01321_),
     .Q(\egress_out[3].u_egress.ques.g_class[7].u_fifo.memory[1] [1]));
  sky130_fd_sc_hd__edfxtp_1 _23694_ (.CLK(clk),
-    .D(net96),
-    .DE(net47),
+    .D(eg_in_data[50]),
+    .DE(_01321_),
     .Q(\egress_out[3].u_egress.ques.g_class[7].u_fifo.memory[1] [2]));
  sky130_fd_sc_hd__edfxtp_1 _23695_ (.CLK(clk),
     .D(eg_in_data[51]),
-    .DE(net47),
+    .DE(_01321_),
     .Q(\egress_out[3].u_egress.ques.g_class[7].u_fifo.memory[1] [3]));
  sky130_fd_sc_hd__edfxtp_1 _23696_ (.CLK(clk),
     .D(eg_in_data[52]),
-    .DE(net47),
+    .DE(_01321_),
     .Q(\egress_out[3].u_egress.ques.g_class[7].u_fifo.memory[1] [4]));
  sky130_fd_sc_hd__edfxtp_1 _23697_ (.CLK(clk),
     .D(eg_in_data[53]),
-    .DE(net47),
+    .DE(_01321_),
     .Q(\egress_out[3].u_egress.ques.g_class[7].u_fifo.memory[1] [5]));
  sky130_fd_sc_hd__edfxtp_1 _23698_ (.CLK(clk),
     .D(eg_in_data[54]),
-    .DE(net47),
+    .DE(_01321_),
     .Q(\egress_out[3].u_egress.ques.g_class[7].u_fifo.memory[1] [6]));
  sky130_fd_sc_hd__edfxtp_1 _23699_ (.CLK(clk),
     .D(eg_in_data[55]),
-    .DE(net47),
+    .DE(_01321_),
     .Q(\egress_out[3].u_egress.ques.g_class[7].u_fifo.memory[1] [7]));
  sky130_fd_sc_hd__edfxtp_1 _23700_ (.CLK(clk),
     .D(eg_in_data[56]),
@@ -59322,35 +59221,35 @@ module switch_top (clk,
     .Q(\egress_out[3].u_egress.ques.g_class[7].u_fifo.memory[1] [15]));
  sky130_fd_sc_hd__edfxtp_1 _23708_ (.CLK(clk),
     .D(net10),
-    .DE(net58),
+    .DE(_01322_),
     .Q(\egress_out[3].u_egress.ques.g_class[7].u_fifo.memory[2] [0]));
  sky130_fd_sc_hd__edfxtp_1 _23709_ (.CLK(clk),
     .D(net),
-    .DE(net58),
+    .DE(_01322_),
     .Q(\egress_out[3].u_egress.ques.g_class[7].u_fifo.memory[2] [1]));
  sky130_fd_sc_hd__edfxtp_1 _23710_ (.CLK(clk),
-    .D(net96),
-    .DE(net58),
+    .D(eg_in_data[50]),
+    .DE(_01322_),
     .Q(\egress_out[3].u_egress.ques.g_class[7].u_fifo.memory[2] [2]));
  sky130_fd_sc_hd__edfxtp_1 _23711_ (.CLK(clk),
     .D(eg_in_data[51]),
-    .DE(net58),
+    .DE(_01322_),
     .Q(\egress_out[3].u_egress.ques.g_class[7].u_fifo.memory[2] [3]));
  sky130_fd_sc_hd__edfxtp_1 _23712_ (.CLK(clk),
     .D(eg_in_data[52]),
-    .DE(net58),
+    .DE(_01322_),
     .Q(\egress_out[3].u_egress.ques.g_class[7].u_fifo.memory[2] [4]));
  sky130_fd_sc_hd__edfxtp_1 _23713_ (.CLK(clk),
     .D(eg_in_data[53]),
-    .DE(net58),
+    .DE(_01322_),
     .Q(\egress_out[3].u_egress.ques.g_class[7].u_fifo.memory[2] [5]));
  sky130_fd_sc_hd__edfxtp_1 _23714_ (.CLK(clk),
     .D(eg_in_data[54]),
-    .DE(net58),
+    .DE(_01322_),
     .Q(\egress_out[3].u_egress.ques.g_class[7].u_fifo.memory[2] [6]));
  sky130_fd_sc_hd__edfxtp_1 _23715_ (.CLK(clk),
     .D(eg_in_data[55]),
-    .DE(net58),
+    .DE(_01322_),
     .Q(\egress_out[3].u_egress.ques.g_class[7].u_fifo.memory[2] [7]));
  sky130_fd_sc_hd__edfxtp_1 _23716_ (.CLK(clk),
     .D(eg_in_data[56]),
@@ -59393,7 +59292,7 @@ module switch_top (clk,
     .DE(_01323_),
     .Q(\egress_out[3].u_egress.ques.g_class[7].u_fifo.memory[3] [1]));
  sky130_fd_sc_hd__edfxtp_1 _23726_ (.CLK(clk),
-    .D(net96),
+    .D(eg_in_data[50]),
     .DE(_01323_),
     .Q(\egress_out[3].u_egress.ques.g_class[7].u_fifo.memory[3] [2]));
  sky130_fd_sc_hd__edfxtp_1 _23727_ (.CLK(clk),
@@ -59450,35 +59349,35 @@ module switch_top (clk,
     .Q(\egress_out[3].u_egress.ques.g_class[7].u_fifo.memory[3] [15]));
  sky130_fd_sc_hd__edfxtp_1 _23740_ (.CLK(clk),
     .D(net10),
-    .DE(net56),
+    .DE(_01324_),
     .Q(\egress_out[3].u_egress.ques.g_class[7].u_fifo.memory[4] [0]));
  sky130_fd_sc_hd__edfxtp_1 _23741_ (.CLK(clk),
     .D(net),
-    .DE(net56),
+    .DE(_01324_),
     .Q(\egress_out[3].u_egress.ques.g_class[7].u_fifo.memory[4] [1]));
  sky130_fd_sc_hd__edfxtp_1 _23742_ (.CLK(clk),
-    .D(net96),
-    .DE(net56),
+    .D(eg_in_data[50]),
+    .DE(_01324_),
     .Q(\egress_out[3].u_egress.ques.g_class[7].u_fifo.memory[4] [2]));
  sky130_fd_sc_hd__edfxtp_1 _23743_ (.CLK(clk),
     .D(eg_in_data[51]),
-    .DE(net56),
+    .DE(_01324_),
     .Q(\egress_out[3].u_egress.ques.g_class[7].u_fifo.memory[4] [3]));
  sky130_fd_sc_hd__edfxtp_1 _23744_ (.CLK(clk),
     .D(eg_in_data[52]),
-    .DE(net56),
+    .DE(_01324_),
     .Q(\egress_out[3].u_egress.ques.g_class[7].u_fifo.memory[4] [4]));
  sky130_fd_sc_hd__edfxtp_1 _23745_ (.CLK(clk),
     .D(eg_in_data[53]),
-    .DE(net56),
+    .DE(_01324_),
     .Q(\egress_out[3].u_egress.ques.g_class[7].u_fifo.memory[4] [5]));
  sky130_fd_sc_hd__edfxtp_1 _23746_ (.CLK(clk),
     .D(eg_in_data[54]),
-    .DE(net56),
+    .DE(_01324_),
     .Q(\egress_out[3].u_egress.ques.g_class[7].u_fifo.memory[4] [6]));
  sky130_fd_sc_hd__edfxtp_1 _23747_ (.CLK(clk),
     .D(eg_in_data[55]),
-    .DE(net56),
+    .DE(_01324_),
     .Q(\egress_out[3].u_egress.ques.g_class[7].u_fifo.memory[4] [7]));
  sky130_fd_sc_hd__edfxtp_1 _23748_ (.CLK(clk),
     .D(eg_in_data[56]),
@@ -59521,7 +59420,7 @@ module switch_top (clk,
     .DE(_01325_),
     .Q(\egress_out[3].u_egress.ques.g_class[7].u_fifo.memory[5] [1]));
  sky130_fd_sc_hd__edfxtp_1 _23758_ (.CLK(clk),
-    .D(net96),
+    .D(eg_in_data[50]),
     .DE(_01325_),
     .Q(\egress_out[3].u_egress.ques.g_class[7].u_fifo.memory[5] [2]));
  sky130_fd_sc_hd__edfxtp_1 _23759_ (.CLK(clk),
@@ -59578,35 +59477,35 @@ module switch_top (clk,
     .Q(\egress_out[3].u_egress.ques.g_class[7].u_fifo.memory[5] [15]));
  sky130_fd_sc_hd__edfxtp_1 _23772_ (.CLK(clk),
     .D(net10),
-    .DE(net57),
+    .DE(_01326_),
     .Q(\egress_out[3].u_egress.ques.g_class[7].u_fifo.memory[6] [0]));
  sky130_fd_sc_hd__edfxtp_1 _23773_ (.CLK(clk),
     .D(net),
-    .DE(net57),
+    .DE(_01326_),
     .Q(\egress_out[3].u_egress.ques.g_class[7].u_fifo.memory[6] [1]));
  sky130_fd_sc_hd__edfxtp_1 _23774_ (.CLK(clk),
-    .D(net96),
-    .DE(net57),
+    .D(eg_in_data[50]),
+    .DE(_01326_),
     .Q(\egress_out[3].u_egress.ques.g_class[7].u_fifo.memory[6] [2]));
  sky130_fd_sc_hd__edfxtp_1 _23775_ (.CLK(clk),
     .D(eg_in_data[51]),
-    .DE(net57),
+    .DE(_01326_),
     .Q(\egress_out[3].u_egress.ques.g_class[7].u_fifo.memory[6] [3]));
  sky130_fd_sc_hd__edfxtp_1 _23776_ (.CLK(clk),
     .D(eg_in_data[52]),
-    .DE(net57),
+    .DE(_01326_),
     .Q(\egress_out[3].u_egress.ques.g_class[7].u_fifo.memory[6] [4]));
  sky130_fd_sc_hd__edfxtp_1 _23777_ (.CLK(clk),
     .D(eg_in_data[53]),
-    .DE(net57),
+    .DE(_01326_),
     .Q(\egress_out[3].u_egress.ques.g_class[7].u_fifo.memory[6] [5]));
  sky130_fd_sc_hd__edfxtp_1 _23778_ (.CLK(clk),
     .D(eg_in_data[54]),
-    .DE(net57),
+    .DE(_01326_),
     .Q(\egress_out[3].u_egress.ques.g_class[7].u_fifo.memory[6] [6]));
  sky130_fd_sc_hd__edfxtp_1 _23779_ (.CLK(clk),
     .D(eg_in_data[55]),
-    .DE(net57),
+    .DE(_01326_),
     .Q(\egress_out[3].u_egress.ques.g_class[7].u_fifo.memory[6] [7]));
  sky130_fd_sc_hd__edfxtp_1 _23780_ (.CLK(clk),
     .D(eg_in_data[56]),
@@ -59649,7 +59548,7 @@ module switch_top (clk,
     .DE(_01327_),
     .Q(\egress_out[3].u_egress.ques.g_class[7].u_fifo.memory[7] [1]));
  sky130_fd_sc_hd__edfxtp_1 _23790_ (.CLK(clk),
-    .D(net96),
+    .D(eg_in_data[50]),
     .DE(_01327_),
     .Q(\egress_out[3].u_egress.ques.g_class[7].u_fifo.memory[7] [2]));
  sky130_fd_sc_hd__edfxtp_1 _23791_ (.CLK(clk),
@@ -59713,7 +59612,7 @@ module switch_top (clk,
     .DE(_01312_),
     .Q(\egress_out[3].u_egress.ques.g_class[6].u_fifo.memory[0] [1]));
  sky130_fd_sc_hd__edfxtp_1 _23806_ (.CLK(clk),
-    .D(net96),
+    .D(eg_in_data[50]),
     .DE(_01312_),
     .Q(\egress_out[3].u_egress.ques.g_class[6].u_fifo.memory[0] [2]));
  sky130_fd_sc_hd__edfxtp_1 _23807_ (.CLK(clk),
@@ -59770,35 +59669,35 @@ module switch_top (clk,
     .Q(\egress_out[3].u_egress.ques.g_class[6].u_fifo.memory[0] [15]));
  sky130_fd_sc_hd__edfxtp_1 _23820_ (.CLK(clk),
     .D(net10),
-    .DE(net75),
+    .DE(_01313_),
     .Q(\egress_out[3].u_egress.ques.g_class[6].u_fifo.memory[1] [0]));
  sky130_fd_sc_hd__edfxtp_1 _23821_ (.CLK(clk),
     .D(net),
-    .DE(net75),
+    .DE(_01313_),
     .Q(\egress_out[3].u_egress.ques.g_class[6].u_fifo.memory[1] [1]));
  sky130_fd_sc_hd__edfxtp_1 _23822_ (.CLK(clk),
-    .D(net96),
-    .DE(net75),
+    .D(eg_in_data[50]),
+    .DE(_01313_),
     .Q(\egress_out[3].u_egress.ques.g_class[6].u_fifo.memory[1] [2]));
  sky130_fd_sc_hd__edfxtp_1 _23823_ (.CLK(clk),
     .D(eg_in_data[51]),
-    .DE(net75),
+    .DE(_01313_),
     .Q(\egress_out[3].u_egress.ques.g_class[6].u_fifo.memory[1] [3]));
  sky130_fd_sc_hd__edfxtp_1 _23824_ (.CLK(clk),
     .D(eg_in_data[52]),
-    .DE(net75),
+    .DE(_01313_),
     .Q(\egress_out[3].u_egress.ques.g_class[6].u_fifo.memory[1] [4]));
  sky130_fd_sc_hd__edfxtp_1 _23825_ (.CLK(clk),
     .D(eg_in_data[53]),
-    .DE(net75),
+    .DE(_01313_),
     .Q(\egress_out[3].u_egress.ques.g_class[6].u_fifo.memory[1] [5]));
  sky130_fd_sc_hd__edfxtp_1 _23826_ (.CLK(clk),
     .D(eg_in_data[54]),
-    .DE(net75),
+    .DE(_01313_),
     .Q(\egress_out[3].u_egress.ques.g_class[6].u_fifo.memory[1] [6]));
  sky130_fd_sc_hd__edfxtp_1 _23827_ (.CLK(clk),
     .D(eg_in_data[55]),
-    .DE(net75),
+    .DE(_01313_),
     .Q(\egress_out[3].u_egress.ques.g_class[6].u_fifo.memory[1] [7]));
  sky130_fd_sc_hd__edfxtp_1 _23828_ (.CLK(clk),
     .D(eg_in_data[56]),
@@ -59841,7 +59740,7 @@ module switch_top (clk,
     .DE(_01314_),
     .Q(\egress_out[3].u_egress.ques.g_class[6].u_fifo.memory[2] [1]));
  sky130_fd_sc_hd__edfxtp_1 _23838_ (.CLK(clk),
-    .D(net96),
+    .D(eg_in_data[50]),
     .DE(_01314_),
     .Q(\egress_out[3].u_egress.ques.g_class[6].u_fifo.memory[2] [2]));
  sky130_fd_sc_hd__edfxtp_1 _23839_ (.CLK(clk),
@@ -59905,7 +59804,7 @@ module switch_top (clk,
     .DE(_01315_),
     .Q(\egress_out[3].u_egress.ques.g_class[6].u_fifo.memory[3] [1]));
  sky130_fd_sc_hd__edfxtp_1 _23854_ (.CLK(clk),
-    .D(net96),
+    .D(eg_in_data[50]),
     .DE(_01315_),
     .Q(\egress_out[3].u_egress.ques.g_class[6].u_fifo.memory[3] [2]));
  sky130_fd_sc_hd__edfxtp_1 _23855_ (.CLK(clk),
@@ -59962,35 +59861,35 @@ module switch_top (clk,
     .Q(\egress_out[3].u_egress.ques.g_class[6].u_fifo.memory[3] [15]));
  sky130_fd_sc_hd__edfxtp_1 _23868_ (.CLK(clk),
     .D(net10),
-    .DE(net112),
+    .DE(_01316_),
     .Q(\egress_out[3].u_egress.ques.g_class[6].u_fifo.memory[4] [0]));
  sky130_fd_sc_hd__edfxtp_1 _23869_ (.CLK(clk),
     .D(net),
-    .DE(net112),
+    .DE(_01316_),
     .Q(\egress_out[3].u_egress.ques.g_class[6].u_fifo.memory[4] [1]));
  sky130_fd_sc_hd__edfxtp_1 _23870_ (.CLK(clk),
-    .D(net96),
-    .DE(net112),
+    .D(eg_in_data[50]),
+    .DE(_01316_),
     .Q(\egress_out[3].u_egress.ques.g_class[6].u_fifo.memory[4] [2]));
  sky130_fd_sc_hd__edfxtp_1 _23871_ (.CLK(clk),
     .D(eg_in_data[51]),
-    .DE(net112),
+    .DE(_01316_),
     .Q(\egress_out[3].u_egress.ques.g_class[6].u_fifo.memory[4] [3]));
  sky130_fd_sc_hd__edfxtp_1 _23872_ (.CLK(clk),
     .D(eg_in_data[52]),
-    .DE(net112),
+    .DE(_01316_),
     .Q(\egress_out[3].u_egress.ques.g_class[6].u_fifo.memory[4] [4]));
  sky130_fd_sc_hd__edfxtp_1 _23873_ (.CLK(clk),
     .D(eg_in_data[53]),
-    .DE(net112),
+    .DE(_01316_),
     .Q(\egress_out[3].u_egress.ques.g_class[6].u_fifo.memory[4] [5]));
  sky130_fd_sc_hd__edfxtp_1 _23874_ (.CLK(clk),
     .D(eg_in_data[54]),
-    .DE(net112),
+    .DE(_01316_),
     .Q(\egress_out[3].u_egress.ques.g_class[6].u_fifo.memory[4] [6]));
  sky130_fd_sc_hd__edfxtp_1 _23875_ (.CLK(clk),
     .D(eg_in_data[55]),
-    .DE(net112),
+    .DE(_01316_),
     .Q(\egress_out[3].u_egress.ques.g_class[6].u_fifo.memory[4] [7]));
  sky130_fd_sc_hd__edfxtp_1 _23876_ (.CLK(clk),
     .D(eg_in_data[56]),
@@ -60033,7 +59932,7 @@ module switch_top (clk,
     .DE(_01317_),
     .Q(\egress_out[3].u_egress.ques.g_class[6].u_fifo.memory[5] [1]));
  sky130_fd_sc_hd__edfxtp_1 _23886_ (.CLK(clk),
-    .D(net96),
+    .D(eg_in_data[50]),
     .DE(_01317_),
     .Q(\egress_out[3].u_egress.ques.g_class[6].u_fifo.memory[5] [2]));
  sky130_fd_sc_hd__edfxtp_1 _23887_ (.CLK(clk),
@@ -60090,35 +59989,35 @@ module switch_top (clk,
     .Q(\egress_out[3].u_egress.ques.g_class[6].u_fifo.memory[5] [15]));
  sky130_fd_sc_hd__edfxtp_1 _23900_ (.CLK(clk),
     .D(net10),
-    .DE(net113),
+    .DE(_01318_),
     .Q(\egress_out[3].u_egress.ques.g_class[6].u_fifo.memory[6] [0]));
  sky130_fd_sc_hd__edfxtp_1 _23901_ (.CLK(clk),
     .D(net),
-    .DE(net113),
+    .DE(_01318_),
     .Q(\egress_out[3].u_egress.ques.g_class[6].u_fifo.memory[6] [1]));
  sky130_fd_sc_hd__edfxtp_1 _23902_ (.CLK(clk),
-    .D(net96),
-    .DE(net113),
+    .D(eg_in_data[50]),
+    .DE(_01318_),
     .Q(\egress_out[3].u_egress.ques.g_class[6].u_fifo.memory[6] [2]));
  sky130_fd_sc_hd__edfxtp_1 _23903_ (.CLK(clk),
     .D(eg_in_data[51]),
-    .DE(net113),
+    .DE(_01318_),
     .Q(\egress_out[3].u_egress.ques.g_class[6].u_fifo.memory[6] [3]));
  sky130_fd_sc_hd__edfxtp_1 _23904_ (.CLK(clk),
     .D(eg_in_data[52]),
-    .DE(net113),
+    .DE(_01318_),
     .Q(\egress_out[3].u_egress.ques.g_class[6].u_fifo.memory[6] [4]));
  sky130_fd_sc_hd__edfxtp_1 _23905_ (.CLK(clk),
     .D(eg_in_data[53]),
-    .DE(net113),
+    .DE(_01318_),
     .Q(\egress_out[3].u_egress.ques.g_class[6].u_fifo.memory[6] [5]));
  sky130_fd_sc_hd__edfxtp_1 _23906_ (.CLK(clk),
     .D(eg_in_data[54]),
-    .DE(net113),
+    .DE(_01318_),
     .Q(\egress_out[3].u_egress.ques.g_class[6].u_fifo.memory[6] [6]));
  sky130_fd_sc_hd__edfxtp_1 _23907_ (.CLK(clk),
     .D(eg_in_data[55]),
-    .DE(net113),
+    .DE(_01318_),
     .Q(\egress_out[3].u_egress.ques.g_class[6].u_fifo.memory[6] [7]));
  sky130_fd_sc_hd__edfxtp_1 _23908_ (.CLK(clk),
     .D(eg_in_data[56]),
@@ -60161,7 +60060,7 @@ module switch_top (clk,
     .DE(_01319_),
     .Q(\egress_out[3].u_egress.ques.g_class[6].u_fifo.memory[7] [1]));
  sky130_fd_sc_hd__edfxtp_1 _23918_ (.CLK(clk),
-    .D(net96),
+    .D(eg_in_data[50]),
     .DE(_01319_),
     .Q(\egress_out[3].u_egress.ques.g_class[6].u_fifo.memory[7] [2]));
  sky130_fd_sc_hd__edfxtp_1 _23919_ (.CLK(clk),
@@ -60218,35 +60117,35 @@ module switch_top (clk,
     .Q(\egress_out[3].u_egress.ques.g_class[6].u_fifo.memory[7] [15]));
  sky130_fd_sc_hd__edfxtp_1 _23932_ (.CLK(clk),
     .D(net10),
-    .DE(net116),
+    .DE(_01304_),
     .Q(\egress_out[3].u_egress.ques.g_class[5].u_fifo.memory[0] [0]));
  sky130_fd_sc_hd__edfxtp_1 _23933_ (.CLK(clk),
     .D(net),
-    .DE(net116),
+    .DE(_01304_),
     .Q(\egress_out[3].u_egress.ques.g_class[5].u_fifo.memory[0] [1]));
  sky130_fd_sc_hd__edfxtp_1 _23934_ (.CLK(clk),
-    .D(net96),
-    .DE(net116),
+    .D(eg_in_data[50]),
+    .DE(_01304_),
     .Q(\egress_out[3].u_egress.ques.g_class[5].u_fifo.memory[0] [2]));
  sky130_fd_sc_hd__edfxtp_1 _23935_ (.CLK(clk),
     .D(eg_in_data[51]),
-    .DE(net116),
+    .DE(_01304_),
     .Q(\egress_out[3].u_egress.ques.g_class[5].u_fifo.memory[0] [3]));
  sky130_fd_sc_hd__edfxtp_1 _23936_ (.CLK(clk),
     .D(eg_in_data[52]),
-    .DE(net116),
+    .DE(_01304_),
     .Q(\egress_out[3].u_egress.ques.g_class[5].u_fifo.memory[0] [4]));
  sky130_fd_sc_hd__edfxtp_1 _23937_ (.CLK(clk),
     .D(eg_in_data[53]),
-    .DE(net116),
+    .DE(_01304_),
     .Q(\egress_out[3].u_egress.ques.g_class[5].u_fifo.memory[0] [5]));
  sky130_fd_sc_hd__edfxtp_1 _23938_ (.CLK(clk),
     .D(eg_in_data[54]),
-    .DE(net116),
+    .DE(_01304_),
     .Q(\egress_out[3].u_egress.ques.g_class[5].u_fifo.memory[0] [6]));
  sky130_fd_sc_hd__edfxtp_1 _23939_ (.CLK(clk),
     .D(eg_in_data[55]),
-    .DE(net116),
+    .DE(_01304_),
     .Q(\egress_out[3].u_egress.ques.g_class[5].u_fifo.memory[0] [7]));
  sky130_fd_sc_hd__edfxtp_1 _23940_ (.CLK(clk),
     .D(eg_in_data[56]),
@@ -60282,35 +60181,35 @@ module switch_top (clk,
     .Q(\egress_out[3].u_egress.ques.g_class[5].u_fifo.memory[0] [15]));
  sky130_fd_sc_hd__edfxtp_1 _23948_ (.CLK(clk),
     .D(net10),
-    .DE(net115),
+    .DE(_01305_),
     .Q(\egress_out[3].u_egress.ques.g_class[5].u_fifo.memory[1] [0]));
  sky130_fd_sc_hd__edfxtp_1 _23949_ (.CLK(clk),
     .D(net),
-    .DE(net115),
+    .DE(_01305_),
     .Q(\egress_out[3].u_egress.ques.g_class[5].u_fifo.memory[1] [1]));
  sky130_fd_sc_hd__edfxtp_1 _23950_ (.CLK(clk),
-    .D(net96),
-    .DE(net115),
+    .D(eg_in_data[50]),
+    .DE(_01305_),
     .Q(\egress_out[3].u_egress.ques.g_class[5].u_fifo.memory[1] [2]));
  sky130_fd_sc_hd__edfxtp_1 _23951_ (.CLK(clk),
     .D(eg_in_data[51]),
-    .DE(net115),
+    .DE(_01305_),
     .Q(\egress_out[3].u_egress.ques.g_class[5].u_fifo.memory[1] [3]));
  sky130_fd_sc_hd__edfxtp_1 _23952_ (.CLK(clk),
     .D(eg_in_data[52]),
-    .DE(net115),
+    .DE(_01305_),
     .Q(\egress_out[3].u_egress.ques.g_class[5].u_fifo.memory[1] [4]));
  sky130_fd_sc_hd__edfxtp_1 _23953_ (.CLK(clk),
     .D(eg_in_data[53]),
-    .DE(net115),
+    .DE(_01305_),
     .Q(\egress_out[3].u_egress.ques.g_class[5].u_fifo.memory[1] [5]));
  sky130_fd_sc_hd__edfxtp_1 _23954_ (.CLK(clk),
     .D(eg_in_data[54]),
-    .DE(net115),
+    .DE(_01305_),
     .Q(\egress_out[3].u_egress.ques.g_class[5].u_fifo.memory[1] [6]));
  sky130_fd_sc_hd__edfxtp_1 _23955_ (.CLK(clk),
     .D(eg_in_data[55]),
-    .DE(net115),
+    .DE(_01305_),
     .Q(\egress_out[3].u_egress.ques.g_class[5].u_fifo.memory[1] [7]));
  sky130_fd_sc_hd__edfxtp_1 _23956_ (.CLK(clk),
     .D(eg_in_data[56]),
@@ -60353,7 +60252,7 @@ module switch_top (clk,
     .DE(_01306_),
     .Q(\egress_out[3].u_egress.ques.g_class[5].u_fifo.memory[2] [1]));
  sky130_fd_sc_hd__edfxtp_1 _23966_ (.CLK(clk),
-    .D(net96),
+    .D(eg_in_data[50]),
     .DE(_01306_),
     .Q(\egress_out[3].u_egress.ques.g_class[5].u_fifo.memory[2] [2]));
  sky130_fd_sc_hd__edfxtp_1 _23967_ (.CLK(clk),
@@ -60417,7 +60316,7 @@ module switch_top (clk,
     .DE(_01307_),
     .Q(\egress_out[3].u_egress.ques.g_class[5].u_fifo.memory[3] [1]));
  sky130_fd_sc_hd__edfxtp_1 _23982_ (.CLK(clk),
-    .D(net96),
+    .D(eg_in_data[50]),
     .DE(_01307_),
     .Q(\egress_out[3].u_egress.ques.g_class[5].u_fifo.memory[3] [2]));
  sky130_fd_sc_hd__edfxtp_1 _23983_ (.CLK(clk),
@@ -60481,7 +60380,7 @@ module switch_top (clk,
     .DE(_01308_),
     .Q(\egress_out[3].u_egress.ques.g_class[5].u_fifo.memory[4] [1]));
  sky130_fd_sc_hd__edfxtp_1 _23998_ (.CLK(clk),
-    .D(net96),
+    .D(eg_in_data[50]),
     .DE(_01308_),
     .Q(\egress_out[3].u_egress.ques.g_class[5].u_fifo.memory[4] [2]));
  sky130_fd_sc_hd__edfxtp_1 _23999_ (.CLK(clk),
@@ -60545,7 +60444,7 @@ module switch_top (clk,
     .DE(_01309_),
     .Q(\egress_out[3].u_egress.ques.g_class[5].u_fifo.memory[5] [1]));
  sky130_fd_sc_hd__edfxtp_1 _24014_ (.CLK(clk),
-    .D(net96),
+    .D(eg_in_data[50]),
     .DE(_01309_),
     .Q(\egress_out[3].u_egress.ques.g_class[5].u_fifo.memory[5] [2]));
  sky130_fd_sc_hd__edfxtp_1 _24015_ (.CLK(clk),
@@ -60609,7 +60508,7 @@ module switch_top (clk,
     .DE(_01310_),
     .Q(\egress_out[3].u_egress.ques.g_class[5].u_fifo.memory[6] [1]));
  sky130_fd_sc_hd__edfxtp_1 _24030_ (.CLK(clk),
-    .D(net96),
+    .D(eg_in_data[50]),
     .DE(_01310_),
     .Q(\egress_out[3].u_egress.ques.g_class[5].u_fifo.memory[6] [2]));
  sky130_fd_sc_hd__edfxtp_1 _24031_ (.CLK(clk),
@@ -60673,7 +60572,7 @@ module switch_top (clk,
     .DE(_01311_),
     .Q(\egress_out[3].u_egress.ques.g_class[5].u_fifo.memory[7] [1]));
  sky130_fd_sc_hd__edfxtp_1 _24046_ (.CLK(clk),
-    .D(net96),
+    .D(eg_in_data[50]),
     .DE(_01311_),
     .Q(\egress_out[3].u_egress.ques.g_class[5].u_fifo.memory[7] [2]));
  sky130_fd_sc_hd__edfxtp_1 _24047_ (.CLK(clk),
@@ -60737,7 +60636,7 @@ module switch_top (clk,
     .DE(_01296_),
     .Q(\egress_out[3].u_egress.ques.g_class[4].u_fifo.memory[0] [1]));
  sky130_fd_sc_hd__edfxtp_1 _24062_ (.CLK(clk),
-    .D(net96),
+    .D(eg_in_data[50]),
     .DE(_01296_),
     .Q(\egress_out[3].u_egress.ques.g_class[4].u_fifo.memory[0] [2]));
  sky130_fd_sc_hd__edfxtp_1 _24063_ (.CLK(clk),
@@ -60794,35 +60693,35 @@ module switch_top (clk,
     .Q(\egress_out[3].u_egress.ques.g_class[4].u_fifo.memory[0] [15]));
  sky130_fd_sc_hd__edfxtp_1 _24076_ (.CLK(clk),
     .D(net10),
-    .DE(net127),
+    .DE(_01297_),
     .Q(\egress_out[3].u_egress.ques.g_class[4].u_fifo.memory[1] [0]));
  sky130_fd_sc_hd__edfxtp_1 _24077_ (.CLK(clk),
     .D(net),
-    .DE(net127),
+    .DE(_01297_),
     .Q(\egress_out[3].u_egress.ques.g_class[4].u_fifo.memory[1] [1]));
  sky130_fd_sc_hd__edfxtp_1 _24078_ (.CLK(clk),
-    .D(net96),
-    .DE(net127),
+    .D(eg_in_data[50]),
+    .DE(_01297_),
     .Q(\egress_out[3].u_egress.ques.g_class[4].u_fifo.memory[1] [2]));
  sky130_fd_sc_hd__edfxtp_1 _24079_ (.CLK(clk),
     .D(eg_in_data[51]),
-    .DE(net127),
+    .DE(_01297_),
     .Q(\egress_out[3].u_egress.ques.g_class[4].u_fifo.memory[1] [3]));
  sky130_fd_sc_hd__edfxtp_1 _24080_ (.CLK(clk),
     .D(eg_in_data[52]),
-    .DE(net127),
+    .DE(_01297_),
     .Q(\egress_out[3].u_egress.ques.g_class[4].u_fifo.memory[1] [4]));
  sky130_fd_sc_hd__edfxtp_1 _24081_ (.CLK(clk),
     .D(eg_in_data[53]),
-    .DE(net127),
+    .DE(_01297_),
     .Q(\egress_out[3].u_egress.ques.g_class[4].u_fifo.memory[1] [5]));
  sky130_fd_sc_hd__edfxtp_1 _24082_ (.CLK(clk),
     .D(eg_in_data[54]),
-    .DE(net127),
+    .DE(_01297_),
     .Q(\egress_out[3].u_egress.ques.g_class[4].u_fifo.memory[1] [6]));
  sky130_fd_sc_hd__edfxtp_1 _24083_ (.CLK(clk),
     .D(eg_in_data[55]),
-    .DE(net127),
+    .DE(_01297_),
     .Q(\egress_out[3].u_egress.ques.g_class[4].u_fifo.memory[1] [7]));
  sky130_fd_sc_hd__edfxtp_1 _24084_ (.CLK(clk),
     .D(eg_in_data[56]),
@@ -60865,7 +60764,7 @@ module switch_top (clk,
     .DE(_01298_),
     .Q(\egress_out[3].u_egress.ques.g_class[4].u_fifo.memory[2] [1]));
  sky130_fd_sc_hd__edfxtp_1 _24094_ (.CLK(clk),
-    .D(net96),
+    .D(eg_in_data[50]),
     .DE(_01298_),
     .Q(\egress_out[3].u_egress.ques.g_class[4].u_fifo.memory[2] [2]));
  sky130_fd_sc_hd__edfxtp_1 _24095_ (.CLK(clk),
@@ -60929,7 +60828,7 @@ module switch_top (clk,
     .DE(_01299_),
     .Q(\egress_out[3].u_egress.ques.g_class[4].u_fifo.memory[3] [1]));
  sky130_fd_sc_hd__edfxtp_1 _24110_ (.CLK(clk),
-    .D(net96),
+    .D(eg_in_data[50]),
     .DE(_01299_),
     .Q(\egress_out[3].u_egress.ques.g_class[4].u_fifo.memory[3] [2]));
  sky130_fd_sc_hd__edfxtp_1 _24111_ (.CLK(clk),
@@ -60993,7 +60892,7 @@ module switch_top (clk,
     .DE(_01300_),
     .Q(\egress_out[3].u_egress.ques.g_class[4].u_fifo.memory[4] [1]));
  sky130_fd_sc_hd__edfxtp_1 _24126_ (.CLK(clk),
-    .D(net96),
+    .D(eg_in_data[50]),
     .DE(_01300_),
     .Q(\egress_out[3].u_egress.ques.g_class[4].u_fifo.memory[4] [2]));
  sky130_fd_sc_hd__edfxtp_1 _24127_ (.CLK(clk),
@@ -61057,7 +60956,7 @@ module switch_top (clk,
     .DE(_01301_),
     .Q(\egress_out[3].u_egress.ques.g_class[4].u_fifo.memory[5] [1]));
  sky130_fd_sc_hd__edfxtp_1 _24142_ (.CLK(clk),
-    .D(net96),
+    .D(eg_in_data[50]),
     .DE(_01301_),
     .Q(\egress_out[3].u_egress.ques.g_class[4].u_fifo.memory[5] [2]));
  sky130_fd_sc_hd__edfxtp_1 _24143_ (.CLK(clk),
@@ -61121,7 +61020,7 @@ module switch_top (clk,
     .DE(_01302_),
     .Q(\egress_out[3].u_egress.ques.g_class[4].u_fifo.memory[6] [1]));
  sky130_fd_sc_hd__edfxtp_1 _24158_ (.CLK(clk),
-    .D(net96),
+    .D(eg_in_data[50]),
     .DE(_01302_),
     .Q(\egress_out[3].u_egress.ques.g_class[4].u_fifo.memory[6] [2]));
  sky130_fd_sc_hd__edfxtp_1 _24159_ (.CLK(clk),
@@ -61185,7 +61084,7 @@ module switch_top (clk,
     .DE(_01303_),
     .Q(\egress_out[3].u_egress.ques.g_class[4].u_fifo.memory[7] [1]));
  sky130_fd_sc_hd__edfxtp_1 _24174_ (.CLK(clk),
-    .D(net96),
+    .D(eg_in_data[50]),
     .DE(_01303_),
     .Q(\egress_out[3].u_egress.ques.g_class[4].u_fifo.memory[7] [2]));
  sky130_fd_sc_hd__edfxtp_1 _24175_ (.CLK(clk),
@@ -61241,15 +61140,15 @@ module switch_top (clk,
     .DE(_01303_),
     .Q(\egress_out[3].u_egress.ques.g_class[4].u_fifo.memory[7] [15]));
  sky130_fd_sc_hd__edfxtp_1 _24188_ (.CLK(clk),
-    .D(net124),
+    .D(eg_in_data[48]),
     .DE(_01288_),
     .Q(\egress_out[3].u_egress.ques.g_class[3].u_fifo.memory[0] [0]));
  sky130_fd_sc_hd__edfxtp_1 _24189_ (.CLK(clk),
-    .D(net123),
+    .D(eg_in_data[49]),
     .DE(_01288_),
     .Q(\egress_out[3].u_egress.ques.g_class[3].u_fifo.memory[0] [1]));
  sky130_fd_sc_hd__edfxtp_1 _24190_ (.CLK(clk),
-    .D(net96),
+    .D(eg_in_data[50]),
     .DE(_01288_),
     .Q(\egress_out[3].u_egress.ques.g_class[3].u_fifo.memory[0] [2]));
  sky130_fd_sc_hd__edfxtp_1 _24191_ (.CLK(clk),
@@ -61305,36 +61204,36 @@ module switch_top (clk,
     .DE(_01288_),
     .Q(\egress_out[3].u_egress.ques.g_class[3].u_fifo.memory[0] [15]));
  sky130_fd_sc_hd__edfxtp_1 _24204_ (.CLK(clk),
-    .D(net124),
-    .DE(net46),
+    .D(eg_in_data[48]),
+    .DE(_01289_),
     .Q(\egress_out[3].u_egress.ques.g_class[3].u_fifo.memory[1] [0]));
  sky130_fd_sc_hd__edfxtp_1 _24205_ (.CLK(clk),
-    .D(net123),
-    .DE(net46),
+    .D(eg_in_data[49]),
+    .DE(_01289_),
     .Q(\egress_out[3].u_egress.ques.g_class[3].u_fifo.memory[1] [1]));
  sky130_fd_sc_hd__edfxtp_1 _24206_ (.CLK(clk),
     .D(eg_in_data[50]),
-    .DE(net46),
+    .DE(_01289_),
     .Q(\egress_out[3].u_egress.ques.g_class[3].u_fifo.memory[1] [2]));
  sky130_fd_sc_hd__edfxtp_1 _24207_ (.CLK(clk),
     .D(eg_in_data[51]),
-    .DE(net46),
+    .DE(_01289_),
     .Q(\egress_out[3].u_egress.ques.g_class[3].u_fifo.memory[1] [3]));
  sky130_fd_sc_hd__edfxtp_1 _24208_ (.CLK(clk),
     .D(eg_in_data[52]),
-    .DE(net46),
+    .DE(_01289_),
     .Q(\egress_out[3].u_egress.ques.g_class[3].u_fifo.memory[1] [4]));
  sky130_fd_sc_hd__edfxtp_1 _24209_ (.CLK(clk),
     .D(eg_in_data[53]),
-    .DE(net46),
+    .DE(_01289_),
     .Q(\egress_out[3].u_egress.ques.g_class[3].u_fifo.memory[1] [5]));
  sky130_fd_sc_hd__edfxtp_1 _24210_ (.CLK(clk),
     .D(eg_in_data[54]),
-    .DE(net46),
+    .DE(_01289_),
     .Q(\egress_out[3].u_egress.ques.g_class[3].u_fifo.memory[1] [6]));
  sky130_fd_sc_hd__edfxtp_1 _24211_ (.CLK(clk),
     .D(eg_in_data[55]),
-    .DE(net46),
+    .DE(_01289_),
     .Q(\egress_out[3].u_egress.ques.g_class[3].u_fifo.memory[1] [7]));
  sky130_fd_sc_hd__edfxtp_1 _24212_ (.CLK(clk),
     .D(eg_in_data[56]),
@@ -61369,11 +61268,11 @@ module switch_top (clk,
     .DE(_01289_),
     .Q(\egress_out[3].u_egress.ques.g_class[3].u_fifo.memory[1] [15]));
  sky130_fd_sc_hd__edfxtp_1 _24220_ (.CLK(clk),
-    .D(net124),
+    .D(eg_in_data[48]),
     .DE(_01290_),
     .Q(\egress_out[3].u_egress.ques.g_class[3].u_fifo.memory[2] [0]));
  sky130_fd_sc_hd__edfxtp_1 _24221_ (.CLK(clk),
-    .D(net123),
+    .D(eg_in_data[49]),
     .DE(_01290_),
     .Q(\egress_out[3].u_egress.ques.g_class[3].u_fifo.memory[2] [1]));
  sky130_fd_sc_hd__edfxtp_1 _24222_ (.CLK(clk),
@@ -61433,11 +61332,11 @@ module switch_top (clk,
     .DE(_01290_),
     .Q(\egress_out[3].u_egress.ques.g_class[3].u_fifo.memory[2] [15]));
  sky130_fd_sc_hd__edfxtp_1 _24236_ (.CLK(clk),
-    .D(net124),
+    .D(eg_in_data[48]),
     .DE(_01291_),
     .Q(\egress_out[3].u_egress.ques.g_class[3].u_fifo.memory[3] [0]));
  sky130_fd_sc_hd__edfxtp_1 _24237_ (.CLK(clk),
-    .D(net123),
+    .D(eg_in_data[49]),
     .DE(_01291_),
     .Q(\egress_out[3].u_egress.ques.g_class[3].u_fifo.memory[3] [1]));
  sky130_fd_sc_hd__edfxtp_1 _24238_ (.CLK(clk),
@@ -61497,36 +61396,36 @@ module switch_top (clk,
     .DE(_01291_),
     .Q(\egress_out[3].u_egress.ques.g_class[3].u_fifo.memory[3] [15]));
  sky130_fd_sc_hd__edfxtp_1 _24252_ (.CLK(clk),
-    .D(net124),
-    .DE(net120),
+    .D(eg_in_data[48]),
+    .DE(_01292_),
     .Q(\egress_out[3].u_egress.ques.g_class[3].u_fifo.memory[4] [0]));
  sky130_fd_sc_hd__edfxtp_1 _24253_ (.CLK(clk),
-    .D(net123),
-    .DE(net120),
+    .D(eg_in_data[49]),
+    .DE(_01292_),
     .Q(\egress_out[3].u_egress.ques.g_class[3].u_fifo.memory[4] [1]));
  sky130_fd_sc_hd__edfxtp_1 _24254_ (.CLK(clk),
     .D(eg_in_data[50]),
-    .DE(net120),
+    .DE(_01292_),
     .Q(\egress_out[3].u_egress.ques.g_class[3].u_fifo.memory[4] [2]));
  sky130_fd_sc_hd__edfxtp_1 _24255_ (.CLK(clk),
     .D(eg_in_data[51]),
-    .DE(net120),
+    .DE(_01292_),
     .Q(\egress_out[3].u_egress.ques.g_class[3].u_fifo.memory[4] [3]));
  sky130_fd_sc_hd__edfxtp_1 _24256_ (.CLK(clk),
     .D(eg_in_data[52]),
-    .DE(net120),
+    .DE(_01292_),
     .Q(\egress_out[3].u_egress.ques.g_class[3].u_fifo.memory[4] [4]));
  sky130_fd_sc_hd__edfxtp_1 _24257_ (.CLK(clk),
     .D(eg_in_data[53]),
-    .DE(net120),
+    .DE(_01292_),
     .Q(\egress_out[3].u_egress.ques.g_class[3].u_fifo.memory[4] [5]));
  sky130_fd_sc_hd__edfxtp_1 _24258_ (.CLK(clk),
     .D(eg_in_data[54]),
-    .DE(net120),
+    .DE(_01292_),
     .Q(\egress_out[3].u_egress.ques.g_class[3].u_fifo.memory[4] [6]));
  sky130_fd_sc_hd__edfxtp_1 _24259_ (.CLK(clk),
     .D(eg_in_data[55]),
-    .DE(net120),
+    .DE(_01292_),
     .Q(\egress_out[3].u_egress.ques.g_class[3].u_fifo.memory[4] [7]));
  sky130_fd_sc_hd__edfxtp_1 _24260_ (.CLK(clk),
     .D(eg_in_data[56]),
@@ -61561,11 +61460,11 @@ module switch_top (clk,
     .DE(_01292_),
     .Q(\egress_out[3].u_egress.ques.g_class[3].u_fifo.memory[4] [15]));
  sky130_fd_sc_hd__edfxtp_1 _24268_ (.CLK(clk),
-    .D(net124),
+    .D(eg_in_data[48]),
     .DE(_01293_),
     .Q(\egress_out[3].u_egress.ques.g_class[3].u_fifo.memory[5] [0]));
  sky130_fd_sc_hd__edfxtp_1 _24269_ (.CLK(clk),
-    .D(net123),
+    .D(eg_in_data[49]),
     .DE(_01293_),
     .Q(\egress_out[3].u_egress.ques.g_class[3].u_fifo.memory[5] [1]));
  sky130_fd_sc_hd__edfxtp_1 _24270_ (.CLK(clk),
@@ -61625,36 +61524,36 @@ module switch_top (clk,
     .DE(_01293_),
     .Q(\egress_out[3].u_egress.ques.g_class[3].u_fifo.memory[5] [15]));
  sky130_fd_sc_hd__edfxtp_1 _24284_ (.CLK(clk),
-    .D(net124),
-    .DE(net121),
+    .D(eg_in_data[48]),
+    .DE(_01294_),
     .Q(\egress_out[3].u_egress.ques.g_class[3].u_fifo.memory[6] [0]));
  sky130_fd_sc_hd__edfxtp_1 _24285_ (.CLK(clk),
-    .D(net123),
-    .DE(net121),
+    .D(eg_in_data[49]),
+    .DE(_01294_),
     .Q(\egress_out[3].u_egress.ques.g_class[3].u_fifo.memory[6] [1]));
  sky130_fd_sc_hd__edfxtp_1 _24286_ (.CLK(clk),
     .D(eg_in_data[50]),
-    .DE(net121),
+    .DE(_01294_),
     .Q(\egress_out[3].u_egress.ques.g_class[3].u_fifo.memory[6] [2]));
  sky130_fd_sc_hd__edfxtp_1 _24287_ (.CLK(clk),
     .D(eg_in_data[51]),
-    .DE(net121),
+    .DE(_01294_),
     .Q(\egress_out[3].u_egress.ques.g_class[3].u_fifo.memory[6] [3]));
  sky130_fd_sc_hd__edfxtp_1 _24288_ (.CLK(clk),
     .D(eg_in_data[52]),
-    .DE(net121),
+    .DE(_01294_),
     .Q(\egress_out[3].u_egress.ques.g_class[3].u_fifo.memory[6] [4]));
  sky130_fd_sc_hd__edfxtp_1 _24289_ (.CLK(clk),
     .D(eg_in_data[53]),
-    .DE(net121),
+    .DE(_01294_),
     .Q(\egress_out[3].u_egress.ques.g_class[3].u_fifo.memory[6] [5]));
  sky130_fd_sc_hd__edfxtp_1 _24290_ (.CLK(clk),
     .D(eg_in_data[54]),
-    .DE(net121),
+    .DE(_01294_),
     .Q(\egress_out[3].u_egress.ques.g_class[3].u_fifo.memory[6] [6]));
  sky130_fd_sc_hd__edfxtp_1 _24291_ (.CLK(clk),
     .D(eg_in_data[55]),
-    .DE(net121),
+    .DE(_01294_),
     .Q(\egress_out[3].u_egress.ques.g_class[3].u_fifo.memory[6] [7]));
  sky130_fd_sc_hd__edfxtp_1 _24292_ (.CLK(clk),
     .D(eg_in_data[56]),
@@ -61689,11 +61588,11 @@ module switch_top (clk,
     .DE(_01294_),
     .Q(\egress_out[3].u_egress.ques.g_class[3].u_fifo.memory[6] [15]));
  sky130_fd_sc_hd__edfxtp_1 _24300_ (.CLK(clk),
-    .D(net124),
+    .D(eg_in_data[48]),
     .DE(_01295_),
     .Q(\egress_out[3].u_egress.ques.g_class[3].u_fifo.memory[7] [0]));
  sky130_fd_sc_hd__edfxtp_1 _24301_ (.CLK(clk),
-    .D(net123),
+    .D(eg_in_data[49]),
     .DE(_01295_),
     .Q(\egress_out[3].u_egress.ques.g_class[3].u_fifo.memory[7] [1]));
  sky130_fd_sc_hd__edfxtp_1 _24302_ (.CLK(clk),
@@ -61817,36 +61716,36 @@ module switch_top (clk,
     .DE(_01336_),
     .Q(\g_in[0].u_voq.g_voq[1].u_fifo.memory[0] [15]));
  sky130_fd_sc_hd__edfxtp_1 _24332_ (.CLK(clk),
-    .D(net124),
-    .DE(net51),
+    .D(eg_in_data[48]),
+    .DE(_01280_),
     .Q(\egress_out[3].u_egress.ques.g_class[2].u_fifo.memory[0] [0]));
  sky130_fd_sc_hd__edfxtp_1 _24333_ (.CLK(clk),
-    .D(net123),
-    .DE(net51),
+    .D(eg_in_data[49]),
+    .DE(_01280_),
     .Q(\egress_out[3].u_egress.ques.g_class[2].u_fifo.memory[0] [1]));
  sky130_fd_sc_hd__edfxtp_1 _24334_ (.CLK(clk),
     .D(eg_in_data[50]),
-    .DE(net51),
+    .DE(_01280_),
     .Q(\egress_out[3].u_egress.ques.g_class[2].u_fifo.memory[0] [2]));
  sky130_fd_sc_hd__edfxtp_1 _24335_ (.CLK(clk),
     .D(eg_in_data[51]),
-    .DE(net51),
+    .DE(_01280_),
     .Q(\egress_out[3].u_egress.ques.g_class[2].u_fifo.memory[0] [3]));
  sky130_fd_sc_hd__edfxtp_1 _24336_ (.CLK(clk),
     .D(eg_in_data[52]),
-    .DE(net51),
+    .DE(_01280_),
     .Q(\egress_out[3].u_egress.ques.g_class[2].u_fifo.memory[0] [4]));
  sky130_fd_sc_hd__edfxtp_1 _24337_ (.CLK(clk),
     .D(eg_in_data[53]),
-    .DE(net51),
+    .DE(_01280_),
     .Q(\egress_out[3].u_egress.ques.g_class[2].u_fifo.memory[0] [5]));
  sky130_fd_sc_hd__edfxtp_1 _24338_ (.CLK(clk),
     .D(eg_in_data[54]),
-    .DE(net51),
+    .DE(_01280_),
     .Q(\egress_out[3].u_egress.ques.g_class[2].u_fifo.memory[0] [6]));
  sky130_fd_sc_hd__edfxtp_1 _24339_ (.CLK(clk),
     .D(eg_in_data[55]),
-    .DE(net51),
+    .DE(_01280_),
     .Q(\egress_out[3].u_egress.ques.g_class[2].u_fifo.memory[0] [7]));
  sky130_fd_sc_hd__edfxtp_1 _24340_ (.CLK(clk),
     .D(eg_in_data[56]),
@@ -61881,36 +61780,36 @@ module switch_top (clk,
     .DE(_01280_),
     .Q(\egress_out[3].u_egress.ques.g_class[2].u_fifo.memory[0] [15]));
  sky130_fd_sc_hd__edfxtp_1 _24348_ (.CLK(clk),
-    .D(net124),
-    .DE(net52),
+    .D(eg_in_data[48]),
+    .DE(_01281_),
     .Q(\egress_out[3].u_egress.ques.g_class[2].u_fifo.memory[1] [0]));
  sky130_fd_sc_hd__edfxtp_1 _24349_ (.CLK(clk),
-    .D(net123),
-    .DE(net52),
+    .D(eg_in_data[49]),
+    .DE(_01281_),
     .Q(\egress_out[3].u_egress.ques.g_class[2].u_fifo.memory[1] [1]));
  sky130_fd_sc_hd__edfxtp_1 _24350_ (.CLK(clk),
     .D(eg_in_data[50]),
-    .DE(net52),
+    .DE(_01281_),
     .Q(\egress_out[3].u_egress.ques.g_class[2].u_fifo.memory[1] [2]));
  sky130_fd_sc_hd__edfxtp_1 _24351_ (.CLK(clk),
     .D(eg_in_data[51]),
-    .DE(net52),
+    .DE(_01281_),
     .Q(\egress_out[3].u_egress.ques.g_class[2].u_fifo.memory[1] [3]));
  sky130_fd_sc_hd__edfxtp_1 _24352_ (.CLK(clk),
     .D(eg_in_data[52]),
-    .DE(net52),
+    .DE(_01281_),
     .Q(\egress_out[3].u_egress.ques.g_class[2].u_fifo.memory[1] [4]));
  sky130_fd_sc_hd__edfxtp_1 _24353_ (.CLK(clk),
     .D(eg_in_data[53]),
-    .DE(net52),
+    .DE(_01281_),
     .Q(\egress_out[3].u_egress.ques.g_class[2].u_fifo.memory[1] [5]));
  sky130_fd_sc_hd__edfxtp_1 _24354_ (.CLK(clk),
     .D(eg_in_data[54]),
-    .DE(net52),
+    .DE(_01281_),
     .Q(\egress_out[3].u_egress.ques.g_class[2].u_fifo.memory[1] [6]));
  sky130_fd_sc_hd__edfxtp_1 _24355_ (.CLK(clk),
     .D(eg_in_data[55]),
-    .DE(net52),
+    .DE(_01281_),
     .Q(\egress_out[3].u_egress.ques.g_class[2].u_fifo.memory[1] [7]));
  sky130_fd_sc_hd__edfxtp_1 _24356_ (.CLK(clk),
     .D(eg_in_data[56]),
@@ -61945,11 +61844,11 @@ module switch_top (clk,
     .DE(_01281_),
     .Q(\egress_out[3].u_egress.ques.g_class[2].u_fifo.memory[1] [15]));
  sky130_fd_sc_hd__edfxtp_1 _24364_ (.CLK(clk),
-    .D(net124),
+    .D(eg_in_data[48]),
     .DE(_01282_),
     .Q(\egress_out[3].u_egress.ques.g_class[2].u_fifo.memory[2] [0]));
  sky130_fd_sc_hd__edfxtp_1 _24365_ (.CLK(clk),
-    .D(net123),
+    .D(eg_in_data[49]),
     .DE(_01282_),
     .Q(\egress_out[3].u_egress.ques.g_class[2].u_fifo.memory[2] [1]));
  sky130_fd_sc_hd__edfxtp_1 _24366_ (.CLK(clk),
@@ -62009,11 +61908,11 @@ module switch_top (clk,
     .DE(_01282_),
     .Q(\egress_out[3].u_egress.ques.g_class[2].u_fifo.memory[2] [15]));
  sky130_fd_sc_hd__edfxtp_1 _24380_ (.CLK(clk),
-    .D(net124),
+    .D(eg_in_data[48]),
     .DE(_01283_),
     .Q(\egress_out[3].u_egress.ques.g_class[2].u_fifo.memory[3] [0]));
  sky130_fd_sc_hd__edfxtp_1 _24381_ (.CLK(clk),
-    .D(net123),
+    .D(eg_in_data[49]),
     .DE(_01283_),
     .Q(\egress_out[3].u_egress.ques.g_class[2].u_fifo.memory[3] [1]));
  sky130_fd_sc_hd__edfxtp_1 _24382_ (.CLK(clk),
@@ -62073,11 +61972,11 @@ module switch_top (clk,
     .DE(_01283_),
     .Q(\egress_out[3].u_egress.ques.g_class[2].u_fifo.memory[3] [15]));
  sky130_fd_sc_hd__edfxtp_1 _24396_ (.CLK(clk),
-    .D(net124),
+    .D(eg_in_data[48]),
     .DE(_01284_),
     .Q(\egress_out[3].u_egress.ques.g_class[2].u_fifo.memory[4] [0]));
  sky130_fd_sc_hd__edfxtp_1 _24397_ (.CLK(clk),
-    .D(net123),
+    .D(eg_in_data[49]),
     .DE(_01284_),
     .Q(\egress_out[3].u_egress.ques.g_class[2].u_fifo.memory[4] [1]));
  sky130_fd_sc_hd__edfxtp_1 _24398_ (.CLK(clk),
@@ -62137,11 +62036,11 @@ module switch_top (clk,
     .DE(_01284_),
     .Q(\egress_out[3].u_egress.ques.g_class[2].u_fifo.memory[4] [15]));
  sky130_fd_sc_hd__edfxtp_1 _24412_ (.CLK(clk),
-    .D(net124),
+    .D(eg_in_data[48]),
     .DE(_01285_),
     .Q(\egress_out[3].u_egress.ques.g_class[2].u_fifo.memory[5] [0]));
  sky130_fd_sc_hd__edfxtp_1 _24413_ (.CLK(clk),
-    .D(net123),
+    .D(eg_in_data[49]),
     .DE(_01285_),
     .Q(\egress_out[3].u_egress.ques.g_class[2].u_fifo.memory[5] [1]));
  sky130_fd_sc_hd__edfxtp_1 _24414_ (.CLK(clk),
@@ -62201,11 +62100,11 @@ module switch_top (clk,
     .DE(_01285_),
     .Q(\egress_out[3].u_egress.ques.g_class[2].u_fifo.memory[5] [15]));
  sky130_fd_sc_hd__edfxtp_1 _24428_ (.CLK(clk),
-    .D(net124),
+    .D(eg_in_data[48]),
     .DE(_01286_),
     .Q(\egress_out[3].u_egress.ques.g_class[2].u_fifo.memory[6] [0]));
  sky130_fd_sc_hd__edfxtp_1 _24429_ (.CLK(clk),
-    .D(net123),
+    .D(eg_in_data[49]),
     .DE(_01286_),
     .Q(\egress_out[3].u_egress.ques.g_class[2].u_fifo.memory[6] [1]));
  sky130_fd_sc_hd__edfxtp_1 _24430_ (.CLK(clk),
@@ -62265,11 +62164,11 @@ module switch_top (clk,
     .DE(_01286_),
     .Q(\egress_out[3].u_egress.ques.g_class[2].u_fifo.memory[6] [15]));
  sky130_fd_sc_hd__edfxtp_1 _24444_ (.CLK(clk),
-    .D(net124),
+    .D(eg_in_data[48]),
     .DE(_01287_),
     .Q(\egress_out[3].u_egress.ques.g_class[2].u_fifo.memory[7] [0]));
  sky130_fd_sc_hd__edfxtp_1 _24445_ (.CLK(clk),
-    .D(net123),
+    .D(eg_in_data[49]),
     .DE(_01287_),
     .Q(\egress_out[3].u_egress.ques.g_class[2].u_fifo.memory[7] [1]));
  sky130_fd_sc_hd__edfxtp_1 _24446_ (.CLK(clk),
@@ -62329,36 +62228,36 @@ module switch_top (clk,
     .DE(_01287_),
     .Q(\egress_out[3].u_egress.ques.g_class[2].u_fifo.memory[7] [15]));
  sky130_fd_sc_hd__edfxtp_1 _24460_ (.CLK(clk),
-    .D(net124),
-    .DE(net61),
+    .D(eg_in_data[48]),
+    .DE(_01272_),
     .Q(\egress_out[3].u_egress.ques.g_class[1].u_fifo.memory[0] [0]));
  sky130_fd_sc_hd__edfxtp_1 _24461_ (.CLK(clk),
-    .D(net123),
-    .DE(net61),
+    .D(eg_in_data[49]),
+    .DE(_01272_),
     .Q(\egress_out[3].u_egress.ques.g_class[1].u_fifo.memory[0] [1]));
  sky130_fd_sc_hd__edfxtp_1 _24462_ (.CLK(clk),
     .D(eg_in_data[50]),
-    .DE(net61),
+    .DE(_01272_),
     .Q(\egress_out[3].u_egress.ques.g_class[1].u_fifo.memory[0] [2]));
  sky130_fd_sc_hd__edfxtp_1 _24463_ (.CLK(clk),
     .D(eg_in_data[51]),
-    .DE(net61),
+    .DE(_01272_),
     .Q(\egress_out[3].u_egress.ques.g_class[1].u_fifo.memory[0] [3]));
  sky130_fd_sc_hd__edfxtp_1 _24464_ (.CLK(clk),
     .D(eg_in_data[52]),
-    .DE(net61),
+    .DE(_01272_),
     .Q(\egress_out[3].u_egress.ques.g_class[1].u_fifo.memory[0] [4]));
  sky130_fd_sc_hd__edfxtp_1 _24465_ (.CLK(clk),
     .D(eg_in_data[53]),
-    .DE(net61),
+    .DE(_01272_),
     .Q(\egress_out[3].u_egress.ques.g_class[1].u_fifo.memory[0] [5]));
  sky130_fd_sc_hd__edfxtp_1 _24466_ (.CLK(clk),
     .D(eg_in_data[54]),
-    .DE(net61),
+    .DE(_01272_),
     .Q(\egress_out[3].u_egress.ques.g_class[1].u_fifo.memory[0] [6]));
  sky130_fd_sc_hd__edfxtp_1 _24467_ (.CLK(clk),
     .D(eg_in_data[55]),
-    .DE(net61),
+    .DE(_01272_),
     .Q(\egress_out[3].u_egress.ques.g_class[1].u_fifo.memory[0] [7]));
  sky130_fd_sc_hd__edfxtp_1 _24468_ (.CLK(clk),
     .D(eg_in_data[56]),
@@ -62393,36 +62292,36 @@ module switch_top (clk,
     .DE(_01272_),
     .Q(\egress_out[3].u_egress.ques.g_class[1].u_fifo.memory[0] [15]));
  sky130_fd_sc_hd__edfxtp_1 _24476_ (.CLK(clk),
-    .D(net126),
-    .DE(net62),
+    .D(eg_in_data[48]),
+    .DE(_01273_),
     .Q(\egress_out[3].u_egress.ques.g_class[1].u_fifo.memory[1] [0]));
  sky130_fd_sc_hd__edfxtp_1 _24477_ (.CLK(clk),
-    .D(net125),
-    .DE(net62),
+    .D(eg_in_data[49]),
+    .DE(_01273_),
     .Q(\egress_out[3].u_egress.ques.g_class[1].u_fifo.memory[1] [1]));
  sky130_fd_sc_hd__edfxtp_1 _24478_ (.CLK(clk),
     .D(eg_in_data[50]),
-    .DE(net62),
+    .DE(_01273_),
     .Q(\egress_out[3].u_egress.ques.g_class[1].u_fifo.memory[1] [2]));
  sky130_fd_sc_hd__edfxtp_1 _24479_ (.CLK(clk),
     .D(eg_in_data[51]),
-    .DE(net62),
+    .DE(_01273_),
     .Q(\egress_out[3].u_egress.ques.g_class[1].u_fifo.memory[1] [3]));
  sky130_fd_sc_hd__edfxtp_1 _24480_ (.CLK(clk),
     .D(eg_in_data[52]),
-    .DE(net62),
+    .DE(_01273_),
     .Q(\egress_out[3].u_egress.ques.g_class[1].u_fifo.memory[1] [4]));
  sky130_fd_sc_hd__edfxtp_1 _24481_ (.CLK(clk),
     .D(eg_in_data[53]),
-    .DE(net62),
+    .DE(_01273_),
     .Q(\egress_out[3].u_egress.ques.g_class[1].u_fifo.memory[1] [5]));
  sky130_fd_sc_hd__edfxtp_1 _24482_ (.CLK(clk),
     .D(eg_in_data[54]),
-    .DE(net62),
+    .DE(_01273_),
     .Q(\egress_out[3].u_egress.ques.g_class[1].u_fifo.memory[1] [6]));
  sky130_fd_sc_hd__edfxtp_1 _24483_ (.CLK(clk),
     .D(eg_in_data[55]),
-    .DE(net62),
+    .DE(_01273_),
     .Q(\egress_out[3].u_egress.ques.g_class[1].u_fifo.memory[1] [7]));
  sky130_fd_sc_hd__edfxtp_1 _24484_ (.CLK(clk),
     .D(eg_in_data[56]),
@@ -62457,11 +62356,11 @@ module switch_top (clk,
     .DE(_01273_),
     .Q(\egress_out[3].u_egress.ques.g_class[1].u_fifo.memory[1] [15]));
  sky130_fd_sc_hd__edfxtp_1 _24492_ (.CLK(clk),
-    .D(net126),
+    .D(eg_in_data[48]),
     .DE(_01274_),
     .Q(\egress_out[3].u_egress.ques.g_class[1].u_fifo.memory[2] [0]));
  sky130_fd_sc_hd__edfxtp_1 _24493_ (.CLK(clk),
-    .D(net125),
+    .D(eg_in_data[49]),
     .DE(_01274_),
     .Q(\egress_out[3].u_egress.ques.g_class[1].u_fifo.memory[2] [1]));
  sky130_fd_sc_hd__edfxtp_1 _24494_ (.CLK(clk),
@@ -62521,11 +62420,11 @@ module switch_top (clk,
     .DE(_01274_),
     .Q(\egress_out[3].u_egress.ques.g_class[1].u_fifo.memory[2] [15]));
  sky130_fd_sc_hd__edfxtp_1 _24508_ (.CLK(clk),
-    .D(net126),
+    .D(eg_in_data[48]),
     .DE(_01275_),
     .Q(\egress_out[3].u_egress.ques.g_class[1].u_fifo.memory[3] [0]));
  sky130_fd_sc_hd__edfxtp_1 _24509_ (.CLK(clk),
-    .D(net125),
+    .D(eg_in_data[49]),
     .DE(_01275_),
     .Q(\egress_out[3].u_egress.ques.g_class[1].u_fifo.memory[3] [1]));
  sky130_fd_sc_hd__edfxtp_1 _24510_ (.CLK(clk),
@@ -62585,11 +62484,11 @@ module switch_top (clk,
     .DE(_01275_),
     .Q(\egress_out[3].u_egress.ques.g_class[1].u_fifo.memory[3] [15]));
  sky130_fd_sc_hd__edfxtp_1 _24524_ (.CLK(clk),
-    .D(net126),
+    .D(eg_in_data[48]),
     .DE(_01276_),
     .Q(\egress_out[3].u_egress.ques.g_class[1].u_fifo.memory[4] [0]));
  sky130_fd_sc_hd__edfxtp_1 _24525_ (.CLK(clk),
-    .D(net125),
+    .D(eg_in_data[49]),
     .DE(_01276_),
     .Q(\egress_out[3].u_egress.ques.g_class[1].u_fifo.memory[4] [1]));
  sky130_fd_sc_hd__edfxtp_1 _24526_ (.CLK(clk),
@@ -62649,11 +62548,11 @@ module switch_top (clk,
     .DE(_01276_),
     .Q(\egress_out[3].u_egress.ques.g_class[1].u_fifo.memory[4] [15]));
  sky130_fd_sc_hd__edfxtp_1 _24540_ (.CLK(clk),
-    .D(net126),
+    .D(eg_in_data[48]),
     .DE(_01277_),
     .Q(\egress_out[3].u_egress.ques.g_class[1].u_fifo.memory[5] [0]));
  sky130_fd_sc_hd__edfxtp_1 _24541_ (.CLK(clk),
-    .D(net125),
+    .D(eg_in_data[49]),
     .DE(_01277_),
     .Q(\egress_out[3].u_egress.ques.g_class[1].u_fifo.memory[5] [1]));
  sky130_fd_sc_hd__edfxtp_1 _24542_ (.CLK(clk),
@@ -62713,11 +62612,11 @@ module switch_top (clk,
     .DE(_01277_),
     .Q(\egress_out[3].u_egress.ques.g_class[1].u_fifo.memory[5] [15]));
  sky130_fd_sc_hd__edfxtp_1 _24556_ (.CLK(clk),
-    .D(net126),
+    .D(eg_in_data[48]),
     .DE(_01278_),
     .Q(\egress_out[3].u_egress.ques.g_class[1].u_fifo.memory[6] [0]));
  sky130_fd_sc_hd__edfxtp_1 _24557_ (.CLK(clk),
-    .D(net125),
+    .D(eg_in_data[49]),
     .DE(_01278_),
     .Q(\egress_out[3].u_egress.ques.g_class[1].u_fifo.memory[6] [1]));
  sky130_fd_sc_hd__edfxtp_1 _24558_ (.CLK(clk),
@@ -62777,11 +62676,11 @@ module switch_top (clk,
     .DE(_01278_),
     .Q(\egress_out[3].u_egress.ques.g_class[1].u_fifo.memory[6] [15]));
  sky130_fd_sc_hd__edfxtp_1 _24572_ (.CLK(clk),
-    .D(net126),
+    .D(eg_in_data[48]),
     .DE(_01279_),
     .Q(\egress_out[3].u_egress.ques.g_class[1].u_fifo.memory[7] [0]));
  sky130_fd_sc_hd__edfxtp_1 _24573_ (.CLK(clk),
-    .D(net125),
+    .D(eg_in_data[49]),
     .DE(_01279_),
     .Q(\egress_out[3].u_egress.ques.g_class[1].u_fifo.memory[7] [1]));
  sky130_fd_sc_hd__edfxtp_1 _24574_ (.CLK(clk),
@@ -62841,11 +62740,11 @@ module switch_top (clk,
     .DE(_01279_),
     .Q(\egress_out[3].u_egress.ques.g_class[1].u_fifo.memory[7] [15]));
  sky130_fd_sc_hd__edfxtp_1 _24588_ (.CLK(clk),
-    .D(net126),
+    .D(eg_in_data[48]),
     .DE(_01264_),
     .Q(\egress_out[3].u_egress.ques.g_class[0].u_fifo.memory[0] [0]));
  sky130_fd_sc_hd__edfxtp_1 _24589_ (.CLK(clk),
-    .D(net125),
+    .D(eg_in_data[49]),
     .DE(_01264_),
     .Q(\egress_out[3].u_egress.ques.g_class[0].u_fifo.memory[0] [1]));
  sky130_fd_sc_hd__edfxtp_1 _24590_ (.CLK(clk),
@@ -62905,36 +62804,36 @@ module switch_top (clk,
     .DE(_01264_),
     .Q(\egress_out[3].u_egress.ques.g_class[0].u_fifo.memory[0] [15]));
  sky130_fd_sc_hd__edfxtp_1 _24604_ (.CLK(clk),
-    .D(net126),
-    .DE(net37),
+    .D(eg_in_data[48]),
+    .DE(_01265_),
     .Q(\egress_out[3].u_egress.ques.g_class[0].u_fifo.memory[1] [0]));
  sky130_fd_sc_hd__edfxtp_1 _24605_ (.CLK(clk),
-    .D(net125),
-    .DE(net37),
+    .D(eg_in_data[49]),
+    .DE(_01265_),
     .Q(\egress_out[3].u_egress.ques.g_class[0].u_fifo.memory[1] [1]));
  sky130_fd_sc_hd__edfxtp_1 _24606_ (.CLK(clk),
     .D(eg_in_data[50]),
-    .DE(net37),
+    .DE(_01265_),
     .Q(\egress_out[3].u_egress.ques.g_class[0].u_fifo.memory[1] [2]));
  sky130_fd_sc_hd__edfxtp_1 _24607_ (.CLK(clk),
     .D(eg_in_data[51]),
-    .DE(net37),
+    .DE(_01265_),
     .Q(\egress_out[3].u_egress.ques.g_class[0].u_fifo.memory[1] [3]));
  sky130_fd_sc_hd__edfxtp_1 _24608_ (.CLK(clk),
     .D(eg_in_data[52]),
-    .DE(net37),
+    .DE(_01265_),
     .Q(\egress_out[3].u_egress.ques.g_class[0].u_fifo.memory[1] [4]));
  sky130_fd_sc_hd__edfxtp_1 _24609_ (.CLK(clk),
     .D(eg_in_data[53]),
-    .DE(net37),
+    .DE(_01265_),
     .Q(\egress_out[3].u_egress.ques.g_class[0].u_fifo.memory[1] [5]));
  sky130_fd_sc_hd__edfxtp_1 _24610_ (.CLK(clk),
     .D(eg_in_data[54]),
-    .DE(net37),
+    .DE(_01265_),
     .Q(\egress_out[3].u_egress.ques.g_class[0].u_fifo.memory[1] [6]));
  sky130_fd_sc_hd__edfxtp_1 _24611_ (.CLK(clk),
     .D(eg_in_data[55]),
-    .DE(net37),
+    .DE(_01265_),
     .Q(\egress_out[3].u_egress.ques.g_class[0].u_fifo.memory[1] [7]));
  sky130_fd_sc_hd__edfxtp_1 _24612_ (.CLK(clk),
     .D(eg_in_data[56]),
@@ -63417,36 +63316,36 @@ module switch_top (clk,
     .DE(_01337_),
     .Q(\g_in[0].u_voq.g_voq[1].u_fifo.memory[1] [15]));
  sky130_fd_sc_hd__edfxtp_1 _24732_ (.CLK(clk),
-    .D(net50),
-    .DE(net20),
+    .D(eg_in_data[32]),
+    .DE(_01256_),
     .Q(\egress_out[2].u_egress.ques.g_class[7].u_fifo.memory[0] [0]));
  sky130_fd_sc_hd__edfxtp_1 _24733_ (.CLK(clk),
-    .D(net49),
-    .DE(net20),
+    .D(eg_in_data[33]),
+    .DE(_01256_),
     .Q(\egress_out[2].u_egress.ques.g_class[7].u_fifo.memory[0] [1]));
  sky130_fd_sc_hd__edfxtp_1 _24734_ (.CLK(clk),
-    .D(net54),
-    .DE(net20),
+    .D(eg_in_data[34]),
+    .DE(_01256_),
     .Q(\egress_out[2].u_egress.ques.g_class[7].u_fifo.memory[0] [2]));
  sky130_fd_sc_hd__edfxtp_1 _24735_ (.CLK(clk),
     .D(eg_in_data[35]),
-    .DE(net20),
+    .DE(_01256_),
     .Q(\egress_out[2].u_egress.ques.g_class[7].u_fifo.memory[0] [3]));
  sky130_fd_sc_hd__edfxtp_1 _24736_ (.CLK(clk),
     .D(eg_in_data[36]),
-    .DE(net20),
+    .DE(_01256_),
     .Q(\egress_out[2].u_egress.ques.g_class[7].u_fifo.memory[0] [4]));
  sky130_fd_sc_hd__edfxtp_1 _24737_ (.CLK(clk),
     .D(eg_in_data[37]),
-    .DE(net20),
+    .DE(_01256_),
     .Q(\egress_out[2].u_egress.ques.g_class[7].u_fifo.memory[0] [5]));
  sky130_fd_sc_hd__edfxtp_1 _24738_ (.CLK(clk),
     .D(eg_in_data[38]),
-    .DE(net20),
+    .DE(_01256_),
     .Q(\egress_out[2].u_egress.ques.g_class[7].u_fifo.memory[0] [6]));
  sky130_fd_sc_hd__edfxtp_1 _24739_ (.CLK(clk),
     .D(eg_in_data[39]),
-    .DE(net20),
+    .DE(_01256_),
     .Q(\egress_out[2].u_egress.ques.g_class[7].u_fifo.memory[0] [7]));
  sky130_fd_sc_hd__edfxtp_1 _24740_ (.CLK(clk),
     .D(eg_in_data[40]),
@@ -63481,36 +63380,36 @@ module switch_top (clk,
     .DE(_01256_),
     .Q(\egress_out[2].u_egress.ques.g_class[7].u_fifo.memory[0] [15]));
  sky130_fd_sc_hd__edfxtp_1 _24748_ (.CLK(clk),
-    .D(net50),
-    .DE(net33),
+    .D(eg_in_data[32]),
+    .DE(_01257_),
     .Q(\egress_out[2].u_egress.ques.g_class[7].u_fifo.memory[1] [0]));
  sky130_fd_sc_hd__edfxtp_1 _24749_ (.CLK(clk),
-    .D(net49),
-    .DE(net33),
+    .D(eg_in_data[33]),
+    .DE(_01257_),
     .Q(\egress_out[2].u_egress.ques.g_class[7].u_fifo.memory[1] [1]));
  sky130_fd_sc_hd__edfxtp_1 _24750_ (.CLK(clk),
-    .D(net54),
-    .DE(net33),
+    .D(eg_in_data[34]),
+    .DE(_01257_),
     .Q(\egress_out[2].u_egress.ques.g_class[7].u_fifo.memory[1] [2]));
  sky130_fd_sc_hd__edfxtp_1 _24751_ (.CLK(clk),
     .D(eg_in_data[35]),
-    .DE(net33),
+    .DE(_01257_),
     .Q(\egress_out[2].u_egress.ques.g_class[7].u_fifo.memory[1] [3]));
  sky130_fd_sc_hd__edfxtp_1 _24752_ (.CLK(clk),
     .D(eg_in_data[36]),
-    .DE(net33),
+    .DE(_01257_),
     .Q(\egress_out[2].u_egress.ques.g_class[7].u_fifo.memory[1] [4]));
  sky130_fd_sc_hd__edfxtp_1 _24753_ (.CLK(clk),
     .D(eg_in_data[37]),
-    .DE(net33),
+    .DE(_01257_),
     .Q(\egress_out[2].u_egress.ques.g_class[7].u_fifo.memory[1] [5]));
  sky130_fd_sc_hd__edfxtp_1 _24754_ (.CLK(clk),
     .D(eg_in_data[38]),
-    .DE(net33),
+    .DE(_01257_),
     .Q(\egress_out[2].u_egress.ques.g_class[7].u_fifo.memory[1] [6]));
  sky130_fd_sc_hd__edfxtp_1 _24755_ (.CLK(clk),
     .D(eg_in_data[39]),
-    .DE(net33),
+    .DE(_01257_),
     .Q(\egress_out[2].u_egress.ques.g_class[7].u_fifo.memory[1] [7]));
  sky130_fd_sc_hd__edfxtp_1 _24756_ (.CLK(clk),
     .D(eg_in_data[40]),
@@ -63545,15 +63444,15 @@ module switch_top (clk,
     .DE(_01257_),
     .Q(\egress_out[2].u_egress.ques.g_class[7].u_fifo.memory[1] [15]));
  sky130_fd_sc_hd__edfxtp_1 _24764_ (.CLK(clk),
-    .D(net50),
+    .D(eg_in_data[32]),
     .DE(_01258_),
     .Q(\egress_out[2].u_egress.ques.g_class[7].u_fifo.memory[2] [0]));
  sky130_fd_sc_hd__edfxtp_1 _24765_ (.CLK(clk),
-    .D(net49),
+    .D(eg_in_data[33]),
     .DE(_01258_),
     .Q(\egress_out[2].u_egress.ques.g_class[7].u_fifo.memory[2] [1]));
  sky130_fd_sc_hd__edfxtp_1 _24766_ (.CLK(clk),
-    .D(net54),
+    .D(eg_in_data[34]),
     .DE(_01258_),
     .Q(\egress_out[2].u_egress.ques.g_class[7].u_fifo.memory[2] [2]));
  sky130_fd_sc_hd__edfxtp_1 _24767_ (.CLK(clk),
@@ -63609,15 +63508,15 @@ module switch_top (clk,
     .DE(_01258_),
     .Q(\egress_out[2].u_egress.ques.g_class[7].u_fifo.memory[2] [15]));
  sky130_fd_sc_hd__edfxtp_1 _24780_ (.CLK(clk),
-    .D(net50),
+    .D(eg_in_data[32]),
     .DE(_01259_),
     .Q(\egress_out[2].u_egress.ques.g_class[7].u_fifo.memory[3] [0]));
  sky130_fd_sc_hd__edfxtp_1 _24781_ (.CLK(clk),
-    .D(net49),
+    .D(eg_in_data[33]),
     .DE(_01259_),
     .Q(\egress_out[2].u_egress.ques.g_class[7].u_fifo.memory[3] [1]));
  sky130_fd_sc_hd__edfxtp_1 _24782_ (.CLK(clk),
-    .D(net54),
+    .D(eg_in_data[34]),
     .DE(_01259_),
     .Q(\egress_out[2].u_egress.ques.g_class[7].u_fifo.memory[3] [2]));
  sky130_fd_sc_hd__edfxtp_1 _24783_ (.CLK(clk),
@@ -63673,15 +63572,15 @@ module switch_top (clk,
     .DE(_01259_),
     .Q(\egress_out[2].u_egress.ques.g_class[7].u_fifo.memory[3] [15]));
  sky130_fd_sc_hd__edfxtp_1 _24796_ (.CLK(clk),
-    .D(net50),
+    .D(eg_in_data[32]),
     .DE(_01260_),
     .Q(\egress_out[2].u_egress.ques.g_class[7].u_fifo.memory[4] [0]));
  sky130_fd_sc_hd__edfxtp_1 _24797_ (.CLK(clk),
-    .D(net49),
+    .D(eg_in_data[33]),
     .DE(_01260_),
     .Q(\egress_out[2].u_egress.ques.g_class[7].u_fifo.memory[4] [1]));
  sky130_fd_sc_hd__edfxtp_1 _24798_ (.CLK(clk),
-    .D(net54),
+    .D(eg_in_data[34]),
     .DE(_01260_),
     .Q(\egress_out[2].u_egress.ques.g_class[7].u_fifo.memory[4] [2]));
  sky130_fd_sc_hd__edfxtp_1 _24799_ (.CLK(clk),
@@ -63737,15 +63636,15 @@ module switch_top (clk,
     .DE(_01260_),
     .Q(\egress_out[2].u_egress.ques.g_class[7].u_fifo.memory[4] [15]));
  sky130_fd_sc_hd__edfxtp_1 _24812_ (.CLK(clk),
-    .D(net50),
+    .D(eg_in_data[32]),
     .DE(_01261_),
     .Q(\egress_out[2].u_egress.ques.g_class[7].u_fifo.memory[5] [0]));
  sky130_fd_sc_hd__edfxtp_1 _24813_ (.CLK(clk),
-    .D(net49),
+    .D(eg_in_data[33]),
     .DE(_01261_),
     .Q(\egress_out[2].u_egress.ques.g_class[7].u_fifo.memory[5] [1]));
  sky130_fd_sc_hd__edfxtp_1 _24814_ (.CLK(clk),
-    .D(net54),
+    .D(eg_in_data[34]),
     .DE(_01261_),
     .Q(\egress_out[2].u_egress.ques.g_class[7].u_fifo.memory[5] [2]));
  sky130_fd_sc_hd__edfxtp_1 _24815_ (.CLK(clk),
@@ -63801,15 +63700,15 @@ module switch_top (clk,
     .DE(_01261_),
     .Q(\egress_out[2].u_egress.ques.g_class[7].u_fifo.memory[5] [15]));
  sky130_fd_sc_hd__edfxtp_1 _24828_ (.CLK(clk),
-    .D(net50),
+    .D(eg_in_data[32]),
     .DE(_01262_),
     .Q(\egress_out[2].u_egress.ques.g_class[7].u_fifo.memory[6] [0]));
  sky130_fd_sc_hd__edfxtp_1 _24829_ (.CLK(clk),
-    .D(net49),
+    .D(eg_in_data[33]),
     .DE(_01262_),
     .Q(\egress_out[2].u_egress.ques.g_class[7].u_fifo.memory[6] [1]));
  sky130_fd_sc_hd__edfxtp_1 _24830_ (.CLK(clk),
-    .D(net54),
+    .D(eg_in_data[34]),
     .DE(_01262_),
     .Q(\egress_out[2].u_egress.ques.g_class[7].u_fifo.memory[6] [2]));
  sky130_fd_sc_hd__edfxtp_1 _24831_ (.CLK(clk),
@@ -63865,15 +63764,15 @@ module switch_top (clk,
     .DE(_01262_),
     .Q(\egress_out[2].u_egress.ques.g_class[7].u_fifo.memory[6] [15]));
  sky130_fd_sc_hd__edfxtp_1 _24844_ (.CLK(clk),
-    .D(net50),
+    .D(eg_in_data[32]),
     .DE(_01263_),
     .Q(\egress_out[2].u_egress.ques.g_class[7].u_fifo.memory[7] [0]));
  sky130_fd_sc_hd__edfxtp_1 _24845_ (.CLK(clk),
-    .D(net49),
+    .D(eg_in_data[33]),
     .DE(_01263_),
     .Q(\egress_out[2].u_egress.ques.g_class[7].u_fifo.memory[7] [1]));
  sky130_fd_sc_hd__edfxtp_1 _24846_ (.CLK(clk),
-    .D(net54),
+    .D(eg_in_data[34]),
     .DE(_01263_),
     .Q(\egress_out[2].u_egress.ques.g_class[7].u_fifo.memory[7] [2]));
  sky130_fd_sc_hd__edfxtp_1 _24847_ (.CLK(clk),
@@ -63993,15 +63892,15 @@ module switch_top (clk,
     .DE(_01338_),
     .Q(\g_in[0].u_voq.g_voq[1].u_fifo.memory[2] [15]));
  sky130_fd_sc_hd__edfxtp_1 _24876_ (.CLK(clk),
-    .D(net50),
+    .D(eg_in_data[32]),
     .DE(net6),
     .Q(\egress_out[2].u_egress.ques.g_class[6].u_fifo.memory[0] [0]));
  sky130_fd_sc_hd__edfxtp_1 _24877_ (.CLK(clk),
-    .D(net49),
+    .D(eg_in_data[33]),
     .DE(net6),
     .Q(\egress_out[2].u_egress.ques.g_class[6].u_fifo.memory[0] [1]));
  sky130_fd_sc_hd__edfxtp_1 _24878_ (.CLK(clk),
-    .D(net54),
+    .D(eg_in_data[34]),
     .DE(net6),
     .Q(\egress_out[2].u_egress.ques.g_class[6].u_fifo.memory[0] [2]));
  sky130_fd_sc_hd__edfxtp_1 _24879_ (.CLK(clk),
@@ -64057,36 +63956,36 @@ module switch_top (clk,
     .DE(_01248_),
     .Q(\egress_out[2].u_egress.ques.g_class[6].u_fifo.memory[0] [15]));
  sky130_fd_sc_hd__edfxtp_1 _24892_ (.CLK(clk),
-    .D(net50),
-    .DE(net105),
+    .D(eg_in_data[32]),
+    .DE(_01249_),
     .Q(\egress_out[2].u_egress.ques.g_class[6].u_fifo.memory[1] [0]));
  sky130_fd_sc_hd__edfxtp_1 _24893_ (.CLK(clk),
-    .D(net49),
-    .DE(net105),
+    .D(eg_in_data[33]),
+    .DE(_01249_),
     .Q(\egress_out[2].u_egress.ques.g_class[6].u_fifo.memory[1] [1]));
  sky130_fd_sc_hd__edfxtp_1 _24894_ (.CLK(clk),
-    .D(net54),
-    .DE(net105),
+    .D(eg_in_data[34]),
+    .DE(_01249_),
     .Q(\egress_out[2].u_egress.ques.g_class[6].u_fifo.memory[1] [2]));
  sky130_fd_sc_hd__edfxtp_1 _24895_ (.CLK(clk),
     .D(eg_in_data[35]),
-    .DE(net105),
+    .DE(_01249_),
     .Q(\egress_out[2].u_egress.ques.g_class[6].u_fifo.memory[1] [3]));
  sky130_fd_sc_hd__edfxtp_1 _24896_ (.CLK(clk),
     .D(eg_in_data[36]),
-    .DE(net105),
+    .DE(_01249_),
     .Q(\egress_out[2].u_egress.ques.g_class[6].u_fifo.memory[1] [4]));
  sky130_fd_sc_hd__edfxtp_1 _24897_ (.CLK(clk),
     .D(eg_in_data[37]),
-    .DE(net105),
+    .DE(_01249_),
     .Q(\egress_out[2].u_egress.ques.g_class[6].u_fifo.memory[1] [5]));
  sky130_fd_sc_hd__edfxtp_1 _24898_ (.CLK(clk),
     .D(eg_in_data[38]),
-    .DE(net105),
+    .DE(_01249_),
     .Q(\egress_out[2].u_egress.ques.g_class[6].u_fifo.memory[1] [6]));
  sky130_fd_sc_hd__edfxtp_1 _24899_ (.CLK(clk),
     .D(eg_in_data[39]),
-    .DE(net105),
+    .DE(_01249_),
     .Q(\egress_out[2].u_egress.ques.g_class[6].u_fifo.memory[1] [7]));
  sky130_fd_sc_hd__edfxtp_1 _24900_ (.CLK(clk),
     .D(eg_in_data[40]),
@@ -64121,36 +64020,36 @@ module switch_top (clk,
     .DE(_01249_),
     .Q(\egress_out[2].u_egress.ques.g_class[6].u_fifo.memory[1] [15]));
  sky130_fd_sc_hd__edfxtp_1 _24908_ (.CLK(clk),
-    .D(net50),
-    .DE(net81),
+    .D(eg_in_data[32]),
+    .DE(_01250_),
     .Q(\egress_out[2].u_egress.ques.g_class[6].u_fifo.memory[2] [0]));
  sky130_fd_sc_hd__edfxtp_1 _24909_ (.CLK(clk),
-    .D(net49),
-    .DE(net81),
+    .D(eg_in_data[33]),
+    .DE(_01250_),
     .Q(\egress_out[2].u_egress.ques.g_class[6].u_fifo.memory[2] [1]));
  sky130_fd_sc_hd__edfxtp_1 _24910_ (.CLK(clk),
-    .D(net54),
-    .DE(net81),
+    .D(eg_in_data[34]),
+    .DE(_01250_),
     .Q(\egress_out[2].u_egress.ques.g_class[6].u_fifo.memory[2] [2]));
  sky130_fd_sc_hd__edfxtp_1 _24911_ (.CLK(clk),
     .D(eg_in_data[35]),
-    .DE(net81),
+    .DE(_01250_),
     .Q(\egress_out[2].u_egress.ques.g_class[6].u_fifo.memory[2] [3]));
  sky130_fd_sc_hd__edfxtp_1 _24912_ (.CLK(clk),
     .D(eg_in_data[36]),
-    .DE(net81),
+    .DE(_01250_),
     .Q(\egress_out[2].u_egress.ques.g_class[6].u_fifo.memory[2] [4]));
  sky130_fd_sc_hd__edfxtp_1 _24913_ (.CLK(clk),
     .D(eg_in_data[37]),
-    .DE(net81),
+    .DE(_01250_),
     .Q(\egress_out[2].u_egress.ques.g_class[6].u_fifo.memory[2] [5]));
  sky130_fd_sc_hd__edfxtp_1 _24914_ (.CLK(clk),
     .D(eg_in_data[38]),
-    .DE(net81),
+    .DE(_01250_),
     .Q(\egress_out[2].u_egress.ques.g_class[6].u_fifo.memory[2] [6]));
  sky130_fd_sc_hd__edfxtp_1 _24915_ (.CLK(clk),
     .D(eg_in_data[39]),
-    .DE(net81),
+    .DE(_01250_),
     .Q(\egress_out[2].u_egress.ques.g_class[6].u_fifo.memory[2] [7]));
  sky130_fd_sc_hd__edfxtp_1 _24916_ (.CLK(clk),
     .D(eg_in_data[40]),
@@ -64185,15 +64084,15 @@ module switch_top (clk,
     .DE(_01250_),
     .Q(\egress_out[2].u_egress.ques.g_class[6].u_fifo.memory[2] [15]));
  sky130_fd_sc_hd__edfxtp_1 _24924_ (.CLK(clk),
-    .D(net50),
+    .D(eg_in_data[32]),
     .DE(_01251_),
     .Q(\egress_out[2].u_egress.ques.g_class[6].u_fifo.memory[3] [0]));
  sky130_fd_sc_hd__edfxtp_1 _24925_ (.CLK(clk),
-    .D(net49),
+    .D(eg_in_data[33]),
     .DE(_01251_),
     .Q(\egress_out[2].u_egress.ques.g_class[6].u_fifo.memory[3] [1]));
  sky130_fd_sc_hd__edfxtp_1 _24926_ (.CLK(clk),
-    .D(net54),
+    .D(eg_in_data[34]),
     .DE(_01251_),
     .Q(\egress_out[2].u_egress.ques.g_class[6].u_fifo.memory[3] [2]));
  sky130_fd_sc_hd__edfxtp_1 _24927_ (.CLK(clk),
@@ -64249,36 +64148,36 @@ module switch_top (clk,
     .DE(_01251_),
     .Q(\egress_out[2].u_egress.ques.g_class[6].u_fifo.memory[3] [15]));
  sky130_fd_sc_hd__edfxtp_1 _24940_ (.CLK(clk),
-    .D(net50),
-    .DE(net79),
+    .D(eg_in_data[32]),
+    .DE(_01252_),
     .Q(\egress_out[2].u_egress.ques.g_class[6].u_fifo.memory[4] [0]));
  sky130_fd_sc_hd__edfxtp_1 _24941_ (.CLK(clk),
-    .D(net49),
-    .DE(net79),
+    .D(eg_in_data[33]),
+    .DE(_01252_),
     .Q(\egress_out[2].u_egress.ques.g_class[6].u_fifo.memory[4] [1]));
  sky130_fd_sc_hd__edfxtp_1 _24942_ (.CLK(clk),
-    .D(net54),
-    .DE(net79),
+    .D(eg_in_data[34]),
+    .DE(_01252_),
     .Q(\egress_out[2].u_egress.ques.g_class[6].u_fifo.memory[4] [2]));
  sky130_fd_sc_hd__edfxtp_1 _24943_ (.CLK(clk),
     .D(eg_in_data[35]),
-    .DE(net79),
+    .DE(_01252_),
     .Q(\egress_out[2].u_egress.ques.g_class[6].u_fifo.memory[4] [3]));
  sky130_fd_sc_hd__edfxtp_1 _24944_ (.CLK(clk),
     .D(eg_in_data[36]),
-    .DE(net79),
+    .DE(_01252_),
     .Q(\egress_out[2].u_egress.ques.g_class[6].u_fifo.memory[4] [4]));
  sky130_fd_sc_hd__edfxtp_1 _24945_ (.CLK(clk),
     .D(eg_in_data[37]),
-    .DE(net79),
+    .DE(_01252_),
     .Q(\egress_out[2].u_egress.ques.g_class[6].u_fifo.memory[4] [5]));
  sky130_fd_sc_hd__edfxtp_1 _24946_ (.CLK(clk),
     .D(eg_in_data[38]),
-    .DE(net79),
+    .DE(_01252_),
     .Q(\egress_out[2].u_egress.ques.g_class[6].u_fifo.memory[4] [6]));
  sky130_fd_sc_hd__edfxtp_1 _24947_ (.CLK(clk),
     .D(eg_in_data[39]),
-    .DE(net79),
+    .DE(_01252_),
     .Q(\egress_out[2].u_egress.ques.g_class[6].u_fifo.memory[4] [7]));
  sky130_fd_sc_hd__edfxtp_1 _24948_ (.CLK(clk),
     .D(eg_in_data[40]),
@@ -64313,15 +64212,15 @@ module switch_top (clk,
     .DE(_01252_),
     .Q(\egress_out[2].u_egress.ques.g_class[6].u_fifo.memory[4] [15]));
  sky130_fd_sc_hd__edfxtp_1 _24956_ (.CLK(clk),
-    .D(net50),
+    .D(eg_in_data[32]),
     .DE(_01253_),
     .Q(\egress_out[2].u_egress.ques.g_class[6].u_fifo.memory[5] [0]));
  sky130_fd_sc_hd__edfxtp_1 _24957_ (.CLK(clk),
-    .D(net49),
+    .D(eg_in_data[33]),
     .DE(_01253_),
     .Q(\egress_out[2].u_egress.ques.g_class[6].u_fifo.memory[5] [1]));
  sky130_fd_sc_hd__edfxtp_1 _24958_ (.CLK(clk),
-    .D(net54),
+    .D(eg_in_data[34]),
     .DE(_01253_),
     .Q(\egress_out[2].u_egress.ques.g_class[6].u_fifo.memory[5] [2]));
  sky130_fd_sc_hd__edfxtp_1 _24959_ (.CLK(clk),
@@ -64377,36 +64276,36 @@ module switch_top (clk,
     .DE(_01253_),
     .Q(\egress_out[2].u_egress.ques.g_class[6].u_fifo.memory[5] [15]));
  sky130_fd_sc_hd__edfxtp_1 _24972_ (.CLK(clk),
-    .D(net50),
-    .DE(net80),
+    .D(eg_in_data[32]),
+    .DE(_01254_),
     .Q(\egress_out[2].u_egress.ques.g_class[6].u_fifo.memory[6] [0]));
  sky130_fd_sc_hd__edfxtp_1 _24973_ (.CLK(clk),
-    .D(net49),
-    .DE(net80),
+    .D(eg_in_data[33]),
+    .DE(_01254_),
     .Q(\egress_out[2].u_egress.ques.g_class[6].u_fifo.memory[6] [1]));
  sky130_fd_sc_hd__edfxtp_1 _24974_ (.CLK(clk),
-    .D(net54),
-    .DE(net80),
+    .D(eg_in_data[34]),
+    .DE(_01254_),
     .Q(\egress_out[2].u_egress.ques.g_class[6].u_fifo.memory[6] [2]));
  sky130_fd_sc_hd__edfxtp_1 _24975_ (.CLK(clk),
     .D(eg_in_data[35]),
-    .DE(net80),
+    .DE(_01254_),
     .Q(\egress_out[2].u_egress.ques.g_class[6].u_fifo.memory[6] [3]));
  sky130_fd_sc_hd__edfxtp_1 _24976_ (.CLK(clk),
     .D(eg_in_data[36]),
-    .DE(net80),
+    .DE(_01254_),
     .Q(\egress_out[2].u_egress.ques.g_class[6].u_fifo.memory[6] [4]));
  sky130_fd_sc_hd__edfxtp_1 _24977_ (.CLK(clk),
     .D(eg_in_data[37]),
-    .DE(net80),
+    .DE(_01254_),
     .Q(\egress_out[2].u_egress.ques.g_class[6].u_fifo.memory[6] [5]));
  sky130_fd_sc_hd__edfxtp_1 _24978_ (.CLK(clk),
     .D(eg_in_data[38]),
-    .DE(net80),
+    .DE(_01254_),
     .Q(\egress_out[2].u_egress.ques.g_class[6].u_fifo.memory[6] [6]));
  sky130_fd_sc_hd__edfxtp_1 _24979_ (.CLK(clk),
     .D(eg_in_data[39]),
-    .DE(net80),
+    .DE(_01254_),
     .Q(\egress_out[2].u_egress.ques.g_class[6].u_fifo.memory[6] [7]));
  sky130_fd_sc_hd__edfxtp_1 _24980_ (.CLK(clk),
     .D(eg_in_data[40]),
@@ -64441,15 +64340,15 @@ module switch_top (clk,
     .DE(_01254_),
     .Q(\egress_out[2].u_egress.ques.g_class[6].u_fifo.memory[6] [15]));
  sky130_fd_sc_hd__edfxtp_1 _24988_ (.CLK(clk),
-    .D(net50),
+    .D(eg_in_data[32]),
     .DE(_01255_),
     .Q(\egress_out[2].u_egress.ques.g_class[6].u_fifo.memory[7] [0]));
  sky130_fd_sc_hd__edfxtp_1 _24989_ (.CLK(clk),
-    .D(net49),
+    .D(eg_in_data[33]),
     .DE(_01255_),
     .Q(\egress_out[2].u_egress.ques.g_class[6].u_fifo.memory[7] [1]));
  sky130_fd_sc_hd__edfxtp_1 _24990_ (.CLK(clk),
-    .D(net54),
+    .D(eg_in_data[34]),
     .DE(_01255_),
     .Q(\egress_out[2].u_egress.ques.g_class[6].u_fifo.memory[7] [2]));
  sky130_fd_sc_hd__edfxtp_1 _24991_ (.CLK(clk),
@@ -64505,15 +64404,15 @@ module switch_top (clk,
     .DE(_01255_),
     .Q(\egress_out[2].u_egress.ques.g_class[6].u_fifo.memory[7] [15]));
  sky130_fd_sc_hd__edfxtp_1 _25004_ (.CLK(clk),
-    .D(net50),
+    .D(eg_in_data[32]),
     .DE(_01240_),
     .Q(\egress_out[2].u_egress.ques.g_class[5].u_fifo.memory[0] [0]));
  sky130_fd_sc_hd__edfxtp_1 _25005_ (.CLK(clk),
-    .D(net49),
+    .D(eg_in_data[33]),
     .DE(_01240_),
     .Q(\egress_out[2].u_egress.ques.g_class[5].u_fifo.memory[0] [1]));
  sky130_fd_sc_hd__edfxtp_1 _25006_ (.CLK(clk),
-    .D(net54),
+    .D(eg_in_data[34]),
     .DE(_01240_),
     .Q(\egress_out[2].u_egress.ques.g_class[5].u_fifo.memory[0] [2]));
  sky130_fd_sc_hd__edfxtp_1 _25007_ (.CLK(clk),
@@ -64569,36 +64468,36 @@ module switch_top (clk,
     .DE(_01240_),
     .Q(\egress_out[2].u_egress.ques.g_class[5].u_fifo.memory[0] [15]));
  sky130_fd_sc_hd__edfxtp_1 _25020_ (.CLK(clk),
-    .D(net50),
-    .DE(net23),
+    .D(eg_in_data[32]),
+    .DE(_01241_),
     .Q(\egress_out[2].u_egress.ques.g_class[5].u_fifo.memory[1] [0]));
  sky130_fd_sc_hd__edfxtp_1 _25021_ (.CLK(clk),
-    .D(net49),
-    .DE(net23),
+    .D(eg_in_data[33]),
+    .DE(_01241_),
     .Q(\egress_out[2].u_egress.ques.g_class[5].u_fifo.memory[1] [1]));
  sky130_fd_sc_hd__edfxtp_1 _25022_ (.CLK(clk),
-    .D(net54),
-    .DE(net23),
+    .D(eg_in_data[34]),
+    .DE(_01241_),
     .Q(\egress_out[2].u_egress.ques.g_class[5].u_fifo.memory[1] [2]));
  sky130_fd_sc_hd__edfxtp_1 _25023_ (.CLK(clk),
     .D(eg_in_data[35]),
-    .DE(net23),
+    .DE(_01241_),
     .Q(\egress_out[2].u_egress.ques.g_class[5].u_fifo.memory[1] [3]));
  sky130_fd_sc_hd__edfxtp_1 _25024_ (.CLK(clk),
     .D(eg_in_data[36]),
-    .DE(net23),
+    .DE(_01241_),
     .Q(\egress_out[2].u_egress.ques.g_class[5].u_fifo.memory[1] [4]));
  sky130_fd_sc_hd__edfxtp_1 _25025_ (.CLK(clk),
     .D(eg_in_data[37]),
-    .DE(net23),
+    .DE(_01241_),
     .Q(\egress_out[2].u_egress.ques.g_class[5].u_fifo.memory[1] [5]));
  sky130_fd_sc_hd__edfxtp_1 _25026_ (.CLK(clk),
     .D(eg_in_data[38]),
-    .DE(net23),
+    .DE(_01241_),
     .Q(\egress_out[2].u_egress.ques.g_class[5].u_fifo.memory[1] [6]));
  sky130_fd_sc_hd__edfxtp_1 _25027_ (.CLK(clk),
     .D(eg_in_data[39]),
-    .DE(net23),
+    .DE(_01241_),
     .Q(\egress_out[2].u_egress.ques.g_class[5].u_fifo.memory[1] [7]));
  sky130_fd_sc_hd__edfxtp_1 _25028_ (.CLK(clk),
     .D(eg_in_data[40]),
@@ -64633,15 +64532,15 @@ module switch_top (clk,
     .DE(_01241_),
     .Q(\egress_out[2].u_egress.ques.g_class[5].u_fifo.memory[1] [15]));
  sky130_fd_sc_hd__edfxtp_1 _25036_ (.CLK(clk),
-    .D(net50),
+    .D(eg_in_data[32]),
     .DE(_01242_),
     .Q(\egress_out[2].u_egress.ques.g_class[5].u_fifo.memory[2] [0]));
  sky130_fd_sc_hd__edfxtp_1 _25037_ (.CLK(clk),
-    .D(net49),
+    .D(eg_in_data[33]),
     .DE(_01242_),
     .Q(\egress_out[2].u_egress.ques.g_class[5].u_fifo.memory[2] [1]));
  sky130_fd_sc_hd__edfxtp_1 _25038_ (.CLK(clk),
-    .D(net54),
+    .D(eg_in_data[34]),
     .DE(_01242_),
     .Q(\egress_out[2].u_egress.ques.g_class[5].u_fifo.memory[2] [2]));
  sky130_fd_sc_hd__edfxtp_1 _25039_ (.CLK(clk),
@@ -64697,15 +64596,15 @@ module switch_top (clk,
     .DE(_01242_),
     .Q(\egress_out[2].u_egress.ques.g_class[5].u_fifo.memory[2] [15]));
  sky130_fd_sc_hd__edfxtp_1 _25052_ (.CLK(clk),
-    .D(net50),
+    .D(eg_in_data[32]),
     .DE(_01243_),
     .Q(\egress_out[2].u_egress.ques.g_class[5].u_fifo.memory[3] [0]));
  sky130_fd_sc_hd__edfxtp_1 _25053_ (.CLK(clk),
-    .D(net49),
+    .D(eg_in_data[33]),
     .DE(_01243_),
     .Q(\egress_out[2].u_egress.ques.g_class[5].u_fifo.memory[3] [1]));
  sky130_fd_sc_hd__edfxtp_1 _25054_ (.CLK(clk),
-    .D(net54),
+    .D(eg_in_data[34]),
     .DE(_01243_),
     .Q(\egress_out[2].u_egress.ques.g_class[5].u_fifo.memory[3] [2]));
  sky130_fd_sc_hd__edfxtp_1 _25055_ (.CLK(clk),
@@ -64761,15 +64660,15 @@ module switch_top (clk,
     .DE(_01243_),
     .Q(\egress_out[2].u_egress.ques.g_class[5].u_fifo.memory[3] [15]));
  sky130_fd_sc_hd__edfxtp_1 _25068_ (.CLK(clk),
-    .D(net50),
+    .D(eg_in_data[32]),
     .DE(_01244_),
     .Q(\egress_out[2].u_egress.ques.g_class[5].u_fifo.memory[4] [0]));
  sky130_fd_sc_hd__edfxtp_1 _25069_ (.CLK(clk),
-    .D(net49),
+    .D(eg_in_data[33]),
     .DE(_01244_),
     .Q(\egress_out[2].u_egress.ques.g_class[5].u_fifo.memory[4] [1]));
  sky130_fd_sc_hd__edfxtp_1 _25070_ (.CLK(clk),
-    .D(net54),
+    .D(eg_in_data[34]),
     .DE(_01244_),
     .Q(\egress_out[2].u_egress.ques.g_class[5].u_fifo.memory[4] [2]));
  sky130_fd_sc_hd__edfxtp_1 _25071_ (.CLK(clk),
@@ -64825,15 +64724,15 @@ module switch_top (clk,
     .DE(_01244_),
     .Q(\egress_out[2].u_egress.ques.g_class[5].u_fifo.memory[4] [15]));
  sky130_fd_sc_hd__edfxtp_1 _25084_ (.CLK(clk),
-    .D(net50),
+    .D(eg_in_data[32]),
     .DE(_01245_),
     .Q(\egress_out[2].u_egress.ques.g_class[5].u_fifo.memory[5] [0]));
  sky130_fd_sc_hd__edfxtp_1 _25085_ (.CLK(clk),
-    .D(net49),
+    .D(eg_in_data[33]),
     .DE(_01245_),
     .Q(\egress_out[2].u_egress.ques.g_class[5].u_fifo.memory[5] [1]));
  sky130_fd_sc_hd__edfxtp_1 _25086_ (.CLK(clk),
-    .D(net54),
+    .D(eg_in_data[34]),
     .DE(_01245_),
     .Q(\egress_out[2].u_egress.ques.g_class[5].u_fifo.memory[5] [2]));
  sky130_fd_sc_hd__edfxtp_1 _25087_ (.CLK(clk),
@@ -64889,15 +64788,15 @@ module switch_top (clk,
     .DE(_01245_),
     .Q(\egress_out[2].u_egress.ques.g_class[5].u_fifo.memory[5] [15]));
  sky130_fd_sc_hd__edfxtp_1 _25100_ (.CLK(clk),
-    .D(net50),
+    .D(eg_in_data[32]),
     .DE(_01246_),
     .Q(\egress_out[2].u_egress.ques.g_class[5].u_fifo.memory[6] [0]));
  sky130_fd_sc_hd__edfxtp_1 _25101_ (.CLK(clk),
-    .D(net49),
+    .D(eg_in_data[33]),
     .DE(_01246_),
     .Q(\egress_out[2].u_egress.ques.g_class[5].u_fifo.memory[6] [1]));
  sky130_fd_sc_hd__edfxtp_1 _25102_ (.CLK(clk),
-    .D(net54),
+    .D(eg_in_data[34]),
     .DE(_01246_),
     .Q(\egress_out[2].u_egress.ques.g_class[5].u_fifo.memory[6] [2]));
  sky130_fd_sc_hd__edfxtp_1 _25103_ (.CLK(clk),
@@ -64953,15 +64852,15 @@ module switch_top (clk,
     .DE(_01246_),
     .Q(\egress_out[2].u_egress.ques.g_class[5].u_fifo.memory[6] [15]));
  sky130_fd_sc_hd__edfxtp_1 _25116_ (.CLK(clk),
-    .D(net50),
+    .D(eg_in_data[32]),
     .DE(_01247_),
     .Q(\egress_out[2].u_egress.ques.g_class[5].u_fifo.memory[7] [0]));
  sky130_fd_sc_hd__edfxtp_1 _25117_ (.CLK(clk),
-    .D(net49),
+    .D(eg_in_data[33]),
     .DE(_01247_),
     .Q(\egress_out[2].u_egress.ques.g_class[5].u_fifo.memory[7] [1]));
  sky130_fd_sc_hd__edfxtp_1 _25118_ (.CLK(clk),
-    .D(net54),
+    .D(eg_in_data[34]),
     .DE(_01247_),
     .Q(\egress_out[2].u_egress.ques.g_class[5].u_fifo.memory[7] [2]));
  sky130_fd_sc_hd__edfxtp_1 _25119_ (.CLK(clk),
@@ -65017,15 +64916,15 @@ module switch_top (clk,
     .DE(_01247_),
     .Q(\egress_out[2].u_egress.ques.g_class[5].u_fifo.memory[7] [15]));
  sky130_fd_sc_hd__edfxtp_1 _25132_ (.CLK(clk),
-    .D(net50),
+    .D(eg_in_data[32]),
     .DE(_01232_),
     .Q(\egress_out[2].u_egress.ques.g_class[4].u_fifo.memory[0] [0]));
  sky130_fd_sc_hd__edfxtp_1 _25133_ (.CLK(clk),
-    .D(net49),
+    .D(eg_in_data[33]),
     .DE(_01232_),
     .Q(\egress_out[2].u_egress.ques.g_class[4].u_fifo.memory[0] [1]));
  sky130_fd_sc_hd__edfxtp_1 _25134_ (.CLK(clk),
-    .D(net54),
+    .D(eg_in_data[34]),
     .DE(_01232_),
     .Q(\egress_out[2].u_egress.ques.g_class[4].u_fifo.memory[0] [2]));
  sky130_fd_sc_hd__edfxtp_1 _25135_ (.CLK(clk),
@@ -65081,15 +64980,15 @@ module switch_top (clk,
     .DE(_01232_),
     .Q(\egress_out[2].u_egress.ques.g_class[4].u_fifo.memory[0] [15]));
  sky130_fd_sc_hd__edfxtp_1 _25148_ (.CLK(clk),
-    .D(net50),
+    .D(eg_in_data[32]),
     .DE(net7),
     .Q(\egress_out[2].u_egress.ques.g_class[4].u_fifo.memory[1] [0]));
  sky130_fd_sc_hd__edfxtp_1 _25149_ (.CLK(clk),
-    .D(net49),
+    .D(eg_in_data[33]),
     .DE(net7),
     .Q(\egress_out[2].u_egress.ques.g_class[4].u_fifo.memory[1] [1]));
  sky130_fd_sc_hd__edfxtp_1 _25150_ (.CLK(clk),
-    .D(net54),
+    .D(eg_in_data[34]),
     .DE(net7),
     .Q(\egress_out[2].u_egress.ques.g_class[4].u_fifo.memory[1] [2]));
  sky130_fd_sc_hd__edfxtp_1 _25151_ (.CLK(clk),
@@ -65145,15 +65044,15 @@ module switch_top (clk,
     .DE(_01233_),
     .Q(\egress_out[2].u_egress.ques.g_class[4].u_fifo.memory[1] [15]));
  sky130_fd_sc_hd__edfxtp_1 _25164_ (.CLK(clk),
-    .D(net50),
+    .D(eg_in_data[32]),
     .DE(_01234_),
     .Q(\egress_out[2].u_egress.ques.g_class[4].u_fifo.memory[2] [0]));
  sky130_fd_sc_hd__edfxtp_1 _25165_ (.CLK(clk),
-    .D(net49),
+    .D(eg_in_data[33]),
     .DE(_01234_),
     .Q(\egress_out[2].u_egress.ques.g_class[4].u_fifo.memory[2] [1]));
  sky130_fd_sc_hd__edfxtp_1 _25166_ (.CLK(clk),
-    .D(net54),
+    .D(eg_in_data[34]),
     .DE(_01234_),
     .Q(\egress_out[2].u_egress.ques.g_class[4].u_fifo.memory[2] [2]));
  sky130_fd_sc_hd__edfxtp_1 _25167_ (.CLK(clk),
@@ -65209,15 +65108,15 @@ module switch_top (clk,
     .DE(_01234_),
     .Q(\egress_out[2].u_egress.ques.g_class[4].u_fifo.memory[2] [15]));
  sky130_fd_sc_hd__edfxtp_1 _25180_ (.CLK(clk),
-    .D(net50),
+    .D(eg_in_data[32]),
     .DE(_01235_),
     .Q(\egress_out[2].u_egress.ques.g_class[4].u_fifo.memory[3] [0]));
  sky130_fd_sc_hd__edfxtp_1 _25181_ (.CLK(clk),
-    .D(net49),
+    .D(eg_in_data[33]),
     .DE(_01235_),
     .Q(\egress_out[2].u_egress.ques.g_class[4].u_fifo.memory[3] [1]));
  sky130_fd_sc_hd__edfxtp_1 _25182_ (.CLK(clk),
-    .D(net54),
+    .D(eg_in_data[34]),
     .DE(_01235_),
     .Q(\egress_out[2].u_egress.ques.g_class[4].u_fifo.memory[3] [2]));
  sky130_fd_sc_hd__edfxtp_1 _25183_ (.CLK(clk),
@@ -65273,15 +65172,15 @@ module switch_top (clk,
     .DE(_01235_),
     .Q(\egress_out[2].u_egress.ques.g_class[4].u_fifo.memory[3] [15]));
  sky130_fd_sc_hd__edfxtp_1 _25196_ (.CLK(clk),
-    .D(net50),
+    .D(eg_in_data[32]),
     .DE(_01236_),
     .Q(\egress_out[2].u_egress.ques.g_class[4].u_fifo.memory[4] [0]));
  sky130_fd_sc_hd__edfxtp_1 _25197_ (.CLK(clk),
-    .D(net49),
+    .D(eg_in_data[33]),
     .DE(_01236_),
     .Q(\egress_out[2].u_egress.ques.g_class[4].u_fifo.memory[4] [1]));
  sky130_fd_sc_hd__edfxtp_1 _25198_ (.CLK(clk),
-    .D(net54),
+    .D(eg_in_data[34]),
     .DE(_01236_),
     .Q(\egress_out[2].u_egress.ques.g_class[4].u_fifo.memory[4] [2]));
  sky130_fd_sc_hd__edfxtp_1 _25199_ (.CLK(clk),
@@ -65337,15 +65236,15 @@ module switch_top (clk,
     .DE(_01236_),
     .Q(\egress_out[2].u_egress.ques.g_class[4].u_fifo.memory[4] [15]));
  sky130_fd_sc_hd__edfxtp_1 _25212_ (.CLK(clk),
-    .D(net50),
+    .D(eg_in_data[32]),
     .DE(_01237_),
     .Q(\egress_out[2].u_egress.ques.g_class[4].u_fifo.memory[5] [0]));
  sky130_fd_sc_hd__edfxtp_1 _25213_ (.CLK(clk),
-    .D(net49),
+    .D(eg_in_data[33]),
     .DE(_01237_),
     .Q(\egress_out[2].u_egress.ques.g_class[4].u_fifo.memory[5] [1]));
  sky130_fd_sc_hd__edfxtp_1 _25214_ (.CLK(clk),
-    .D(net54),
+    .D(eg_in_data[34]),
     .DE(_01237_),
     .Q(\egress_out[2].u_egress.ques.g_class[4].u_fifo.memory[5] [2]));
  sky130_fd_sc_hd__edfxtp_1 _25215_ (.CLK(clk),
@@ -65401,15 +65300,15 @@ module switch_top (clk,
     .DE(_01237_),
     .Q(\egress_out[2].u_egress.ques.g_class[4].u_fifo.memory[5] [15]));
  sky130_fd_sc_hd__edfxtp_1 _25228_ (.CLK(clk),
-    .D(net50),
+    .D(eg_in_data[32]),
     .DE(_01238_),
     .Q(\egress_out[2].u_egress.ques.g_class[4].u_fifo.memory[6] [0]));
  sky130_fd_sc_hd__edfxtp_1 _25229_ (.CLK(clk),
-    .D(net49),
+    .D(eg_in_data[33]),
     .DE(_01238_),
     .Q(\egress_out[2].u_egress.ques.g_class[4].u_fifo.memory[6] [1]));
  sky130_fd_sc_hd__edfxtp_1 _25230_ (.CLK(clk),
-    .D(net54),
+    .D(eg_in_data[34]),
     .DE(_01238_),
     .Q(\egress_out[2].u_egress.ques.g_class[4].u_fifo.memory[6] [2]));
  sky130_fd_sc_hd__edfxtp_1 _25231_ (.CLK(clk),
@@ -65465,15 +65364,15 @@ module switch_top (clk,
     .DE(_01238_),
     .Q(\egress_out[2].u_egress.ques.g_class[4].u_fifo.memory[6] [15]));
  sky130_fd_sc_hd__edfxtp_1 _25244_ (.CLK(clk),
-    .D(net50),
+    .D(eg_in_data[32]),
     .DE(_01239_),
     .Q(\egress_out[2].u_egress.ques.g_class[4].u_fifo.memory[7] [0]));
  sky130_fd_sc_hd__edfxtp_1 _25245_ (.CLK(clk),
-    .D(net49),
+    .D(eg_in_data[33]),
     .DE(_01239_),
     .Q(\egress_out[2].u_egress.ques.g_class[4].u_fifo.memory[7] [1]));
  sky130_fd_sc_hd__edfxtp_1 _25246_ (.CLK(clk),
-    .D(net54),
+    .D(eg_in_data[34]),
     .DE(_01239_),
     .Q(\egress_out[2].u_egress.ques.g_class[4].u_fifo.memory[7] [2]));
  sky130_fd_sc_hd__edfxtp_1 _25247_ (.CLK(clk),
@@ -65529,15 +65428,15 @@ module switch_top (clk,
     .DE(_01239_),
     .Q(\egress_out[2].u_egress.ques.g_class[4].u_fifo.memory[7] [15]));
  sky130_fd_sc_hd__edfxtp_1 _25260_ (.CLK(clk),
-    .D(net136),
+    .D(eg_in_data[32]),
     .DE(net12),
     .Q(\egress_out[2].u_egress.ques.g_class[3].u_fifo.memory[0] [0]));
  sky130_fd_sc_hd__edfxtp_1 _25261_ (.CLK(clk),
-    .D(net74),
+    .D(eg_in_data[33]),
     .DE(net12),
     .Q(\egress_out[2].u_egress.ques.g_class[3].u_fifo.memory[0] [1]));
  sky130_fd_sc_hd__edfxtp_1 _25262_ (.CLK(clk),
-    .D(net54),
+    .D(eg_in_data[34]),
     .DE(net12),
     .Q(\egress_out[2].u_egress.ques.g_class[3].u_fifo.memory[0] [2]));
  sky130_fd_sc_hd__edfxtp_1 _25263_ (.CLK(clk),
@@ -65593,11 +65492,11 @@ module switch_top (clk,
     .DE(_01224_),
     .Q(\egress_out[2].u_egress.ques.g_class[3].u_fifo.memory[0] [15]));
  sky130_fd_sc_hd__edfxtp_1 _25276_ (.CLK(clk),
-    .D(net136),
+    .D(eg_in_data[32]),
     .DE(net3),
     .Q(\egress_out[2].u_egress.ques.g_class[3].u_fifo.memory[1] [0]));
  sky130_fd_sc_hd__edfxtp_1 _25277_ (.CLK(clk),
-    .D(net74),
+    .D(eg_in_data[33]),
     .DE(net3),
     .Q(\egress_out[2].u_egress.ques.g_class[3].u_fifo.memory[1] [1]));
  sky130_fd_sc_hd__edfxtp_1 _25278_ (.CLK(clk),
@@ -65657,36 +65556,36 @@ module switch_top (clk,
     .DE(_01225_),
     .Q(\egress_out[2].u_egress.ques.g_class[3].u_fifo.memory[1] [15]));
  sky130_fd_sc_hd__edfxtp_1 _25292_ (.CLK(clk),
-    .D(net136),
-    .DE(net73),
+    .D(eg_in_data[32]),
+    .DE(_01226_),
     .Q(\egress_out[2].u_egress.ques.g_class[3].u_fifo.memory[2] [0]));
  sky130_fd_sc_hd__edfxtp_1 _25293_ (.CLK(clk),
-    .D(net74),
-    .DE(net73),
+    .D(eg_in_data[33]),
+    .DE(_01226_),
     .Q(\egress_out[2].u_egress.ques.g_class[3].u_fifo.memory[2] [1]));
  sky130_fd_sc_hd__edfxtp_1 _25294_ (.CLK(clk),
     .D(eg_in_data[34]),
-    .DE(net73),
+    .DE(_01226_),
     .Q(\egress_out[2].u_egress.ques.g_class[3].u_fifo.memory[2] [2]));
  sky130_fd_sc_hd__edfxtp_1 _25295_ (.CLK(clk),
     .D(eg_in_data[35]),
-    .DE(net73),
+    .DE(_01226_),
     .Q(\egress_out[2].u_egress.ques.g_class[3].u_fifo.memory[2] [3]));
  sky130_fd_sc_hd__edfxtp_1 _25296_ (.CLK(clk),
     .D(eg_in_data[36]),
-    .DE(net73),
+    .DE(_01226_),
     .Q(\egress_out[2].u_egress.ques.g_class[3].u_fifo.memory[2] [4]));
  sky130_fd_sc_hd__edfxtp_1 _25297_ (.CLK(clk),
     .D(eg_in_data[37]),
-    .DE(net73),
+    .DE(_01226_),
     .Q(\egress_out[2].u_egress.ques.g_class[3].u_fifo.memory[2] [5]));
  sky130_fd_sc_hd__edfxtp_1 _25298_ (.CLK(clk),
     .D(eg_in_data[38]),
-    .DE(net73),
+    .DE(_01226_),
     .Q(\egress_out[2].u_egress.ques.g_class[3].u_fifo.memory[2] [6]));
  sky130_fd_sc_hd__edfxtp_1 _25299_ (.CLK(clk),
     .D(eg_in_data[39]),
-    .DE(net73),
+    .DE(_01226_),
     .Q(\egress_out[2].u_egress.ques.g_class[3].u_fifo.memory[2] [7]));
  sky130_fd_sc_hd__edfxtp_1 _25300_ (.CLK(clk),
     .D(eg_in_data[40]),
@@ -65721,11 +65620,11 @@ module switch_top (clk,
     .DE(_01226_),
     .Q(\egress_out[2].u_egress.ques.g_class[3].u_fifo.memory[2] [15]));
  sky130_fd_sc_hd__edfxtp_1 _25308_ (.CLK(clk),
-    .D(net136),
+    .D(eg_in_data[32]),
     .DE(_01227_),
     .Q(\egress_out[2].u_egress.ques.g_class[3].u_fifo.memory[3] [0]));
  sky130_fd_sc_hd__edfxtp_1 _25309_ (.CLK(clk),
-    .D(net74),
+    .D(eg_in_data[33]),
     .DE(_01227_),
     .Q(\egress_out[2].u_egress.ques.g_class[3].u_fifo.memory[3] [1]));
  sky130_fd_sc_hd__edfxtp_1 _25310_ (.CLK(clk),
@@ -65785,36 +65684,36 @@ module switch_top (clk,
     .DE(_01227_),
     .Q(\egress_out[2].u_egress.ques.g_class[3].u_fifo.memory[3] [15]));
  sky130_fd_sc_hd__edfxtp_1 _25324_ (.CLK(clk),
-    .D(net136),
-    .DE(net71),
+    .D(eg_in_data[32]),
+    .DE(_01228_),
     .Q(\egress_out[2].u_egress.ques.g_class[3].u_fifo.memory[4] [0]));
  sky130_fd_sc_hd__edfxtp_1 _25325_ (.CLK(clk),
-    .D(net74),
-    .DE(net71),
+    .D(eg_in_data[33]),
+    .DE(_01228_),
     .Q(\egress_out[2].u_egress.ques.g_class[3].u_fifo.memory[4] [1]));
  sky130_fd_sc_hd__edfxtp_1 _25326_ (.CLK(clk),
     .D(eg_in_data[34]),
-    .DE(net71),
+    .DE(_01228_),
     .Q(\egress_out[2].u_egress.ques.g_class[3].u_fifo.memory[4] [2]));
  sky130_fd_sc_hd__edfxtp_1 _25327_ (.CLK(clk),
     .D(eg_in_data[35]),
-    .DE(net71),
+    .DE(_01228_),
     .Q(\egress_out[2].u_egress.ques.g_class[3].u_fifo.memory[4] [3]));
  sky130_fd_sc_hd__edfxtp_1 _25328_ (.CLK(clk),
     .D(eg_in_data[36]),
-    .DE(net71),
+    .DE(_01228_),
     .Q(\egress_out[2].u_egress.ques.g_class[3].u_fifo.memory[4] [4]));
  sky130_fd_sc_hd__edfxtp_1 _25329_ (.CLK(clk),
     .D(eg_in_data[37]),
-    .DE(net71),
+    .DE(_01228_),
     .Q(\egress_out[2].u_egress.ques.g_class[3].u_fifo.memory[4] [5]));
  sky130_fd_sc_hd__edfxtp_1 _25330_ (.CLK(clk),
     .D(eg_in_data[38]),
-    .DE(net71),
+    .DE(_01228_),
     .Q(\egress_out[2].u_egress.ques.g_class[3].u_fifo.memory[4] [6]));
  sky130_fd_sc_hd__edfxtp_1 _25331_ (.CLK(clk),
     .D(eg_in_data[39]),
-    .DE(net71),
+    .DE(_01228_),
     .Q(\egress_out[2].u_egress.ques.g_class[3].u_fifo.memory[4] [7]));
  sky130_fd_sc_hd__edfxtp_1 _25332_ (.CLK(clk),
     .D(eg_in_data[40]),
@@ -65849,11 +65748,11 @@ module switch_top (clk,
     .DE(_01228_),
     .Q(\egress_out[2].u_egress.ques.g_class[3].u_fifo.memory[4] [15]));
  sky130_fd_sc_hd__edfxtp_1 _25340_ (.CLK(clk),
-    .D(net136),
+    .D(eg_in_data[32]),
     .DE(_01229_),
     .Q(\egress_out[2].u_egress.ques.g_class[3].u_fifo.memory[5] [0]));
  sky130_fd_sc_hd__edfxtp_1 _25341_ (.CLK(clk),
-    .D(net74),
+    .D(eg_in_data[33]),
     .DE(_01229_),
     .Q(\egress_out[2].u_egress.ques.g_class[3].u_fifo.memory[5] [1]));
  sky130_fd_sc_hd__edfxtp_1 _25342_ (.CLK(clk),
@@ -65913,36 +65812,36 @@ module switch_top (clk,
     .DE(_01229_),
     .Q(\egress_out[2].u_egress.ques.g_class[3].u_fifo.memory[5] [15]));
  sky130_fd_sc_hd__edfxtp_1 _25356_ (.CLK(clk),
-    .D(net136),
-    .DE(net72),
+    .D(eg_in_data[32]),
+    .DE(_01230_),
     .Q(\egress_out[2].u_egress.ques.g_class[3].u_fifo.memory[6] [0]));
  sky130_fd_sc_hd__edfxtp_1 _25357_ (.CLK(clk),
-    .D(net74),
-    .DE(net72),
+    .D(eg_in_data[33]),
+    .DE(_01230_),
     .Q(\egress_out[2].u_egress.ques.g_class[3].u_fifo.memory[6] [1]));
  sky130_fd_sc_hd__edfxtp_1 _25358_ (.CLK(clk),
     .D(eg_in_data[34]),
-    .DE(net72),
+    .DE(_01230_),
     .Q(\egress_out[2].u_egress.ques.g_class[3].u_fifo.memory[6] [2]));
  sky130_fd_sc_hd__edfxtp_1 _25359_ (.CLK(clk),
     .D(eg_in_data[35]),
-    .DE(net72),
+    .DE(_01230_),
     .Q(\egress_out[2].u_egress.ques.g_class[3].u_fifo.memory[6] [3]));
  sky130_fd_sc_hd__edfxtp_1 _25360_ (.CLK(clk),
     .D(eg_in_data[36]),
-    .DE(net72),
+    .DE(_01230_),
     .Q(\egress_out[2].u_egress.ques.g_class[3].u_fifo.memory[6] [4]));
  sky130_fd_sc_hd__edfxtp_1 _25361_ (.CLK(clk),
     .D(eg_in_data[37]),
-    .DE(net72),
+    .DE(_01230_),
     .Q(\egress_out[2].u_egress.ques.g_class[3].u_fifo.memory[6] [5]));
  sky130_fd_sc_hd__edfxtp_1 _25362_ (.CLK(clk),
     .D(eg_in_data[38]),
-    .DE(net72),
+    .DE(_01230_),
     .Q(\egress_out[2].u_egress.ques.g_class[3].u_fifo.memory[6] [6]));
  sky130_fd_sc_hd__edfxtp_1 _25363_ (.CLK(clk),
     .D(eg_in_data[39]),
-    .DE(net72),
+    .DE(_01230_),
     .Q(\egress_out[2].u_egress.ques.g_class[3].u_fifo.memory[6] [7]));
  sky130_fd_sc_hd__edfxtp_1 _25364_ (.CLK(clk),
     .D(eg_in_data[40]),
@@ -65977,11 +65876,11 @@ module switch_top (clk,
     .DE(_01230_),
     .Q(\egress_out[2].u_egress.ques.g_class[3].u_fifo.memory[6] [15]));
  sky130_fd_sc_hd__edfxtp_1 _25372_ (.CLK(clk),
-    .D(net136),
+    .D(eg_in_data[32]),
     .DE(_01231_),
     .Q(\egress_out[2].u_egress.ques.g_class[3].u_fifo.memory[7] [0]));
  sky130_fd_sc_hd__edfxtp_1 _25373_ (.CLK(clk),
-    .D(net74),
+    .D(eg_in_data[33]),
     .DE(_01231_),
     .Q(\egress_out[2].u_egress.ques.g_class[3].u_fifo.memory[7] [1]));
  sky130_fd_sc_hd__edfxtp_1 _25374_ (.CLK(clk),
@@ -66041,11 +65940,11 @@ module switch_top (clk,
     .DE(_01231_),
     .Q(\egress_out[2].u_egress.ques.g_class[3].u_fifo.memory[7] [15]));
  sky130_fd_sc_hd__edfxtp_1 _25388_ (.CLK(clk),
-    .D(net136),
+    .D(eg_in_data[32]),
     .DE(_01216_),
     .Q(\egress_out[2].u_egress.ques.g_class[2].u_fifo.memory[0] [0]));
  sky130_fd_sc_hd__edfxtp_1 _25389_ (.CLK(clk),
-    .D(net74),
+    .D(eg_in_data[33]),
     .DE(_01216_),
     .Q(\egress_out[2].u_egress.ques.g_class[2].u_fifo.memory[0] [1]));
  sky130_fd_sc_hd__edfxtp_1 _25390_ (.CLK(clk),
@@ -66105,11 +66004,11 @@ module switch_top (clk,
     .DE(_01216_),
     .Q(\egress_out[2].u_egress.ques.g_class[2].u_fifo.memory[0] [15]));
  sky130_fd_sc_hd__edfxtp_1 _25404_ (.CLK(clk),
-    .D(net136),
+    .D(eg_in_data[32]),
     .DE(net2),
     .Q(\egress_out[2].u_egress.ques.g_class[2].u_fifo.memory[1] [0]));
  sky130_fd_sc_hd__edfxtp_1 _25405_ (.CLK(clk),
-    .D(net74),
+    .D(eg_in_data[33]),
     .DE(net2),
     .Q(\egress_out[2].u_egress.ques.g_class[2].u_fifo.memory[1] [1]));
  sky130_fd_sc_hd__edfxtp_1 _25406_ (.CLK(clk),
@@ -66169,36 +66068,36 @@ module switch_top (clk,
     .DE(_01217_),
     .Q(\egress_out[2].u_egress.ques.g_class[2].u_fifo.memory[1] [15]));
  sky130_fd_sc_hd__edfxtp_1 _25420_ (.CLK(clk),
-    .D(net136),
-    .DE(net111),
+    .D(eg_in_data[32]),
+    .DE(_01218_),
     .Q(\egress_out[2].u_egress.ques.g_class[2].u_fifo.memory[2] [0]));
  sky130_fd_sc_hd__edfxtp_1 _25421_ (.CLK(clk),
-    .D(net74),
-    .DE(net111),
+    .D(eg_in_data[33]),
+    .DE(_01218_),
     .Q(\egress_out[2].u_egress.ques.g_class[2].u_fifo.memory[2] [1]));
  sky130_fd_sc_hd__edfxtp_1 _25422_ (.CLK(clk),
     .D(eg_in_data[34]),
-    .DE(net111),
+    .DE(_01218_),
     .Q(\egress_out[2].u_egress.ques.g_class[2].u_fifo.memory[2] [2]));
  sky130_fd_sc_hd__edfxtp_1 _25423_ (.CLK(clk),
     .D(eg_in_data[35]),
-    .DE(net111),
+    .DE(_01218_),
     .Q(\egress_out[2].u_egress.ques.g_class[2].u_fifo.memory[2] [3]));
  sky130_fd_sc_hd__edfxtp_1 _25424_ (.CLK(clk),
     .D(eg_in_data[36]),
-    .DE(net111),
+    .DE(_01218_),
     .Q(\egress_out[2].u_egress.ques.g_class[2].u_fifo.memory[2] [4]));
  sky130_fd_sc_hd__edfxtp_1 _25425_ (.CLK(clk),
     .D(eg_in_data[37]),
-    .DE(net111),
+    .DE(_01218_),
     .Q(\egress_out[2].u_egress.ques.g_class[2].u_fifo.memory[2] [5]));
  sky130_fd_sc_hd__edfxtp_1 _25426_ (.CLK(clk),
     .D(eg_in_data[38]),
-    .DE(net111),
+    .DE(_01218_),
     .Q(\egress_out[2].u_egress.ques.g_class[2].u_fifo.memory[2] [6]));
  sky130_fd_sc_hd__edfxtp_1 _25427_ (.CLK(clk),
     .D(eg_in_data[39]),
-    .DE(net111),
+    .DE(_01218_),
     .Q(\egress_out[2].u_egress.ques.g_class[2].u_fifo.memory[2] [7]));
  sky130_fd_sc_hd__edfxtp_1 _25428_ (.CLK(clk),
     .D(eg_in_data[40]),
@@ -66233,11 +66132,11 @@ module switch_top (clk,
     .DE(_01218_),
     .Q(\egress_out[2].u_egress.ques.g_class[2].u_fifo.memory[2] [15]));
  sky130_fd_sc_hd__edfxtp_1 _25436_ (.CLK(clk),
-    .D(net136),
+    .D(eg_in_data[32]),
     .DE(_01219_),
     .Q(\egress_out[2].u_egress.ques.g_class[2].u_fifo.memory[3] [0]));
  sky130_fd_sc_hd__edfxtp_1 _25437_ (.CLK(clk),
-    .D(net74),
+    .D(eg_in_data[33]),
     .DE(_01219_),
     .Q(\egress_out[2].u_egress.ques.g_class[2].u_fifo.memory[3] [1]));
  sky130_fd_sc_hd__edfxtp_1 _25438_ (.CLK(clk),
@@ -66297,36 +66196,36 @@ module switch_top (clk,
     .DE(_01219_),
     .Q(\egress_out[2].u_egress.ques.g_class[2].u_fifo.memory[3] [15]));
  sky130_fd_sc_hd__edfxtp_1 _25452_ (.CLK(clk),
-    .D(net136),
-    .DE(net108),
+    .D(eg_in_data[32]),
+    .DE(_01220_),
     .Q(\egress_out[2].u_egress.ques.g_class[2].u_fifo.memory[4] [0]));
  sky130_fd_sc_hd__edfxtp_1 _25453_ (.CLK(clk),
-    .D(net74),
-    .DE(net108),
+    .D(eg_in_data[33]),
+    .DE(_01220_),
     .Q(\egress_out[2].u_egress.ques.g_class[2].u_fifo.memory[4] [1]));
  sky130_fd_sc_hd__edfxtp_1 _25454_ (.CLK(clk),
     .D(eg_in_data[34]),
-    .DE(net108),
+    .DE(_01220_),
     .Q(\egress_out[2].u_egress.ques.g_class[2].u_fifo.memory[4] [2]));
  sky130_fd_sc_hd__edfxtp_1 _25455_ (.CLK(clk),
     .D(eg_in_data[35]),
-    .DE(net108),
+    .DE(_01220_),
     .Q(\egress_out[2].u_egress.ques.g_class[2].u_fifo.memory[4] [3]));
  sky130_fd_sc_hd__edfxtp_1 _25456_ (.CLK(clk),
     .D(eg_in_data[36]),
-    .DE(net108),
+    .DE(_01220_),
     .Q(\egress_out[2].u_egress.ques.g_class[2].u_fifo.memory[4] [4]));
  sky130_fd_sc_hd__edfxtp_1 _25457_ (.CLK(clk),
     .D(eg_in_data[37]),
-    .DE(net108),
+    .DE(_01220_),
     .Q(\egress_out[2].u_egress.ques.g_class[2].u_fifo.memory[4] [5]));
  sky130_fd_sc_hd__edfxtp_1 _25458_ (.CLK(clk),
     .D(eg_in_data[38]),
-    .DE(net108),
+    .DE(_01220_),
     .Q(\egress_out[2].u_egress.ques.g_class[2].u_fifo.memory[4] [6]));
  sky130_fd_sc_hd__edfxtp_1 _25459_ (.CLK(clk),
     .D(eg_in_data[39]),
-    .DE(net108),
+    .DE(_01220_),
     .Q(\egress_out[2].u_egress.ques.g_class[2].u_fifo.memory[4] [7]));
  sky130_fd_sc_hd__edfxtp_1 _25460_ (.CLK(clk),
     .D(eg_in_data[40]),
@@ -66361,11 +66260,11 @@ module switch_top (clk,
     .DE(_01220_),
     .Q(\egress_out[2].u_egress.ques.g_class[2].u_fifo.memory[4] [15]));
  sky130_fd_sc_hd__edfxtp_1 _25468_ (.CLK(clk),
-    .D(net136),
+    .D(eg_in_data[32]),
     .DE(_01221_),
     .Q(\egress_out[2].u_egress.ques.g_class[2].u_fifo.memory[5] [0]));
  sky130_fd_sc_hd__edfxtp_1 _25469_ (.CLK(clk),
-    .D(net74),
+    .D(eg_in_data[33]),
     .DE(_01221_),
     .Q(\egress_out[2].u_egress.ques.g_class[2].u_fifo.memory[5] [1]));
  sky130_fd_sc_hd__edfxtp_1 _25470_ (.CLK(clk),
@@ -66425,36 +66324,36 @@ module switch_top (clk,
     .DE(_01221_),
     .Q(\egress_out[2].u_egress.ques.g_class[2].u_fifo.memory[5] [15]));
  sky130_fd_sc_hd__edfxtp_1 _25484_ (.CLK(clk),
-    .D(net136),
-    .DE(net110),
+    .D(eg_in_data[32]),
+    .DE(_01222_),
     .Q(\egress_out[2].u_egress.ques.g_class[2].u_fifo.memory[6] [0]));
  sky130_fd_sc_hd__edfxtp_1 _25485_ (.CLK(clk),
-    .D(net74),
-    .DE(net110),
+    .D(eg_in_data[33]),
+    .DE(_01222_),
     .Q(\egress_out[2].u_egress.ques.g_class[2].u_fifo.memory[6] [1]));
  sky130_fd_sc_hd__edfxtp_1 _25486_ (.CLK(clk),
     .D(eg_in_data[34]),
-    .DE(net110),
+    .DE(_01222_),
     .Q(\egress_out[2].u_egress.ques.g_class[2].u_fifo.memory[6] [2]));
  sky130_fd_sc_hd__edfxtp_1 _25487_ (.CLK(clk),
     .D(eg_in_data[35]),
-    .DE(net110),
+    .DE(_01222_),
     .Q(\egress_out[2].u_egress.ques.g_class[2].u_fifo.memory[6] [3]));
  sky130_fd_sc_hd__edfxtp_1 _25488_ (.CLK(clk),
     .D(eg_in_data[36]),
-    .DE(net110),
+    .DE(_01222_),
     .Q(\egress_out[2].u_egress.ques.g_class[2].u_fifo.memory[6] [4]));
  sky130_fd_sc_hd__edfxtp_1 _25489_ (.CLK(clk),
     .D(eg_in_data[37]),
-    .DE(net110),
+    .DE(_01222_),
     .Q(\egress_out[2].u_egress.ques.g_class[2].u_fifo.memory[6] [5]));
  sky130_fd_sc_hd__edfxtp_1 _25490_ (.CLK(clk),
     .D(eg_in_data[38]),
-    .DE(net110),
+    .DE(_01222_),
     .Q(\egress_out[2].u_egress.ques.g_class[2].u_fifo.memory[6] [6]));
  sky130_fd_sc_hd__edfxtp_1 _25491_ (.CLK(clk),
     .D(eg_in_data[39]),
-    .DE(net110),
+    .DE(_01222_),
     .Q(\egress_out[2].u_egress.ques.g_class[2].u_fifo.memory[6] [7]));
  sky130_fd_sc_hd__edfxtp_1 _25492_ (.CLK(clk),
     .D(eg_in_data[40]),
@@ -66489,11 +66388,11 @@ module switch_top (clk,
     .DE(_01222_),
     .Q(\egress_out[2].u_egress.ques.g_class[2].u_fifo.memory[6] [15]));
  sky130_fd_sc_hd__edfxtp_1 _25500_ (.CLK(clk),
-    .D(net136),
+    .D(eg_in_data[32]),
     .DE(_01223_),
     .Q(\egress_out[2].u_egress.ques.g_class[2].u_fifo.memory[7] [0]));
  sky130_fd_sc_hd__edfxtp_1 _25501_ (.CLK(clk),
-    .D(net74),
+    .D(eg_in_data[33]),
     .DE(_01223_),
     .Q(\egress_out[2].u_egress.ques.g_class[2].u_fifo.memory[7] [1]));
  sky130_fd_sc_hd__edfxtp_1 _25502_ (.CLK(clk),
@@ -66681,11 +66580,11 @@ module switch_top (clk,
     .DE(_01358_),
     .Q(\g_in[0].u_voq.g_voq[3].u_fifo.memory[6] [15]));
  sky130_fd_sc_hd__edfxtp_1 _25548_ (.CLK(clk),
-    .D(net136),
+    .D(eg_in_data[32]),
     .DE(_01208_),
     .Q(\egress_out[2].u_egress.ques.g_class[1].u_fifo.memory[0] [0]));
  sky130_fd_sc_hd__edfxtp_1 _25549_ (.CLK(clk),
-    .D(net74),
+    .D(eg_in_data[33]),
     .DE(_01208_),
     .Q(\egress_out[2].u_egress.ques.g_class[1].u_fifo.memory[0] [1]));
  sky130_fd_sc_hd__edfxtp_1 _25550_ (.CLK(clk),
@@ -66746,35 +66645,35 @@ module switch_top (clk,
     .Q(\egress_out[2].u_egress.ques.g_class[1].u_fifo.memory[0] [15]));
  sky130_fd_sc_hd__edfxtp_1 _25564_ (.CLK(clk),
     .D(eg_in_data[32]),
-    .DE(net27),
+    .DE(_01209_),
     .Q(\egress_out[2].u_egress.ques.g_class[1].u_fifo.memory[1] [0]));
  sky130_fd_sc_hd__edfxtp_1 _25565_ (.CLK(clk),
     .D(eg_in_data[33]),
-    .DE(net27),
+    .DE(_01209_),
     .Q(\egress_out[2].u_egress.ques.g_class[1].u_fifo.memory[1] [1]));
  sky130_fd_sc_hd__edfxtp_1 _25566_ (.CLK(clk),
     .D(eg_in_data[34]),
-    .DE(net27),
+    .DE(_01209_),
     .Q(\egress_out[2].u_egress.ques.g_class[1].u_fifo.memory[1] [2]));
  sky130_fd_sc_hd__edfxtp_1 _25567_ (.CLK(clk),
     .D(eg_in_data[35]),
-    .DE(net27),
+    .DE(_01209_),
     .Q(\egress_out[2].u_egress.ques.g_class[1].u_fifo.memory[1] [3]));
  sky130_fd_sc_hd__edfxtp_1 _25568_ (.CLK(clk),
     .D(eg_in_data[36]),
-    .DE(net27),
+    .DE(_01209_),
     .Q(\egress_out[2].u_egress.ques.g_class[1].u_fifo.memory[1] [4]));
  sky130_fd_sc_hd__edfxtp_1 _25569_ (.CLK(clk),
     .D(eg_in_data[37]),
-    .DE(net27),
+    .DE(_01209_),
     .Q(\egress_out[2].u_egress.ques.g_class[1].u_fifo.memory[1] [5]));
  sky130_fd_sc_hd__edfxtp_1 _25570_ (.CLK(clk),
     .D(eg_in_data[38]),
-    .DE(net27),
+    .DE(_01209_),
     .Q(\egress_out[2].u_egress.ques.g_class[1].u_fifo.memory[1] [6]));
  sky130_fd_sc_hd__edfxtp_1 _25571_ (.CLK(clk),
     .D(eg_in_data[39]),
-    .DE(net27),
+    .DE(_01209_),
     .Q(\egress_out[2].u_egress.ques.g_class[1].u_fifo.memory[1] [7]));
  sky130_fd_sc_hd__edfxtp_1 _25572_ (.CLK(clk),
     .D(eg_in_data[40]),
@@ -66810,35 +66709,35 @@ module switch_top (clk,
     .Q(\egress_out[2].u_egress.ques.g_class[1].u_fifo.memory[1] [15]));
  sky130_fd_sc_hd__edfxtp_1 _25580_ (.CLK(clk),
     .D(eg_in_data[32]),
-    .DE(net92),
+    .DE(_01210_),
     .Q(\egress_out[2].u_egress.ques.g_class[1].u_fifo.memory[2] [0]));
  sky130_fd_sc_hd__edfxtp_1 _25581_ (.CLK(clk),
     .D(eg_in_data[33]),
-    .DE(net92),
+    .DE(_01210_),
     .Q(\egress_out[2].u_egress.ques.g_class[1].u_fifo.memory[2] [1]));
  sky130_fd_sc_hd__edfxtp_1 _25582_ (.CLK(clk),
     .D(eg_in_data[34]),
-    .DE(net92),
+    .DE(_01210_),
     .Q(\egress_out[2].u_egress.ques.g_class[1].u_fifo.memory[2] [2]));
  sky130_fd_sc_hd__edfxtp_1 _25583_ (.CLK(clk),
     .D(eg_in_data[35]),
-    .DE(net92),
+    .DE(_01210_),
     .Q(\egress_out[2].u_egress.ques.g_class[1].u_fifo.memory[2] [3]));
  sky130_fd_sc_hd__edfxtp_1 _25584_ (.CLK(clk),
     .D(eg_in_data[36]),
-    .DE(net92),
+    .DE(_01210_),
     .Q(\egress_out[2].u_egress.ques.g_class[1].u_fifo.memory[2] [4]));
  sky130_fd_sc_hd__edfxtp_1 _25585_ (.CLK(clk),
     .D(eg_in_data[37]),
-    .DE(net92),
+    .DE(_01210_),
     .Q(\egress_out[2].u_egress.ques.g_class[1].u_fifo.memory[2] [5]));
  sky130_fd_sc_hd__edfxtp_1 _25586_ (.CLK(clk),
     .D(eg_in_data[38]),
-    .DE(net92),
+    .DE(_01210_),
     .Q(\egress_out[2].u_egress.ques.g_class[1].u_fifo.memory[2] [6]));
  sky130_fd_sc_hd__edfxtp_1 _25587_ (.CLK(clk),
     .D(eg_in_data[39]),
-    .DE(net92),
+    .DE(_01210_),
     .Q(\egress_out[2].u_egress.ques.g_class[1].u_fifo.memory[2] [7]));
  sky130_fd_sc_hd__edfxtp_1 _25588_ (.CLK(clk),
     .D(eg_in_data[40]),
@@ -66938,35 +66837,35 @@ module switch_top (clk,
     .Q(\egress_out[2].u_egress.ques.g_class[1].u_fifo.memory[3] [15]));
  sky130_fd_sc_hd__edfxtp_1 _25612_ (.CLK(clk),
     .D(eg_in_data[32]),
-    .DE(net91),
+    .DE(_01212_),
     .Q(\egress_out[2].u_egress.ques.g_class[1].u_fifo.memory[4] [0]));
  sky130_fd_sc_hd__edfxtp_1 _25613_ (.CLK(clk),
     .D(eg_in_data[33]),
-    .DE(net91),
+    .DE(_01212_),
     .Q(\egress_out[2].u_egress.ques.g_class[1].u_fifo.memory[4] [1]));
  sky130_fd_sc_hd__edfxtp_1 _25614_ (.CLK(clk),
     .D(eg_in_data[34]),
-    .DE(net91),
+    .DE(_01212_),
     .Q(\egress_out[2].u_egress.ques.g_class[1].u_fifo.memory[4] [2]));
  sky130_fd_sc_hd__edfxtp_1 _25615_ (.CLK(clk),
     .D(eg_in_data[35]),
-    .DE(net91),
+    .DE(_01212_),
     .Q(\egress_out[2].u_egress.ques.g_class[1].u_fifo.memory[4] [3]));
  sky130_fd_sc_hd__edfxtp_1 _25616_ (.CLK(clk),
     .D(eg_in_data[36]),
-    .DE(net91),
+    .DE(_01212_),
     .Q(\egress_out[2].u_egress.ques.g_class[1].u_fifo.memory[4] [4]));
  sky130_fd_sc_hd__edfxtp_1 _25617_ (.CLK(clk),
     .D(eg_in_data[37]),
-    .DE(net91),
+    .DE(_01212_),
     .Q(\egress_out[2].u_egress.ques.g_class[1].u_fifo.memory[4] [5]));
  sky130_fd_sc_hd__edfxtp_1 _25618_ (.CLK(clk),
     .D(eg_in_data[38]),
-    .DE(net91),
+    .DE(_01212_),
     .Q(\egress_out[2].u_egress.ques.g_class[1].u_fifo.memory[4] [6]));
  sky130_fd_sc_hd__edfxtp_1 _25619_ (.CLK(clk),
     .D(eg_in_data[39]),
-    .DE(net91),
+    .DE(_01212_),
     .Q(\egress_out[2].u_egress.ques.g_class[1].u_fifo.memory[4] [7]));
  sky130_fd_sc_hd__edfxtp_1 _25620_ (.CLK(clk),
     .D(eg_in_data[40]),
@@ -67066,35 +66965,35 @@ module switch_top (clk,
     .Q(\egress_out[2].u_egress.ques.g_class[1].u_fifo.memory[5] [15]));
  sky130_fd_sc_hd__edfxtp_1 _25644_ (.CLK(clk),
     .D(eg_in_data[32]),
-    .DE(net93),
+    .DE(_01214_),
     .Q(\egress_out[2].u_egress.ques.g_class[1].u_fifo.memory[6] [0]));
  sky130_fd_sc_hd__edfxtp_1 _25645_ (.CLK(clk),
     .D(eg_in_data[33]),
-    .DE(net93),
+    .DE(_01214_),
     .Q(\egress_out[2].u_egress.ques.g_class[1].u_fifo.memory[6] [1]));
  sky130_fd_sc_hd__edfxtp_1 _25646_ (.CLK(clk),
     .D(eg_in_data[34]),
-    .DE(net93),
+    .DE(_01214_),
     .Q(\egress_out[2].u_egress.ques.g_class[1].u_fifo.memory[6] [2]));
  sky130_fd_sc_hd__edfxtp_1 _25647_ (.CLK(clk),
     .D(eg_in_data[35]),
-    .DE(net93),
+    .DE(_01214_),
     .Q(\egress_out[2].u_egress.ques.g_class[1].u_fifo.memory[6] [3]));
  sky130_fd_sc_hd__edfxtp_1 _25648_ (.CLK(clk),
     .D(eg_in_data[36]),
-    .DE(net93),
+    .DE(_01214_),
     .Q(\egress_out[2].u_egress.ques.g_class[1].u_fifo.memory[6] [4]));
  sky130_fd_sc_hd__edfxtp_1 _25649_ (.CLK(clk),
     .D(eg_in_data[37]),
-    .DE(net93),
+    .DE(_01214_),
     .Q(\egress_out[2].u_egress.ques.g_class[1].u_fifo.memory[6] [5]));
  sky130_fd_sc_hd__edfxtp_1 _25650_ (.CLK(clk),
     .D(eg_in_data[38]),
-    .DE(net93),
+    .DE(_01214_),
     .Q(\egress_out[2].u_egress.ques.g_class[1].u_fifo.memory[6] [6]));
  sky130_fd_sc_hd__edfxtp_1 _25651_ (.CLK(clk),
     .D(eg_in_data[39]),
-    .DE(net93),
+    .DE(_01214_),
     .Q(\egress_out[2].u_egress.ques.g_class[1].u_fifo.memory[6] [7]));
  sky130_fd_sc_hd__edfxtp_1 _25652_ (.CLK(clk),
     .D(eg_in_data[40]),
@@ -67386,35 +67285,35 @@ module switch_top (clk,
     .Q(\g_in[0].u_voq.g_voq[3].u_fifo.memory[3] [15]));
  sky130_fd_sc_hd__edfxtp_1 _25724_ (.CLK(clk),
     .D(eg_in_data[32]),
-    .DE(net31),
+    .DE(_01200_),
     .Q(\egress_out[2].u_egress.ques.g_class[0].u_fifo.memory[0] [0]));
  sky130_fd_sc_hd__edfxtp_1 _25725_ (.CLK(clk),
     .D(eg_in_data[33]),
-    .DE(net31),
+    .DE(_01200_),
     .Q(\egress_out[2].u_egress.ques.g_class[0].u_fifo.memory[0] [1]));
  sky130_fd_sc_hd__edfxtp_1 _25726_ (.CLK(clk),
     .D(eg_in_data[34]),
-    .DE(net31),
+    .DE(_01200_),
     .Q(\egress_out[2].u_egress.ques.g_class[0].u_fifo.memory[0] [2]));
  sky130_fd_sc_hd__edfxtp_1 _25727_ (.CLK(clk),
     .D(eg_in_data[35]),
-    .DE(net31),
+    .DE(_01200_),
     .Q(\egress_out[2].u_egress.ques.g_class[0].u_fifo.memory[0] [3]));
  sky130_fd_sc_hd__edfxtp_1 _25728_ (.CLK(clk),
     .D(eg_in_data[36]),
-    .DE(net31),
+    .DE(_01200_),
     .Q(\egress_out[2].u_egress.ques.g_class[0].u_fifo.memory[0] [4]));
  sky130_fd_sc_hd__edfxtp_1 _25729_ (.CLK(clk),
     .D(eg_in_data[37]),
-    .DE(net31),
+    .DE(_01200_),
     .Q(\egress_out[2].u_egress.ques.g_class[0].u_fifo.memory[0] [5]));
  sky130_fd_sc_hd__edfxtp_1 _25730_ (.CLK(clk),
     .D(eg_in_data[38]),
-    .DE(net31),
+    .DE(_01200_),
     .Q(\egress_out[2].u_egress.ques.g_class[0].u_fifo.memory[0] [6]));
  sky130_fd_sc_hd__edfxtp_1 _25731_ (.CLK(clk),
     .D(eg_in_data[39]),
-    .DE(net31),
+    .DE(_01200_),
     .Q(\egress_out[2].u_egress.ques.g_class[0].u_fifo.memory[0] [7]));
  sky130_fd_sc_hd__edfxtp_1 _25732_ (.CLK(clk),
     .D(eg_in_data[40]),
@@ -67450,35 +67349,35 @@ module switch_top (clk,
     .Q(\egress_out[2].u_egress.ques.g_class[0].u_fifo.memory[0] [15]));
  sky130_fd_sc_hd__edfxtp_1 _25740_ (.CLK(clk),
     .D(eg_in_data[32]),
-    .DE(net21),
+    .DE(_01201_),
     .Q(\egress_out[2].u_egress.ques.g_class[0].u_fifo.memory[1] [0]));
  sky130_fd_sc_hd__edfxtp_1 _25741_ (.CLK(clk),
     .D(eg_in_data[33]),
-    .DE(net21),
+    .DE(_01201_),
     .Q(\egress_out[2].u_egress.ques.g_class[0].u_fifo.memory[1] [1]));
  sky130_fd_sc_hd__edfxtp_1 _25742_ (.CLK(clk),
     .D(eg_in_data[34]),
-    .DE(net21),
+    .DE(_01201_),
     .Q(\egress_out[2].u_egress.ques.g_class[0].u_fifo.memory[1] [2]));
  sky130_fd_sc_hd__edfxtp_1 _25743_ (.CLK(clk),
     .D(eg_in_data[35]),
-    .DE(net21),
+    .DE(_01201_),
     .Q(\egress_out[2].u_egress.ques.g_class[0].u_fifo.memory[1] [3]));
  sky130_fd_sc_hd__edfxtp_1 _25744_ (.CLK(clk),
     .D(eg_in_data[36]),
-    .DE(net21),
+    .DE(_01201_),
     .Q(\egress_out[2].u_egress.ques.g_class[0].u_fifo.memory[1] [4]));
  sky130_fd_sc_hd__edfxtp_1 _25745_ (.CLK(clk),
     .D(eg_in_data[37]),
-    .DE(net21),
+    .DE(_01201_),
     .Q(\egress_out[2].u_egress.ques.g_class[0].u_fifo.memory[1] [5]));
  sky130_fd_sc_hd__edfxtp_1 _25746_ (.CLK(clk),
     .D(eg_in_data[38]),
-    .DE(net21),
+    .DE(_01201_),
     .Q(\egress_out[2].u_egress.ques.g_class[0].u_fifo.memory[1] [6]));
  sky130_fd_sc_hd__edfxtp_1 _25747_ (.CLK(clk),
     .D(eg_in_data[39]),
-    .DE(net21),
+    .DE(_01201_),
     .Q(\egress_out[2].u_egress.ques.g_class[0].u_fifo.memory[1] [7]));
  sky130_fd_sc_hd__edfxtp_1 _25748_ (.CLK(clk),
     .D(eg_in_data[40]),
@@ -68089,15 +67988,15 @@ module switch_top (clk,
     .DE(_01352_),
     .Q(\g_in[0].u_voq.g_voq[3].u_fifo.memory[0] [15]));
  sky130_fd_sc_hd__edfxtp_1 _25900_ (.CLK(clk),
-    .D(net42),
+    .D(eg_in_data[16]),
     .DE(_01192_),
     .Q(\egress_out[1].u_egress.ques.g_class[7].u_fifo.memory[0] [0]));
  sky130_fd_sc_hd__edfxtp_1 _25901_ (.CLK(clk),
-    .D(net63),
+    .D(eg_in_data[17]),
     .DE(_01192_),
     .Q(\egress_out[1].u_egress.ques.g_class[7].u_fifo.memory[0] [1]));
  sky130_fd_sc_hd__edfxtp_1 _25902_ (.CLK(clk),
-    .D(net40),
+    .D(eg_in_data[18]),
     .DE(_01192_),
     .Q(\egress_out[1].u_egress.ques.g_class[7].u_fifo.memory[0] [2]));
  sky130_fd_sc_hd__edfxtp_1 _25903_ (.CLK(clk),
@@ -68153,36 +68052,36 @@ module switch_top (clk,
     .DE(_01192_),
     .Q(\egress_out[1].u_egress.ques.g_class[7].u_fifo.memory[0] [15]));
  sky130_fd_sc_hd__edfxtp_1 _25916_ (.CLK(clk),
-    .D(net42),
-    .DE(net95),
+    .D(eg_in_data[16]),
+    .DE(_01193_),
     .Q(\egress_out[1].u_egress.ques.g_class[7].u_fifo.memory[1] [0]));
  sky130_fd_sc_hd__edfxtp_1 _25917_ (.CLK(clk),
-    .D(net63),
-    .DE(net95),
+    .D(eg_in_data[17]),
+    .DE(_01193_),
     .Q(\egress_out[1].u_egress.ques.g_class[7].u_fifo.memory[1] [1]));
  sky130_fd_sc_hd__edfxtp_1 _25918_ (.CLK(clk),
-    .D(net40),
-    .DE(net95),
+    .D(eg_in_data[18]),
+    .DE(_01193_),
     .Q(\egress_out[1].u_egress.ques.g_class[7].u_fifo.memory[1] [2]));
  sky130_fd_sc_hd__edfxtp_1 _25919_ (.CLK(clk),
     .D(eg_in_data[19]),
-    .DE(net95),
+    .DE(_01193_),
     .Q(\egress_out[1].u_egress.ques.g_class[7].u_fifo.memory[1] [3]));
  sky130_fd_sc_hd__edfxtp_1 _25920_ (.CLK(clk),
     .D(eg_in_data[20]),
-    .DE(net95),
+    .DE(_01193_),
     .Q(\egress_out[1].u_egress.ques.g_class[7].u_fifo.memory[1] [4]));
  sky130_fd_sc_hd__edfxtp_1 _25921_ (.CLK(clk),
     .D(eg_in_data[21]),
-    .DE(net95),
+    .DE(_01193_),
     .Q(\egress_out[1].u_egress.ques.g_class[7].u_fifo.memory[1] [5]));
  sky130_fd_sc_hd__edfxtp_1 _25922_ (.CLK(clk),
     .D(eg_in_data[22]),
-    .DE(net95),
+    .DE(_01193_),
     .Q(\egress_out[1].u_egress.ques.g_class[7].u_fifo.memory[1] [6]));
  sky130_fd_sc_hd__edfxtp_1 _25923_ (.CLK(clk),
     .D(eg_in_data[23]),
-    .DE(net95),
+    .DE(_01193_),
     .Q(\egress_out[1].u_egress.ques.g_class[7].u_fifo.memory[1] [7]));
  sky130_fd_sc_hd__edfxtp_1 _25924_ (.CLK(clk),
     .D(eg_in_data[24]),
@@ -68217,15 +68116,15 @@ module switch_top (clk,
     .DE(_01193_),
     .Q(\egress_out[1].u_egress.ques.g_class[7].u_fifo.memory[1] [15]));
  sky130_fd_sc_hd__edfxtp_1 _25932_ (.CLK(clk),
-    .D(net42),
+    .D(eg_in_data[16]),
     .DE(_01194_),
     .Q(\egress_out[1].u_egress.ques.g_class[7].u_fifo.memory[2] [0]));
  sky130_fd_sc_hd__edfxtp_1 _25933_ (.CLK(clk),
-    .D(net63),
+    .D(eg_in_data[17]),
     .DE(_01194_),
     .Q(\egress_out[1].u_egress.ques.g_class[7].u_fifo.memory[2] [1]));
  sky130_fd_sc_hd__edfxtp_1 _25934_ (.CLK(clk),
-    .D(net40),
+    .D(eg_in_data[18]),
     .DE(_01194_),
     .Q(\egress_out[1].u_egress.ques.g_class[7].u_fifo.memory[2] [2]));
  sky130_fd_sc_hd__edfxtp_1 _25935_ (.CLK(clk),
@@ -68281,15 +68180,15 @@ module switch_top (clk,
     .DE(_01194_),
     .Q(\egress_out[1].u_egress.ques.g_class[7].u_fifo.memory[2] [15]));
  sky130_fd_sc_hd__edfxtp_1 _25948_ (.CLK(clk),
-    .D(net42),
+    .D(eg_in_data[16]),
     .DE(_01195_),
     .Q(\egress_out[1].u_egress.ques.g_class[7].u_fifo.memory[3] [0]));
  sky130_fd_sc_hd__edfxtp_1 _25949_ (.CLK(clk),
-    .D(net63),
+    .D(eg_in_data[17]),
     .DE(_01195_),
     .Q(\egress_out[1].u_egress.ques.g_class[7].u_fifo.memory[3] [1]));
  sky130_fd_sc_hd__edfxtp_1 _25950_ (.CLK(clk),
-    .D(net40),
+    .D(eg_in_data[18]),
     .DE(_01195_),
     .Q(\egress_out[1].u_egress.ques.g_class[7].u_fifo.memory[3] [2]));
  sky130_fd_sc_hd__edfxtp_1 _25951_ (.CLK(clk),
@@ -68345,15 +68244,15 @@ module switch_top (clk,
     .DE(_01195_),
     .Q(\egress_out[1].u_egress.ques.g_class[7].u_fifo.memory[3] [15]));
  sky130_fd_sc_hd__edfxtp_1 _25964_ (.CLK(clk),
-    .D(net42),
+    .D(eg_in_data[16]),
     .DE(_01196_),
     .Q(\egress_out[1].u_egress.ques.g_class[7].u_fifo.memory[4] [0]));
  sky130_fd_sc_hd__edfxtp_1 _25965_ (.CLK(clk),
-    .D(net63),
+    .D(eg_in_data[17]),
     .DE(_01196_),
     .Q(\egress_out[1].u_egress.ques.g_class[7].u_fifo.memory[4] [1]));
  sky130_fd_sc_hd__edfxtp_1 _25966_ (.CLK(clk),
-    .D(net40),
+    .D(eg_in_data[18]),
     .DE(_01196_),
     .Q(\egress_out[1].u_egress.ques.g_class[7].u_fifo.memory[4] [2]));
  sky130_fd_sc_hd__edfxtp_1 _25967_ (.CLK(clk),
@@ -68409,15 +68308,15 @@ module switch_top (clk,
     .DE(_01196_),
     .Q(\egress_out[1].u_egress.ques.g_class[7].u_fifo.memory[4] [15]));
  sky130_fd_sc_hd__edfxtp_1 _25980_ (.CLK(clk),
-    .D(net42),
+    .D(eg_in_data[16]),
     .DE(_01197_),
     .Q(\egress_out[1].u_egress.ques.g_class[7].u_fifo.memory[5] [0]));
  sky130_fd_sc_hd__edfxtp_1 _25981_ (.CLK(clk),
-    .D(net63),
+    .D(eg_in_data[17]),
     .DE(_01197_),
     .Q(\egress_out[1].u_egress.ques.g_class[7].u_fifo.memory[5] [1]));
  sky130_fd_sc_hd__edfxtp_1 _25982_ (.CLK(clk),
-    .D(net40),
+    .D(eg_in_data[18]),
     .DE(_01197_),
     .Q(\egress_out[1].u_egress.ques.g_class[7].u_fifo.memory[5] [2]));
  sky130_fd_sc_hd__edfxtp_1 _25983_ (.CLK(clk),
@@ -68473,15 +68372,15 @@ module switch_top (clk,
     .DE(_01197_),
     .Q(\egress_out[1].u_egress.ques.g_class[7].u_fifo.memory[5] [15]));
  sky130_fd_sc_hd__edfxtp_1 _25996_ (.CLK(clk),
-    .D(net42),
+    .D(eg_in_data[16]),
     .DE(_01198_),
     .Q(\egress_out[1].u_egress.ques.g_class[7].u_fifo.memory[6] [0]));
  sky130_fd_sc_hd__edfxtp_1 _25997_ (.CLK(clk),
-    .D(net63),
+    .D(eg_in_data[17]),
     .DE(_01198_),
     .Q(\egress_out[1].u_egress.ques.g_class[7].u_fifo.memory[6] [1]));
  sky130_fd_sc_hd__edfxtp_1 _25998_ (.CLK(clk),
-    .D(net40),
+    .D(eg_in_data[18]),
     .DE(_01198_),
     .Q(\egress_out[1].u_egress.ques.g_class[7].u_fifo.memory[6] [2]));
  sky130_fd_sc_hd__edfxtp_1 _25999_ (.CLK(clk),
@@ -68537,15 +68436,15 @@ module switch_top (clk,
     .DE(_01198_),
     .Q(\egress_out[1].u_egress.ques.g_class[7].u_fifo.memory[6] [15]));
  sky130_fd_sc_hd__edfxtp_1 _26012_ (.CLK(clk),
-    .D(net42),
+    .D(eg_in_data[16]),
     .DE(_01199_),
     .Q(\egress_out[1].u_egress.ques.g_class[7].u_fifo.memory[7] [0]));
  sky130_fd_sc_hd__edfxtp_1 _26013_ (.CLK(clk),
-    .D(net63),
+    .D(eg_in_data[17]),
     .DE(_01199_),
     .Q(\egress_out[1].u_egress.ques.g_class[7].u_fifo.memory[7] [1]));
  sky130_fd_sc_hd__edfxtp_1 _26014_ (.CLK(clk),
-    .D(net40),
+    .D(eg_in_data[18]),
     .DE(_01199_),
     .Q(\egress_out[1].u_egress.ques.g_class[7].u_fifo.memory[7] [2]));
  sky130_fd_sc_hd__edfxtp_1 _26015_ (.CLK(clk),
@@ -68601,15 +68500,15 @@ module switch_top (clk,
     .DE(_01199_),
     .Q(\egress_out[1].u_egress.ques.g_class[7].u_fifo.memory[7] [15]));
  sky130_fd_sc_hd__edfxtp_1 _26028_ (.CLK(clk),
-    .D(net42),
+    .D(eg_in_data[16]),
     .DE(net13),
     .Q(\egress_out[1].u_egress.ques.g_class[6].u_fifo.memory[0] [0]));
  sky130_fd_sc_hd__edfxtp_1 _26029_ (.CLK(clk),
-    .D(net63),
+    .D(eg_in_data[17]),
     .DE(net13),
     .Q(\egress_out[1].u_egress.ques.g_class[6].u_fifo.memory[0] [1]));
  sky130_fd_sc_hd__edfxtp_1 _26030_ (.CLK(clk),
-    .D(net40),
+    .D(eg_in_data[18]),
     .DE(net13),
     .Q(\egress_out[1].u_egress.ques.g_class[6].u_fifo.memory[0] [2]));
  sky130_fd_sc_hd__edfxtp_1 _26031_ (.CLK(clk),
@@ -68665,36 +68564,36 @@ module switch_top (clk,
     .DE(_01184_),
     .Q(\egress_out[1].u_egress.ques.g_class[6].u_fifo.memory[0] [15]));
  sky130_fd_sc_hd__edfxtp_1 _26044_ (.CLK(clk),
-    .D(net42),
-    .DE(net48),
+    .D(eg_in_data[16]),
+    .DE(_01185_),
     .Q(\egress_out[1].u_egress.ques.g_class[6].u_fifo.memory[1] [0]));
  sky130_fd_sc_hd__edfxtp_1 _26045_ (.CLK(clk),
-    .D(net63),
-    .DE(net48),
+    .D(eg_in_data[17]),
+    .DE(_01185_),
     .Q(\egress_out[1].u_egress.ques.g_class[6].u_fifo.memory[1] [1]));
  sky130_fd_sc_hd__edfxtp_1 _26046_ (.CLK(clk),
-    .D(net40),
-    .DE(net48),
+    .D(eg_in_data[18]),
+    .DE(_01185_),
     .Q(\egress_out[1].u_egress.ques.g_class[6].u_fifo.memory[1] [2]));
  sky130_fd_sc_hd__edfxtp_1 _26047_ (.CLK(clk),
     .D(eg_in_data[19]),
-    .DE(net48),
+    .DE(_01185_),
     .Q(\egress_out[1].u_egress.ques.g_class[6].u_fifo.memory[1] [3]));
  sky130_fd_sc_hd__edfxtp_1 _26048_ (.CLK(clk),
     .D(eg_in_data[20]),
-    .DE(net48),
+    .DE(_01185_),
     .Q(\egress_out[1].u_egress.ques.g_class[6].u_fifo.memory[1] [4]));
  sky130_fd_sc_hd__edfxtp_1 _26049_ (.CLK(clk),
     .D(eg_in_data[21]),
-    .DE(net48),
+    .DE(_01185_),
     .Q(\egress_out[1].u_egress.ques.g_class[6].u_fifo.memory[1] [5]));
  sky130_fd_sc_hd__edfxtp_1 _26050_ (.CLK(clk),
     .D(eg_in_data[22]),
-    .DE(net48),
+    .DE(_01185_),
     .Q(\egress_out[1].u_egress.ques.g_class[6].u_fifo.memory[1] [6]));
  sky130_fd_sc_hd__edfxtp_1 _26051_ (.CLK(clk),
     .D(eg_in_data[23]),
-    .DE(net48),
+    .DE(_01185_),
     .Q(\egress_out[1].u_egress.ques.g_class[6].u_fifo.memory[1] [7]));
  sky130_fd_sc_hd__edfxtp_1 _26052_ (.CLK(clk),
     .D(eg_in_data[24]),
@@ -68729,36 +68628,36 @@ module switch_top (clk,
     .DE(_01185_),
     .Q(\egress_out[1].u_egress.ques.g_class[6].u_fifo.memory[1] [15]));
  sky130_fd_sc_hd__edfxtp_1 _26060_ (.CLK(clk),
-    .D(net42),
-    .DE(net89),
+    .D(eg_in_data[16]),
+    .DE(_01186_),
     .Q(\egress_out[1].u_egress.ques.g_class[6].u_fifo.memory[2] [0]));
  sky130_fd_sc_hd__edfxtp_1 _26061_ (.CLK(clk),
-    .D(net63),
-    .DE(net89),
+    .D(eg_in_data[17]),
+    .DE(_01186_),
     .Q(\egress_out[1].u_egress.ques.g_class[6].u_fifo.memory[2] [1]));
  sky130_fd_sc_hd__edfxtp_1 _26062_ (.CLK(clk),
-    .D(net40),
-    .DE(net89),
+    .D(eg_in_data[18]),
+    .DE(_01186_),
     .Q(\egress_out[1].u_egress.ques.g_class[6].u_fifo.memory[2] [2]));
  sky130_fd_sc_hd__edfxtp_1 _26063_ (.CLK(clk),
     .D(eg_in_data[19]),
-    .DE(net89),
+    .DE(_01186_),
     .Q(\egress_out[1].u_egress.ques.g_class[6].u_fifo.memory[2] [3]));
  sky130_fd_sc_hd__edfxtp_1 _26064_ (.CLK(clk),
     .D(eg_in_data[20]),
-    .DE(net89),
+    .DE(_01186_),
     .Q(\egress_out[1].u_egress.ques.g_class[6].u_fifo.memory[2] [4]));
  sky130_fd_sc_hd__edfxtp_1 _26065_ (.CLK(clk),
     .D(eg_in_data[21]),
-    .DE(net89),
+    .DE(_01186_),
     .Q(\egress_out[1].u_egress.ques.g_class[6].u_fifo.memory[2] [5]));
  sky130_fd_sc_hd__edfxtp_1 _26066_ (.CLK(clk),
     .D(eg_in_data[22]),
-    .DE(net89),
+    .DE(_01186_),
     .Q(\egress_out[1].u_egress.ques.g_class[6].u_fifo.memory[2] [6]));
  sky130_fd_sc_hd__edfxtp_1 _26067_ (.CLK(clk),
     .D(eg_in_data[23]),
-    .DE(net89),
+    .DE(_01186_),
     .Q(\egress_out[1].u_egress.ques.g_class[6].u_fifo.memory[2] [7]));
  sky130_fd_sc_hd__edfxtp_1 _26068_ (.CLK(clk),
     .D(eg_in_data[24]),
@@ -68793,15 +68692,15 @@ module switch_top (clk,
     .DE(_01186_),
     .Q(\egress_out[1].u_egress.ques.g_class[6].u_fifo.memory[2] [15]));
  sky130_fd_sc_hd__edfxtp_1 _26076_ (.CLK(clk),
-    .D(net42),
+    .D(eg_in_data[16]),
     .DE(_01187_),
     .Q(\egress_out[1].u_egress.ques.g_class[6].u_fifo.memory[3] [0]));
  sky130_fd_sc_hd__edfxtp_1 _26077_ (.CLK(clk),
-    .D(net63),
+    .D(eg_in_data[17]),
     .DE(_01187_),
     .Q(\egress_out[1].u_egress.ques.g_class[6].u_fifo.memory[3] [1]));
  sky130_fd_sc_hd__edfxtp_1 _26078_ (.CLK(clk),
-    .D(net40),
+    .D(eg_in_data[18]),
     .DE(_01187_),
     .Q(\egress_out[1].u_egress.ques.g_class[6].u_fifo.memory[3] [2]));
  sky130_fd_sc_hd__edfxtp_1 _26079_ (.CLK(clk),
@@ -68857,36 +68756,36 @@ module switch_top (clk,
     .DE(_01187_),
     .Q(\egress_out[1].u_egress.ques.g_class[6].u_fifo.memory[3] [15]));
  sky130_fd_sc_hd__edfxtp_1 _26092_ (.CLK(clk),
-    .D(net42),
-    .DE(net88),
+    .D(eg_in_data[16]),
+    .DE(_01188_),
     .Q(\egress_out[1].u_egress.ques.g_class[6].u_fifo.memory[4] [0]));
  sky130_fd_sc_hd__edfxtp_1 _26093_ (.CLK(clk),
-    .D(net63),
-    .DE(net88),
+    .D(eg_in_data[17]),
+    .DE(_01188_),
     .Q(\egress_out[1].u_egress.ques.g_class[6].u_fifo.memory[4] [1]));
  sky130_fd_sc_hd__edfxtp_1 _26094_ (.CLK(clk),
-    .D(net40),
-    .DE(net88),
+    .D(eg_in_data[18]),
+    .DE(_01188_),
     .Q(\egress_out[1].u_egress.ques.g_class[6].u_fifo.memory[4] [2]));
  sky130_fd_sc_hd__edfxtp_1 _26095_ (.CLK(clk),
     .D(eg_in_data[19]),
-    .DE(net88),
+    .DE(_01188_),
     .Q(\egress_out[1].u_egress.ques.g_class[6].u_fifo.memory[4] [3]));
  sky130_fd_sc_hd__edfxtp_1 _26096_ (.CLK(clk),
     .D(eg_in_data[20]),
-    .DE(net88),
+    .DE(_01188_),
     .Q(\egress_out[1].u_egress.ques.g_class[6].u_fifo.memory[4] [4]));
  sky130_fd_sc_hd__edfxtp_1 _26097_ (.CLK(clk),
     .D(eg_in_data[21]),
-    .DE(net88),
+    .DE(_01188_),
     .Q(\egress_out[1].u_egress.ques.g_class[6].u_fifo.memory[4] [5]));
  sky130_fd_sc_hd__edfxtp_1 _26098_ (.CLK(clk),
     .D(eg_in_data[22]),
-    .DE(net88),
+    .DE(_01188_),
     .Q(\egress_out[1].u_egress.ques.g_class[6].u_fifo.memory[4] [6]));
  sky130_fd_sc_hd__edfxtp_1 _26099_ (.CLK(clk),
     .D(eg_in_data[23]),
-    .DE(net88),
+    .DE(_01188_),
     .Q(\egress_out[1].u_egress.ques.g_class[6].u_fifo.memory[4] [7]));
  sky130_fd_sc_hd__edfxtp_1 _26100_ (.CLK(clk),
     .D(eg_in_data[24]),
@@ -68921,15 +68820,15 @@ module switch_top (clk,
     .DE(_01188_),
     .Q(\egress_out[1].u_egress.ques.g_class[6].u_fifo.memory[4] [15]));
  sky130_fd_sc_hd__edfxtp_1 _26108_ (.CLK(clk),
-    .D(net42),
+    .D(eg_in_data[16]),
     .DE(_01189_),
     .Q(\egress_out[1].u_egress.ques.g_class[6].u_fifo.memory[5] [0]));
  sky130_fd_sc_hd__edfxtp_1 _26109_ (.CLK(clk),
-    .D(net63),
+    .D(eg_in_data[17]),
     .DE(_01189_),
     .Q(\egress_out[1].u_egress.ques.g_class[6].u_fifo.memory[5] [1]));
  sky130_fd_sc_hd__edfxtp_1 _26110_ (.CLK(clk),
-    .D(net40),
+    .D(eg_in_data[18]),
     .DE(_01189_),
     .Q(\egress_out[1].u_egress.ques.g_class[6].u_fifo.memory[5] [2]));
  sky130_fd_sc_hd__edfxtp_1 _26111_ (.CLK(clk),
@@ -68985,36 +68884,36 @@ module switch_top (clk,
     .DE(_01189_),
     .Q(\egress_out[1].u_egress.ques.g_class[6].u_fifo.memory[5] [15]));
  sky130_fd_sc_hd__edfxtp_1 _26124_ (.CLK(clk),
-    .D(net42),
-    .DE(net90),
+    .D(eg_in_data[16]),
+    .DE(_01190_),
     .Q(\egress_out[1].u_egress.ques.g_class[6].u_fifo.memory[6] [0]));
  sky130_fd_sc_hd__edfxtp_1 _26125_ (.CLK(clk),
-    .D(net63),
-    .DE(net90),
+    .D(eg_in_data[17]),
+    .DE(_01190_),
     .Q(\egress_out[1].u_egress.ques.g_class[6].u_fifo.memory[6] [1]));
  sky130_fd_sc_hd__edfxtp_1 _26126_ (.CLK(clk),
-    .D(net40),
-    .DE(net90),
+    .D(eg_in_data[18]),
+    .DE(_01190_),
     .Q(\egress_out[1].u_egress.ques.g_class[6].u_fifo.memory[6] [2]));
  sky130_fd_sc_hd__edfxtp_1 _26127_ (.CLK(clk),
     .D(eg_in_data[19]),
-    .DE(net90),
+    .DE(_01190_),
     .Q(\egress_out[1].u_egress.ques.g_class[6].u_fifo.memory[6] [3]));
  sky130_fd_sc_hd__edfxtp_1 _26128_ (.CLK(clk),
     .D(eg_in_data[20]),
-    .DE(net90),
+    .DE(_01190_),
     .Q(\egress_out[1].u_egress.ques.g_class[6].u_fifo.memory[6] [4]));
  sky130_fd_sc_hd__edfxtp_1 _26129_ (.CLK(clk),
     .D(eg_in_data[21]),
-    .DE(net90),
+    .DE(_01190_),
     .Q(\egress_out[1].u_egress.ques.g_class[6].u_fifo.memory[6] [5]));
  sky130_fd_sc_hd__edfxtp_1 _26130_ (.CLK(clk),
     .D(eg_in_data[22]),
-    .DE(net90),
+    .DE(_01190_),
     .Q(\egress_out[1].u_egress.ques.g_class[6].u_fifo.memory[6] [6]));
  sky130_fd_sc_hd__edfxtp_1 _26131_ (.CLK(clk),
     .D(eg_in_data[23]),
-    .DE(net90),
+    .DE(_01190_),
     .Q(\egress_out[1].u_egress.ques.g_class[6].u_fifo.memory[6] [7]));
  sky130_fd_sc_hd__edfxtp_1 _26132_ (.CLK(clk),
     .D(eg_in_data[24]),
@@ -69049,15 +68948,15 @@ module switch_top (clk,
     .DE(_01190_),
     .Q(\egress_out[1].u_egress.ques.g_class[6].u_fifo.memory[6] [15]));
  sky130_fd_sc_hd__edfxtp_1 _26140_ (.CLK(clk),
-    .D(net42),
+    .D(eg_in_data[16]),
     .DE(_01191_),
     .Q(\egress_out[1].u_egress.ques.g_class[6].u_fifo.memory[7] [0]));
  sky130_fd_sc_hd__edfxtp_1 _26141_ (.CLK(clk),
-    .D(net63),
+    .D(eg_in_data[17]),
     .DE(_01191_),
     .Q(\egress_out[1].u_egress.ques.g_class[6].u_fifo.memory[7] [1]));
  sky130_fd_sc_hd__edfxtp_1 _26142_ (.CLK(clk),
-    .D(net40),
+    .D(eg_in_data[18]),
     .DE(_01191_),
     .Q(\egress_out[1].u_egress.ques.g_class[6].u_fifo.memory[7] [2]));
  sky130_fd_sc_hd__edfxtp_1 _26143_ (.CLK(clk),
@@ -69113,15 +69012,15 @@ module switch_top (clk,
     .DE(_01191_),
     .Q(\egress_out[1].u_egress.ques.g_class[6].u_fifo.memory[7] [15]));
  sky130_fd_sc_hd__edfxtp_1 _26156_ (.CLK(clk),
-    .D(net42),
+    .D(eg_in_data[16]),
     .DE(net11),
     .Q(\egress_out[1].u_egress.ques.g_class[5].u_fifo.memory[0] [0]));
  sky130_fd_sc_hd__edfxtp_1 _26157_ (.CLK(clk),
-    .D(net63),
+    .D(eg_in_data[17]),
     .DE(net11),
     .Q(\egress_out[1].u_egress.ques.g_class[5].u_fifo.memory[0] [1]));
  sky130_fd_sc_hd__edfxtp_1 _26158_ (.CLK(clk),
-    .D(net40),
+    .D(eg_in_data[18]),
     .DE(net11),
     .Q(\egress_out[1].u_egress.ques.g_class[5].u_fifo.memory[0] [2]));
  sky130_fd_sc_hd__edfxtp_1 _26159_ (.CLK(clk),
@@ -69177,15 +69076,15 @@ module switch_top (clk,
     .DE(_01176_),
     .Q(\egress_out[1].u_egress.ques.g_class[5].u_fifo.memory[0] [15]));
  sky130_fd_sc_hd__edfxtp_1 _26172_ (.CLK(clk),
-    .D(net42),
+    .D(eg_in_data[16]),
     .DE(net15),
     .Q(\egress_out[1].u_egress.ques.g_class[5].u_fifo.memory[1] [0]));
  sky130_fd_sc_hd__edfxtp_1 _26173_ (.CLK(clk),
-    .D(net63),
+    .D(eg_in_data[17]),
     .DE(net15),
     .Q(\egress_out[1].u_egress.ques.g_class[5].u_fifo.memory[1] [1]));
  sky130_fd_sc_hd__edfxtp_1 _26174_ (.CLK(clk),
-    .D(net40),
+    .D(eg_in_data[18]),
     .DE(net15),
     .Q(\egress_out[1].u_egress.ques.g_class[5].u_fifo.memory[1] [2]));
  sky130_fd_sc_hd__edfxtp_1 _26175_ (.CLK(clk),
@@ -69241,36 +69140,36 @@ module switch_top (clk,
     .DE(_01177_),
     .Q(\egress_out[1].u_egress.ques.g_class[5].u_fifo.memory[1] [15]));
  sky130_fd_sc_hd__edfxtp_1 _26188_ (.CLK(clk),
-    .D(net42),
-    .DE(net66),
+    .D(eg_in_data[16]),
+    .DE(_01178_),
     .Q(\egress_out[1].u_egress.ques.g_class[5].u_fifo.memory[2] [0]));
  sky130_fd_sc_hd__edfxtp_1 _26189_ (.CLK(clk),
-    .D(net63),
-    .DE(net66),
+    .D(eg_in_data[17]),
+    .DE(_01178_),
     .Q(\egress_out[1].u_egress.ques.g_class[5].u_fifo.memory[2] [1]));
  sky130_fd_sc_hd__edfxtp_1 _26190_ (.CLK(clk),
-    .D(net40),
-    .DE(net66),
+    .D(eg_in_data[18]),
+    .DE(_01178_),
     .Q(\egress_out[1].u_egress.ques.g_class[5].u_fifo.memory[2] [2]));
  sky130_fd_sc_hd__edfxtp_1 _26191_ (.CLK(clk),
     .D(eg_in_data[19]),
-    .DE(net66),
+    .DE(_01178_),
     .Q(\egress_out[1].u_egress.ques.g_class[5].u_fifo.memory[2] [3]));
  sky130_fd_sc_hd__edfxtp_1 _26192_ (.CLK(clk),
     .D(eg_in_data[20]),
-    .DE(net66),
+    .DE(_01178_),
     .Q(\egress_out[1].u_egress.ques.g_class[5].u_fifo.memory[2] [4]));
  sky130_fd_sc_hd__edfxtp_1 _26193_ (.CLK(clk),
     .D(eg_in_data[21]),
-    .DE(net66),
+    .DE(_01178_),
     .Q(\egress_out[1].u_egress.ques.g_class[5].u_fifo.memory[2] [5]));
  sky130_fd_sc_hd__edfxtp_1 _26194_ (.CLK(clk),
     .D(eg_in_data[22]),
-    .DE(net66),
+    .DE(_01178_),
     .Q(\egress_out[1].u_egress.ques.g_class[5].u_fifo.memory[2] [6]));
  sky130_fd_sc_hd__edfxtp_1 _26195_ (.CLK(clk),
     .D(eg_in_data[23]),
-    .DE(net66),
+    .DE(_01178_),
     .Q(\egress_out[1].u_egress.ques.g_class[5].u_fifo.memory[2] [7]));
  sky130_fd_sc_hd__edfxtp_1 _26196_ (.CLK(clk),
     .D(eg_in_data[24]),
@@ -69305,15 +69204,15 @@ module switch_top (clk,
     .DE(_01178_),
     .Q(\egress_out[1].u_egress.ques.g_class[5].u_fifo.memory[2] [15]));
  sky130_fd_sc_hd__edfxtp_1 _26204_ (.CLK(clk),
-    .D(net42),
+    .D(eg_in_data[16]),
     .DE(_01179_),
     .Q(\egress_out[1].u_egress.ques.g_class[5].u_fifo.memory[3] [0]));
  sky130_fd_sc_hd__edfxtp_1 _26205_ (.CLK(clk),
-    .D(net63),
+    .D(eg_in_data[17]),
     .DE(_01179_),
     .Q(\egress_out[1].u_egress.ques.g_class[5].u_fifo.memory[3] [1]));
  sky130_fd_sc_hd__edfxtp_1 _26206_ (.CLK(clk),
-    .D(net40),
+    .D(eg_in_data[18]),
     .DE(_01179_),
     .Q(\egress_out[1].u_egress.ques.g_class[5].u_fifo.memory[3] [2]));
  sky130_fd_sc_hd__edfxtp_1 _26207_ (.CLK(clk),
@@ -69369,36 +69268,36 @@ module switch_top (clk,
     .DE(_01179_),
     .Q(\egress_out[1].u_egress.ques.g_class[5].u_fifo.memory[3] [15]));
  sky130_fd_sc_hd__edfxtp_1 _26220_ (.CLK(clk),
-    .D(net42),
-    .DE(net64),
+    .D(eg_in_data[16]),
+    .DE(_01180_),
     .Q(\egress_out[1].u_egress.ques.g_class[5].u_fifo.memory[4] [0]));
  sky130_fd_sc_hd__edfxtp_1 _26221_ (.CLK(clk),
-    .D(net63),
-    .DE(net64),
+    .D(eg_in_data[17]),
+    .DE(_01180_),
     .Q(\egress_out[1].u_egress.ques.g_class[5].u_fifo.memory[4] [1]));
  sky130_fd_sc_hd__edfxtp_1 _26222_ (.CLK(clk),
-    .D(net40),
-    .DE(net64),
+    .D(eg_in_data[18]),
+    .DE(_01180_),
     .Q(\egress_out[1].u_egress.ques.g_class[5].u_fifo.memory[4] [2]));
  sky130_fd_sc_hd__edfxtp_1 _26223_ (.CLK(clk),
     .D(eg_in_data[19]),
-    .DE(net64),
+    .DE(_01180_),
     .Q(\egress_out[1].u_egress.ques.g_class[5].u_fifo.memory[4] [3]));
  sky130_fd_sc_hd__edfxtp_1 _26224_ (.CLK(clk),
     .D(eg_in_data[20]),
-    .DE(net64),
+    .DE(_01180_),
     .Q(\egress_out[1].u_egress.ques.g_class[5].u_fifo.memory[4] [4]));
  sky130_fd_sc_hd__edfxtp_1 _26225_ (.CLK(clk),
     .D(eg_in_data[21]),
-    .DE(net64),
+    .DE(_01180_),
     .Q(\egress_out[1].u_egress.ques.g_class[5].u_fifo.memory[4] [5]));
  sky130_fd_sc_hd__edfxtp_1 _26226_ (.CLK(clk),
     .D(eg_in_data[22]),
-    .DE(net64),
+    .DE(_01180_),
     .Q(\egress_out[1].u_egress.ques.g_class[5].u_fifo.memory[4] [6]));
  sky130_fd_sc_hd__edfxtp_1 _26227_ (.CLK(clk),
     .D(eg_in_data[23]),
-    .DE(net64),
+    .DE(_01180_),
     .Q(\egress_out[1].u_egress.ques.g_class[5].u_fifo.memory[4] [7]));
  sky130_fd_sc_hd__edfxtp_1 _26228_ (.CLK(clk),
     .D(eg_in_data[24]),
@@ -69433,15 +69332,15 @@ module switch_top (clk,
     .DE(_01180_),
     .Q(\egress_out[1].u_egress.ques.g_class[5].u_fifo.memory[4] [15]));
  sky130_fd_sc_hd__edfxtp_1 _26236_ (.CLK(clk),
-    .D(net42),
+    .D(eg_in_data[16]),
     .DE(_01181_),
     .Q(\egress_out[1].u_egress.ques.g_class[5].u_fifo.memory[5] [0]));
  sky130_fd_sc_hd__edfxtp_1 _26237_ (.CLK(clk),
-    .D(net63),
+    .D(eg_in_data[17]),
     .DE(_01181_),
     .Q(\egress_out[1].u_egress.ques.g_class[5].u_fifo.memory[5] [1]));
  sky130_fd_sc_hd__edfxtp_1 _26238_ (.CLK(clk),
-    .D(net40),
+    .D(eg_in_data[18]),
     .DE(_01181_),
     .Q(\egress_out[1].u_egress.ques.g_class[5].u_fifo.memory[5] [2]));
  sky130_fd_sc_hd__edfxtp_1 _26239_ (.CLK(clk),
@@ -69497,36 +69396,36 @@ module switch_top (clk,
     .DE(_01181_),
     .Q(\egress_out[1].u_egress.ques.g_class[5].u_fifo.memory[5] [15]));
  sky130_fd_sc_hd__edfxtp_1 _26252_ (.CLK(clk),
-    .D(net42),
-    .DE(net65),
+    .D(eg_in_data[16]),
+    .DE(_01182_),
     .Q(\egress_out[1].u_egress.ques.g_class[5].u_fifo.memory[6] [0]));
  sky130_fd_sc_hd__edfxtp_1 _26253_ (.CLK(clk),
-    .D(net63),
-    .DE(net65),
+    .D(eg_in_data[17]),
+    .DE(_01182_),
     .Q(\egress_out[1].u_egress.ques.g_class[5].u_fifo.memory[6] [1]));
  sky130_fd_sc_hd__edfxtp_1 _26254_ (.CLK(clk),
-    .D(net40),
-    .DE(net65),
+    .D(eg_in_data[18]),
+    .DE(_01182_),
     .Q(\egress_out[1].u_egress.ques.g_class[5].u_fifo.memory[6] [2]));
  sky130_fd_sc_hd__edfxtp_1 _26255_ (.CLK(clk),
     .D(eg_in_data[19]),
-    .DE(net65),
+    .DE(_01182_),
     .Q(\egress_out[1].u_egress.ques.g_class[5].u_fifo.memory[6] [3]));
  sky130_fd_sc_hd__edfxtp_1 _26256_ (.CLK(clk),
     .D(eg_in_data[20]),
-    .DE(net65),
+    .DE(_01182_),
     .Q(\egress_out[1].u_egress.ques.g_class[5].u_fifo.memory[6] [4]));
  sky130_fd_sc_hd__edfxtp_1 _26257_ (.CLK(clk),
     .D(eg_in_data[21]),
-    .DE(net65),
+    .DE(_01182_),
     .Q(\egress_out[1].u_egress.ques.g_class[5].u_fifo.memory[6] [5]));
  sky130_fd_sc_hd__edfxtp_1 _26258_ (.CLK(clk),
     .D(eg_in_data[22]),
-    .DE(net65),
+    .DE(_01182_),
     .Q(\egress_out[1].u_egress.ques.g_class[5].u_fifo.memory[6] [6]));
  sky130_fd_sc_hd__edfxtp_1 _26259_ (.CLK(clk),
     .D(eg_in_data[23]),
-    .DE(net65),
+    .DE(_01182_),
     .Q(\egress_out[1].u_egress.ques.g_class[5].u_fifo.memory[6] [7]));
  sky130_fd_sc_hd__edfxtp_1 _26260_ (.CLK(clk),
     .D(eg_in_data[24]),
@@ -69561,15 +69460,15 @@ module switch_top (clk,
     .DE(_01182_),
     .Q(\egress_out[1].u_egress.ques.g_class[5].u_fifo.memory[6] [15]));
  sky130_fd_sc_hd__edfxtp_1 _26268_ (.CLK(clk),
-    .D(net42),
+    .D(eg_in_data[16]),
     .DE(_01183_),
     .Q(\egress_out[1].u_egress.ques.g_class[5].u_fifo.memory[7] [0]));
  sky130_fd_sc_hd__edfxtp_1 _26269_ (.CLK(clk),
-    .D(net63),
+    .D(eg_in_data[17]),
     .DE(_01183_),
     .Q(\egress_out[1].u_egress.ques.g_class[5].u_fifo.memory[7] [1]));
  sky130_fd_sc_hd__edfxtp_1 _26270_ (.CLK(clk),
-    .D(net40),
+    .D(eg_in_data[18]),
     .DE(_01183_),
     .Q(\egress_out[1].u_egress.ques.g_class[5].u_fifo.memory[7] [2]));
  sky130_fd_sc_hd__edfxtp_1 _26271_ (.CLK(clk),
@@ -69625,15 +69524,15 @@ module switch_top (clk,
     .DE(_01183_),
     .Q(\egress_out[1].u_egress.ques.g_class[5].u_fifo.memory[7] [15]));
  sky130_fd_sc_hd__edfxtp_1 _26284_ (.CLK(clk),
-    .D(net42),
+    .D(eg_in_data[16]),
     .DE(_01168_),
     .Q(\egress_out[1].u_egress.ques.g_class[4].u_fifo.memory[0] [0]));
  sky130_fd_sc_hd__edfxtp_1 _26285_ (.CLK(clk),
-    .D(net63),
+    .D(eg_in_data[17]),
     .DE(_01168_),
     .Q(\egress_out[1].u_egress.ques.g_class[4].u_fifo.memory[0] [1]));
  sky130_fd_sc_hd__edfxtp_1 _26286_ (.CLK(clk),
-    .D(net40),
+    .D(eg_in_data[18]),
     .DE(_01168_),
     .Q(\egress_out[1].u_egress.ques.g_class[4].u_fifo.memory[0] [2]));
  sky130_fd_sc_hd__edfxtp_1 _26287_ (.CLK(clk),
@@ -69689,36 +69588,36 @@ module switch_top (clk,
     .DE(_01168_),
     .Q(\egress_out[1].u_egress.ques.g_class[4].u_fifo.memory[0] [15]));
  sky130_fd_sc_hd__edfxtp_1 _26300_ (.CLK(clk),
-    .D(net42),
-    .DE(net26),
+    .D(eg_in_data[16]),
+    .DE(_01169_),
     .Q(\egress_out[1].u_egress.ques.g_class[4].u_fifo.memory[1] [0]));
  sky130_fd_sc_hd__edfxtp_1 _26301_ (.CLK(clk),
-    .D(net63),
-    .DE(net26),
+    .D(eg_in_data[17]),
+    .DE(_01169_),
     .Q(\egress_out[1].u_egress.ques.g_class[4].u_fifo.memory[1] [1]));
  sky130_fd_sc_hd__edfxtp_1 _26302_ (.CLK(clk),
-    .D(net40),
-    .DE(net26),
+    .D(eg_in_data[18]),
+    .DE(_01169_),
     .Q(\egress_out[1].u_egress.ques.g_class[4].u_fifo.memory[1] [2]));
  sky130_fd_sc_hd__edfxtp_1 _26303_ (.CLK(clk),
     .D(eg_in_data[19]),
-    .DE(net26),
+    .DE(_01169_),
     .Q(\egress_out[1].u_egress.ques.g_class[4].u_fifo.memory[1] [3]));
  sky130_fd_sc_hd__edfxtp_1 _26304_ (.CLK(clk),
     .D(eg_in_data[20]),
-    .DE(net26),
+    .DE(_01169_),
     .Q(\egress_out[1].u_egress.ques.g_class[4].u_fifo.memory[1] [4]));
  sky130_fd_sc_hd__edfxtp_1 _26305_ (.CLK(clk),
     .D(eg_in_data[21]),
-    .DE(net26),
+    .DE(_01169_),
     .Q(\egress_out[1].u_egress.ques.g_class[4].u_fifo.memory[1] [5]));
  sky130_fd_sc_hd__edfxtp_1 _26306_ (.CLK(clk),
     .D(eg_in_data[22]),
-    .DE(net26),
+    .DE(_01169_),
     .Q(\egress_out[1].u_egress.ques.g_class[4].u_fifo.memory[1] [6]));
  sky130_fd_sc_hd__edfxtp_1 _26307_ (.CLK(clk),
     .D(eg_in_data[23]),
-    .DE(net26),
+    .DE(_01169_),
     .Q(\egress_out[1].u_egress.ques.g_class[4].u_fifo.memory[1] [7]));
  sky130_fd_sc_hd__edfxtp_1 _26308_ (.CLK(clk),
     .D(eg_in_data[24]),
@@ -69753,15 +69652,15 @@ module switch_top (clk,
     .DE(_01169_),
     .Q(\egress_out[1].u_egress.ques.g_class[4].u_fifo.memory[1] [15]));
  sky130_fd_sc_hd__edfxtp_1 _26316_ (.CLK(clk),
-    .D(net42),
+    .D(eg_in_data[16]),
     .DE(_01170_),
     .Q(\egress_out[1].u_egress.ques.g_class[4].u_fifo.memory[2] [0]));
  sky130_fd_sc_hd__edfxtp_1 _26317_ (.CLK(clk),
-    .D(net63),
+    .D(eg_in_data[17]),
     .DE(_01170_),
     .Q(\egress_out[1].u_egress.ques.g_class[4].u_fifo.memory[2] [1]));
  sky130_fd_sc_hd__edfxtp_1 _26318_ (.CLK(clk),
-    .D(net40),
+    .D(eg_in_data[18]),
     .DE(_01170_),
     .Q(\egress_out[1].u_egress.ques.g_class[4].u_fifo.memory[2] [2]));
  sky130_fd_sc_hd__edfxtp_1 _26319_ (.CLK(clk),
@@ -69817,15 +69716,15 @@ module switch_top (clk,
     .DE(_01170_),
     .Q(\egress_out[1].u_egress.ques.g_class[4].u_fifo.memory[2] [15]));
  sky130_fd_sc_hd__edfxtp_1 _26332_ (.CLK(clk),
-    .D(net42),
+    .D(eg_in_data[16]),
     .DE(_01171_),
     .Q(\egress_out[1].u_egress.ques.g_class[4].u_fifo.memory[3] [0]));
  sky130_fd_sc_hd__edfxtp_1 _26333_ (.CLK(clk),
-    .D(net63),
+    .D(eg_in_data[17]),
     .DE(_01171_),
     .Q(\egress_out[1].u_egress.ques.g_class[4].u_fifo.memory[3] [1]));
  sky130_fd_sc_hd__edfxtp_1 _26334_ (.CLK(clk),
-    .D(net40),
+    .D(eg_in_data[18]),
     .DE(_01171_),
     .Q(\egress_out[1].u_egress.ques.g_class[4].u_fifo.memory[3] [2]));
  sky130_fd_sc_hd__edfxtp_1 _26335_ (.CLK(clk),
@@ -69881,15 +69780,15 @@ module switch_top (clk,
     .DE(_01171_),
     .Q(\egress_out[1].u_egress.ques.g_class[4].u_fifo.memory[3] [15]));
  sky130_fd_sc_hd__edfxtp_1 _26348_ (.CLK(clk),
-    .D(net42),
+    .D(eg_in_data[16]),
     .DE(_01172_),
     .Q(\egress_out[1].u_egress.ques.g_class[4].u_fifo.memory[4] [0]));
  sky130_fd_sc_hd__edfxtp_1 _26349_ (.CLK(clk),
-    .D(net63),
+    .D(eg_in_data[17]),
     .DE(_01172_),
     .Q(\egress_out[1].u_egress.ques.g_class[4].u_fifo.memory[4] [1]));
  sky130_fd_sc_hd__edfxtp_1 _26350_ (.CLK(clk),
-    .D(net40),
+    .D(eg_in_data[18]),
     .DE(_01172_),
     .Q(\egress_out[1].u_egress.ques.g_class[4].u_fifo.memory[4] [2]));
  sky130_fd_sc_hd__edfxtp_1 _26351_ (.CLK(clk),
@@ -69945,15 +69844,15 @@ module switch_top (clk,
     .DE(_01172_),
     .Q(\egress_out[1].u_egress.ques.g_class[4].u_fifo.memory[4] [15]));
  sky130_fd_sc_hd__edfxtp_1 _26364_ (.CLK(clk),
-    .D(net42),
+    .D(eg_in_data[16]),
     .DE(_01173_),
     .Q(\egress_out[1].u_egress.ques.g_class[4].u_fifo.memory[5] [0]));
  sky130_fd_sc_hd__edfxtp_1 _26365_ (.CLK(clk),
-    .D(net63),
+    .D(eg_in_data[17]),
     .DE(_01173_),
     .Q(\egress_out[1].u_egress.ques.g_class[4].u_fifo.memory[5] [1]));
  sky130_fd_sc_hd__edfxtp_1 _26366_ (.CLK(clk),
-    .D(net40),
+    .D(eg_in_data[18]),
     .DE(_01173_),
     .Q(\egress_out[1].u_egress.ques.g_class[4].u_fifo.memory[5] [2]));
  sky130_fd_sc_hd__edfxtp_1 _26367_ (.CLK(clk),
@@ -70009,15 +69908,15 @@ module switch_top (clk,
     .DE(_01173_),
     .Q(\egress_out[1].u_egress.ques.g_class[4].u_fifo.memory[5] [15]));
  sky130_fd_sc_hd__edfxtp_1 _26380_ (.CLK(clk),
-    .D(net42),
+    .D(eg_in_data[16]),
     .DE(_01174_),
     .Q(\egress_out[1].u_egress.ques.g_class[4].u_fifo.memory[6] [0]));
  sky130_fd_sc_hd__edfxtp_1 _26381_ (.CLK(clk),
-    .D(net63),
+    .D(eg_in_data[17]),
     .DE(_01174_),
     .Q(\egress_out[1].u_egress.ques.g_class[4].u_fifo.memory[6] [1]));
  sky130_fd_sc_hd__edfxtp_1 _26382_ (.CLK(clk),
-    .D(net40),
+    .D(eg_in_data[18]),
     .DE(_01174_),
     .Q(\egress_out[1].u_egress.ques.g_class[4].u_fifo.memory[6] [2]));
  sky130_fd_sc_hd__edfxtp_1 _26383_ (.CLK(clk),
@@ -70073,15 +69972,15 @@ module switch_top (clk,
     .DE(_01174_),
     .Q(\egress_out[1].u_egress.ques.g_class[4].u_fifo.memory[6] [15]));
  sky130_fd_sc_hd__edfxtp_1 _26396_ (.CLK(clk),
-    .D(net42),
+    .D(eg_in_data[16]),
     .DE(_01175_),
     .Q(\egress_out[1].u_egress.ques.g_class[4].u_fifo.memory[7] [0]));
  sky130_fd_sc_hd__edfxtp_1 _26397_ (.CLK(clk),
-    .D(net63),
+    .D(eg_in_data[17]),
     .DE(_01175_),
     .Q(\egress_out[1].u_egress.ques.g_class[4].u_fifo.memory[7] [1]));
  sky130_fd_sc_hd__edfxtp_1 _26398_ (.CLK(clk),
-    .D(net40),
+    .D(eg_in_data[18]),
     .DE(_01175_),
     .Q(\egress_out[1].u_egress.ques.g_class[4].u_fifo.memory[7] [2]));
  sky130_fd_sc_hd__edfxtp_1 _26399_ (.CLK(clk),
@@ -70145,7 +70044,7 @@ module switch_top (clk,
     .DE(net1),
     .Q(\egress_out[1].u_egress.ques.g_class[3].u_fifo.memory[0] [1]));
  sky130_fd_sc_hd__edfxtp_1 _26414_ (.CLK(clk),
-    .D(net40),
+    .D(eg_in_data[18]),
     .DE(net1),
     .Q(\egress_out[1].u_egress.ques.g_class[3].u_fifo.memory[0] [2]));
  sky130_fd_sc_hd__edfxtp_1 _26415_ (.CLK(clk),
@@ -70202,35 +70101,35 @@ module switch_top (clk,
     .Q(\egress_out[1].u_egress.ques.g_class[3].u_fifo.memory[0] [15]));
  sky130_fd_sc_hd__edfxtp_1 _26428_ (.CLK(clk),
     .D(eg_in_data[16]),
-    .DE(net45),
+    .DE(_01161_),
     .Q(\egress_out[1].u_egress.ques.g_class[3].u_fifo.memory[1] [0]));
  sky130_fd_sc_hd__edfxtp_1 _26429_ (.CLK(clk),
     .D(eg_in_data[17]),
-    .DE(net45),
+    .DE(_01161_),
     .Q(\egress_out[1].u_egress.ques.g_class[3].u_fifo.memory[1] [1]));
  sky130_fd_sc_hd__edfxtp_1 _26430_ (.CLK(clk),
     .D(eg_in_data[18]),
-    .DE(net45),
+    .DE(_01161_),
     .Q(\egress_out[1].u_egress.ques.g_class[3].u_fifo.memory[1] [2]));
  sky130_fd_sc_hd__edfxtp_1 _26431_ (.CLK(clk),
     .D(eg_in_data[19]),
-    .DE(net45),
+    .DE(_01161_),
     .Q(\egress_out[1].u_egress.ques.g_class[3].u_fifo.memory[1] [3]));
  sky130_fd_sc_hd__edfxtp_1 _26432_ (.CLK(clk),
     .D(eg_in_data[20]),
-    .DE(net45),
+    .DE(_01161_),
     .Q(\egress_out[1].u_egress.ques.g_class[3].u_fifo.memory[1] [4]));
  sky130_fd_sc_hd__edfxtp_1 _26433_ (.CLK(clk),
     .D(eg_in_data[21]),
-    .DE(net45),
+    .DE(_01161_),
     .Q(\egress_out[1].u_egress.ques.g_class[3].u_fifo.memory[1] [5]));
  sky130_fd_sc_hd__edfxtp_1 _26434_ (.CLK(clk),
     .D(eg_in_data[22]),
-    .DE(net45),
+    .DE(_01161_),
     .Q(\egress_out[1].u_egress.ques.g_class[3].u_fifo.memory[1] [6]));
  sky130_fd_sc_hd__edfxtp_1 _26435_ (.CLK(clk),
     .D(eg_in_data[23]),
-    .DE(net45),
+    .DE(_01161_),
     .Q(\egress_out[1].u_egress.ques.g_class[3].u_fifo.memory[1] [7]));
  sky130_fd_sc_hd__edfxtp_1 _26436_ (.CLK(clk),
     .D(eg_in_data[24]),
@@ -71290,35 +71189,35 @@ module switch_top (clk,
     .Q(\egress_out[1].u_egress.ques.g_class[1].u_fifo.memory[0] [15]));
  sky130_fd_sc_hd__edfxtp_1 _26700_ (.CLK(clk),
     .D(eg_in_data[16]),
-    .DE(net39),
+    .DE(_01145_),
     .Q(\egress_out[1].u_egress.ques.g_class[1].u_fifo.memory[1] [0]));
  sky130_fd_sc_hd__edfxtp_1 _26701_ (.CLK(clk),
     .D(eg_in_data[17]),
-    .DE(net39),
+    .DE(_01145_),
     .Q(\egress_out[1].u_egress.ques.g_class[1].u_fifo.memory[1] [1]));
  sky130_fd_sc_hd__edfxtp_1 _26702_ (.CLK(clk),
     .D(eg_in_data[18]),
-    .DE(net39),
+    .DE(_01145_),
     .Q(\egress_out[1].u_egress.ques.g_class[1].u_fifo.memory[1] [2]));
  sky130_fd_sc_hd__edfxtp_1 _26703_ (.CLK(clk),
     .D(eg_in_data[19]),
-    .DE(net39),
+    .DE(_01145_),
     .Q(\egress_out[1].u_egress.ques.g_class[1].u_fifo.memory[1] [3]));
  sky130_fd_sc_hd__edfxtp_1 _26704_ (.CLK(clk),
     .D(eg_in_data[20]),
-    .DE(net39),
+    .DE(_01145_),
     .Q(\egress_out[1].u_egress.ques.g_class[1].u_fifo.memory[1] [4]));
  sky130_fd_sc_hd__edfxtp_1 _26705_ (.CLK(clk),
     .D(eg_in_data[21]),
-    .DE(net39),
+    .DE(_01145_),
     .Q(\egress_out[1].u_egress.ques.g_class[1].u_fifo.memory[1] [5]));
  sky130_fd_sc_hd__edfxtp_1 _26706_ (.CLK(clk),
     .D(eg_in_data[22]),
-    .DE(net39),
+    .DE(_01145_),
     .Q(\egress_out[1].u_egress.ques.g_class[1].u_fifo.memory[1] [6]));
  sky130_fd_sc_hd__edfxtp_1 _26707_ (.CLK(clk),
     .D(eg_in_data[23]),
-    .DE(net39),
+    .DE(_01145_),
     .Q(\egress_out[1].u_egress.ques.g_class[1].u_fifo.memory[1] [7]));
  sky130_fd_sc_hd__edfxtp_1 _26708_ (.CLK(clk),
     .D(eg_in_data[24]),
@@ -71866,35 +71765,35 @@ module switch_top (clk,
     .Q(\egress_out[1].u_egress.ques.g_class[0].u_fifo.memory[1] [15]));
  sky130_fd_sc_hd__edfxtp_1 _26844_ (.CLK(clk),
     .D(eg_in_data[16]),
-    .DE(net109),
+    .DE(_01138_),
     .Q(\egress_out[1].u_egress.ques.g_class[0].u_fifo.memory[2] [0]));
  sky130_fd_sc_hd__edfxtp_1 _26845_ (.CLK(clk),
     .D(eg_in_data[17]),
-    .DE(net109),
+    .DE(_01138_),
     .Q(\egress_out[1].u_egress.ques.g_class[0].u_fifo.memory[2] [1]));
  sky130_fd_sc_hd__edfxtp_1 _26846_ (.CLK(clk),
     .D(eg_in_data[18]),
-    .DE(net109),
+    .DE(_01138_),
     .Q(\egress_out[1].u_egress.ques.g_class[0].u_fifo.memory[2] [2]));
  sky130_fd_sc_hd__edfxtp_1 _26847_ (.CLK(clk),
     .D(eg_in_data[19]),
-    .DE(net109),
+    .DE(_01138_),
     .Q(\egress_out[1].u_egress.ques.g_class[0].u_fifo.memory[2] [3]));
  sky130_fd_sc_hd__edfxtp_1 _26848_ (.CLK(clk),
     .D(eg_in_data[20]),
-    .DE(net109),
+    .DE(_01138_),
     .Q(\egress_out[1].u_egress.ques.g_class[0].u_fifo.memory[2] [4]));
  sky130_fd_sc_hd__edfxtp_1 _26849_ (.CLK(clk),
     .D(eg_in_data[21]),
-    .DE(net109),
+    .DE(_01138_),
     .Q(\egress_out[1].u_egress.ques.g_class[0].u_fifo.memory[2] [5]));
  sky130_fd_sc_hd__edfxtp_1 _26850_ (.CLK(clk),
     .D(eg_in_data[22]),
-    .DE(net109),
+    .DE(_01138_),
     .Q(\egress_out[1].u_egress.ques.g_class[0].u_fifo.memory[2] [6]));
  sky130_fd_sc_hd__edfxtp_1 _26851_ (.CLK(clk),
     .D(eg_in_data[23]),
-    .DE(net109),
+    .DE(_01138_),
     .Q(\egress_out[1].u_egress.ques.g_class[0].u_fifo.memory[2] [7]));
  sky130_fd_sc_hd__edfxtp_1 _26852_ (.CLK(clk),
     .D(eg_in_data[24]),
@@ -71994,35 +71893,35 @@ module switch_top (clk,
     .Q(\egress_out[1].u_egress.ques.g_class[0].u_fifo.memory[3] [15]));
  sky130_fd_sc_hd__edfxtp_1 _26876_ (.CLK(clk),
     .D(eg_in_data[16]),
-    .DE(net106),
+    .DE(_01140_),
     .Q(\egress_out[1].u_egress.ques.g_class[0].u_fifo.memory[4] [0]));
  sky130_fd_sc_hd__edfxtp_1 _26877_ (.CLK(clk),
     .D(eg_in_data[17]),
-    .DE(net106),
+    .DE(_01140_),
     .Q(\egress_out[1].u_egress.ques.g_class[0].u_fifo.memory[4] [1]));
  sky130_fd_sc_hd__edfxtp_1 _26878_ (.CLK(clk),
     .D(eg_in_data[18]),
-    .DE(net106),
+    .DE(_01140_),
     .Q(\egress_out[1].u_egress.ques.g_class[0].u_fifo.memory[4] [2]));
  sky130_fd_sc_hd__edfxtp_1 _26879_ (.CLK(clk),
     .D(eg_in_data[19]),
-    .DE(net106),
+    .DE(_01140_),
     .Q(\egress_out[1].u_egress.ques.g_class[0].u_fifo.memory[4] [3]));
  sky130_fd_sc_hd__edfxtp_1 _26880_ (.CLK(clk),
     .D(eg_in_data[20]),
-    .DE(net106),
+    .DE(_01140_),
     .Q(\egress_out[1].u_egress.ques.g_class[0].u_fifo.memory[4] [4]));
  sky130_fd_sc_hd__edfxtp_1 _26881_ (.CLK(clk),
     .D(eg_in_data[21]),
-    .DE(net106),
+    .DE(_01140_),
     .Q(\egress_out[1].u_egress.ques.g_class[0].u_fifo.memory[4] [5]));
  sky130_fd_sc_hd__edfxtp_1 _26882_ (.CLK(clk),
     .D(eg_in_data[22]),
-    .DE(net106),
+    .DE(_01140_),
     .Q(\egress_out[1].u_egress.ques.g_class[0].u_fifo.memory[4] [6]));
  sky130_fd_sc_hd__edfxtp_1 _26883_ (.CLK(clk),
     .D(eg_in_data[23]),
-    .DE(net106),
+    .DE(_01140_),
     .Q(\egress_out[1].u_egress.ques.g_class[0].u_fifo.memory[4] [7]));
  sky130_fd_sc_hd__edfxtp_1 _26884_ (.CLK(clk),
     .D(eg_in_data[24]),
@@ -72122,35 +72021,35 @@ module switch_top (clk,
     .Q(\egress_out[1].u_egress.ques.g_class[0].u_fifo.memory[5] [15]));
  sky130_fd_sc_hd__edfxtp_1 _26908_ (.CLK(clk),
     .D(eg_in_data[16]),
-    .DE(net107),
+    .DE(_01142_),
     .Q(\egress_out[1].u_egress.ques.g_class[0].u_fifo.memory[6] [0]));
  sky130_fd_sc_hd__edfxtp_1 _26909_ (.CLK(clk),
     .D(eg_in_data[17]),
-    .DE(net107),
+    .DE(_01142_),
     .Q(\egress_out[1].u_egress.ques.g_class[0].u_fifo.memory[6] [1]));
  sky130_fd_sc_hd__edfxtp_1 _26910_ (.CLK(clk),
     .D(eg_in_data[18]),
-    .DE(net107),
+    .DE(_01142_),
     .Q(\egress_out[1].u_egress.ques.g_class[0].u_fifo.memory[6] [2]));
  sky130_fd_sc_hd__edfxtp_1 _26911_ (.CLK(clk),
     .D(eg_in_data[19]),
-    .DE(net107),
+    .DE(_01142_),
     .Q(\egress_out[1].u_egress.ques.g_class[0].u_fifo.memory[6] [3]));
  sky130_fd_sc_hd__edfxtp_1 _26912_ (.CLK(clk),
     .D(eg_in_data[20]),
-    .DE(net107),
+    .DE(_01142_),
     .Q(\egress_out[1].u_egress.ques.g_class[0].u_fifo.memory[6] [4]));
  sky130_fd_sc_hd__edfxtp_1 _26913_ (.CLK(clk),
     .D(eg_in_data[21]),
-    .DE(net107),
+    .DE(_01142_),
     .Q(\egress_out[1].u_egress.ques.g_class[0].u_fifo.memory[6] [5]));
  sky130_fd_sc_hd__edfxtp_1 _26914_ (.CLK(clk),
     .D(eg_in_data[22]),
-    .DE(net107),
+    .DE(_01142_),
     .Q(\egress_out[1].u_egress.ques.g_class[0].u_fifo.memory[6] [6]));
  sky130_fd_sc_hd__edfxtp_1 _26915_ (.CLK(clk),
     .D(eg_in_data[23]),
-    .DE(net107),
+    .DE(_01142_),
     .Q(\egress_out[1].u_egress.ques.g_class[0].u_fifo.memory[6] [7]));
  sky130_fd_sc_hd__edfxtp_1 _26916_ (.CLK(clk),
     .D(eg_in_data[24]),
@@ -72313,11 +72212,11 @@ module switch_top (clk,
     .DE(_01340_),
     .Q(\g_in[0].u_voq.g_voq[1].u_fifo.memory[4] [15]));
  sky130_fd_sc_hd__edfxtp_1 _26956_ (.CLK(clk),
-    .D(net59),
+    .D(eg_in_data[0]),
     .DE(net5),
     .Q(\egress_out[0].u_egress.ques.g_class[7].u_fifo.memory[0] [0]));
  sky130_fd_sc_hd__edfxtp_1 _26957_ (.CLK(clk),
-    .D(net78),
+    .D(eg_in_data[1]),
     .DE(net5),
     .Q(\egress_out[0].u_egress.ques.g_class[7].u_fifo.memory[0] [1]));
  sky130_fd_sc_hd__edfxtp_1 _26958_ (.CLK(clk),
@@ -72377,36 +72276,36 @@ module switch_top (clk,
     .DE(_01128_),
     .Q(\egress_out[0].u_egress.ques.g_class[7].u_fifo.memory[0] [15]));
  sky130_fd_sc_hd__edfxtp_1 _26972_ (.CLK(clk),
-    .D(net59),
-    .DE(net41),
+    .D(eg_in_data[0]),
+    .DE(_01129_),
     .Q(\egress_out[0].u_egress.ques.g_class[7].u_fifo.memory[1] [0]));
  sky130_fd_sc_hd__edfxtp_1 _26973_ (.CLK(clk),
-    .D(net78),
-    .DE(net41),
+    .D(eg_in_data[1]),
+    .DE(_01129_),
     .Q(\egress_out[0].u_egress.ques.g_class[7].u_fifo.memory[1] [1]));
  sky130_fd_sc_hd__edfxtp_1 _26974_ (.CLK(clk),
     .D(eg_in_data[2]),
-    .DE(net41),
+    .DE(_01129_),
     .Q(\egress_out[0].u_egress.ques.g_class[7].u_fifo.memory[1] [2]));
  sky130_fd_sc_hd__edfxtp_1 _26975_ (.CLK(clk),
     .D(eg_in_data[3]),
-    .DE(net41),
+    .DE(_01129_),
     .Q(\egress_out[0].u_egress.ques.g_class[7].u_fifo.memory[1] [3]));
  sky130_fd_sc_hd__edfxtp_1 _26976_ (.CLK(clk),
     .D(eg_in_data[4]),
-    .DE(net41),
+    .DE(_01129_),
     .Q(\egress_out[0].u_egress.ques.g_class[7].u_fifo.memory[1] [4]));
  sky130_fd_sc_hd__edfxtp_1 _26977_ (.CLK(clk),
     .D(eg_in_data[5]),
-    .DE(net41),
+    .DE(_01129_),
     .Q(\egress_out[0].u_egress.ques.g_class[7].u_fifo.memory[1] [5]));
  sky130_fd_sc_hd__edfxtp_1 _26978_ (.CLK(clk),
     .D(eg_in_data[6]),
-    .DE(net41),
+    .DE(_01129_),
     .Q(\egress_out[0].u_egress.ques.g_class[7].u_fifo.memory[1] [6]));
  sky130_fd_sc_hd__edfxtp_1 _26979_ (.CLK(clk),
     .D(eg_in_data[7]),
-    .DE(net41),
+    .DE(_01129_),
     .Q(\egress_out[0].u_egress.ques.g_class[7].u_fifo.memory[1] [7]));
  sky130_fd_sc_hd__edfxtp_1 _26980_ (.CLK(clk),
     .D(eg_in_data[8]),
@@ -72441,36 +72340,36 @@ module switch_top (clk,
     .DE(_01129_),
     .Q(\egress_out[0].u_egress.ques.g_class[7].u_fifo.memory[1] [15]));
  sky130_fd_sc_hd__edfxtp_1 _26988_ (.CLK(clk),
-    .D(net59),
-    .DE(net70),
+    .D(eg_in_data[0]),
+    .DE(_01130_),
     .Q(\egress_out[0].u_egress.ques.g_class[7].u_fifo.memory[2] [0]));
  sky130_fd_sc_hd__edfxtp_1 _26989_ (.CLK(clk),
-    .D(net78),
-    .DE(net70),
+    .D(eg_in_data[1]),
+    .DE(_01130_),
     .Q(\egress_out[0].u_egress.ques.g_class[7].u_fifo.memory[2] [1]));
  sky130_fd_sc_hd__edfxtp_1 _26990_ (.CLK(clk),
     .D(eg_in_data[2]),
-    .DE(net70),
+    .DE(_01130_),
     .Q(\egress_out[0].u_egress.ques.g_class[7].u_fifo.memory[2] [2]));
  sky130_fd_sc_hd__edfxtp_1 _26991_ (.CLK(clk),
     .D(eg_in_data[3]),
-    .DE(net70),
+    .DE(_01130_),
     .Q(\egress_out[0].u_egress.ques.g_class[7].u_fifo.memory[2] [3]));
  sky130_fd_sc_hd__edfxtp_1 _26992_ (.CLK(clk),
     .D(eg_in_data[4]),
-    .DE(net70),
+    .DE(_01130_),
     .Q(\egress_out[0].u_egress.ques.g_class[7].u_fifo.memory[2] [4]));
  sky130_fd_sc_hd__edfxtp_1 _26993_ (.CLK(clk),
     .D(eg_in_data[5]),
-    .DE(net70),
+    .DE(_01130_),
     .Q(\egress_out[0].u_egress.ques.g_class[7].u_fifo.memory[2] [5]));
  sky130_fd_sc_hd__edfxtp_1 _26994_ (.CLK(clk),
     .D(eg_in_data[6]),
-    .DE(net70),
+    .DE(_01130_),
     .Q(\egress_out[0].u_egress.ques.g_class[7].u_fifo.memory[2] [6]));
  sky130_fd_sc_hd__edfxtp_1 _26995_ (.CLK(clk),
     .D(eg_in_data[7]),
-    .DE(net70),
+    .DE(_01130_),
     .Q(\egress_out[0].u_egress.ques.g_class[7].u_fifo.memory[2] [7]));
  sky130_fd_sc_hd__edfxtp_1 _26996_ (.CLK(clk),
     .D(eg_in_data[8]),
@@ -72505,11 +72404,11 @@ module switch_top (clk,
     .DE(_01130_),
     .Q(\egress_out[0].u_egress.ques.g_class[7].u_fifo.memory[2] [15]));
  sky130_fd_sc_hd__edfxtp_1 _27004_ (.CLK(clk),
-    .D(net59),
+    .D(eg_in_data[0]),
     .DE(_01131_),
     .Q(\egress_out[0].u_egress.ques.g_class[7].u_fifo.memory[3] [0]));
  sky130_fd_sc_hd__edfxtp_1 _27005_ (.CLK(clk),
-    .D(net78),
+    .D(eg_in_data[1]),
     .DE(_01131_),
     .Q(\egress_out[0].u_egress.ques.g_class[7].u_fifo.memory[3] [1]));
  sky130_fd_sc_hd__edfxtp_1 _27006_ (.CLK(clk),
@@ -72569,36 +72468,36 @@ module switch_top (clk,
     .DE(_01131_),
     .Q(\egress_out[0].u_egress.ques.g_class[7].u_fifo.memory[3] [15]));
  sky130_fd_sc_hd__edfxtp_1 _27020_ (.CLK(clk),
-    .D(net59),
-    .DE(net68),
+    .D(eg_in_data[0]),
+    .DE(_01132_),
     .Q(\egress_out[0].u_egress.ques.g_class[7].u_fifo.memory[4] [0]));
  sky130_fd_sc_hd__edfxtp_1 _27021_ (.CLK(clk),
-    .D(net78),
-    .DE(net68),
+    .D(eg_in_data[1]),
+    .DE(_01132_),
     .Q(\egress_out[0].u_egress.ques.g_class[7].u_fifo.memory[4] [1]));
  sky130_fd_sc_hd__edfxtp_1 _27022_ (.CLK(clk),
     .D(eg_in_data[2]),
-    .DE(net68),
+    .DE(_01132_),
     .Q(\egress_out[0].u_egress.ques.g_class[7].u_fifo.memory[4] [2]));
  sky130_fd_sc_hd__edfxtp_1 _27023_ (.CLK(clk),
     .D(eg_in_data[3]),
-    .DE(net68),
+    .DE(_01132_),
     .Q(\egress_out[0].u_egress.ques.g_class[7].u_fifo.memory[4] [3]));
  sky130_fd_sc_hd__edfxtp_1 _27024_ (.CLK(clk),
     .D(eg_in_data[4]),
-    .DE(net68),
+    .DE(_01132_),
     .Q(\egress_out[0].u_egress.ques.g_class[7].u_fifo.memory[4] [4]));
  sky130_fd_sc_hd__edfxtp_1 _27025_ (.CLK(clk),
     .D(eg_in_data[5]),
-    .DE(net68),
+    .DE(_01132_),
     .Q(\egress_out[0].u_egress.ques.g_class[7].u_fifo.memory[4] [5]));
  sky130_fd_sc_hd__edfxtp_1 _27026_ (.CLK(clk),
     .D(eg_in_data[6]),
-    .DE(net68),
+    .DE(_01132_),
     .Q(\egress_out[0].u_egress.ques.g_class[7].u_fifo.memory[4] [6]));
  sky130_fd_sc_hd__edfxtp_1 _27027_ (.CLK(clk),
     .D(eg_in_data[7]),
-    .DE(net68),
+    .DE(_01132_),
     .Q(\egress_out[0].u_egress.ques.g_class[7].u_fifo.memory[4] [7]));
  sky130_fd_sc_hd__edfxtp_1 _27028_ (.CLK(clk),
     .D(eg_in_data[8]),
@@ -72633,11 +72532,11 @@ module switch_top (clk,
     .DE(_01132_),
     .Q(\egress_out[0].u_egress.ques.g_class[7].u_fifo.memory[4] [15]));
  sky130_fd_sc_hd__edfxtp_1 _27036_ (.CLK(clk),
-    .D(net59),
+    .D(eg_in_data[0]),
     .DE(_01133_),
     .Q(\egress_out[0].u_egress.ques.g_class[7].u_fifo.memory[5] [0]));
  sky130_fd_sc_hd__edfxtp_1 _27037_ (.CLK(clk),
-    .D(net78),
+    .D(eg_in_data[1]),
     .DE(_01133_),
     .Q(\egress_out[0].u_egress.ques.g_class[7].u_fifo.memory[5] [1]));
  sky130_fd_sc_hd__edfxtp_1 _27038_ (.CLK(clk),
@@ -72697,36 +72596,36 @@ module switch_top (clk,
     .DE(_01133_),
     .Q(\egress_out[0].u_egress.ques.g_class[7].u_fifo.memory[5] [15]));
  sky130_fd_sc_hd__edfxtp_1 _27052_ (.CLK(clk),
-    .D(net59),
-    .DE(net69),
+    .D(eg_in_data[0]),
+    .DE(_01134_),
     .Q(\egress_out[0].u_egress.ques.g_class[7].u_fifo.memory[6] [0]));
  sky130_fd_sc_hd__edfxtp_1 _27053_ (.CLK(clk),
-    .D(net78),
-    .DE(net69),
+    .D(eg_in_data[1]),
+    .DE(_01134_),
     .Q(\egress_out[0].u_egress.ques.g_class[7].u_fifo.memory[6] [1]));
  sky130_fd_sc_hd__edfxtp_1 _27054_ (.CLK(clk),
     .D(eg_in_data[2]),
-    .DE(net69),
+    .DE(_01134_),
     .Q(\egress_out[0].u_egress.ques.g_class[7].u_fifo.memory[6] [2]));
  sky130_fd_sc_hd__edfxtp_1 _27055_ (.CLK(clk),
     .D(eg_in_data[3]),
-    .DE(net69),
+    .DE(_01134_),
     .Q(\egress_out[0].u_egress.ques.g_class[7].u_fifo.memory[6] [3]));
  sky130_fd_sc_hd__edfxtp_1 _27056_ (.CLK(clk),
     .D(eg_in_data[4]),
-    .DE(net69),
+    .DE(_01134_),
     .Q(\egress_out[0].u_egress.ques.g_class[7].u_fifo.memory[6] [4]));
  sky130_fd_sc_hd__edfxtp_1 _27057_ (.CLK(clk),
     .D(eg_in_data[5]),
-    .DE(net69),
+    .DE(_01134_),
     .Q(\egress_out[0].u_egress.ques.g_class[7].u_fifo.memory[6] [5]));
  sky130_fd_sc_hd__edfxtp_1 _27058_ (.CLK(clk),
     .D(eg_in_data[6]),
-    .DE(net69),
+    .DE(_01134_),
     .Q(\egress_out[0].u_egress.ques.g_class[7].u_fifo.memory[6] [6]));
  sky130_fd_sc_hd__edfxtp_1 _27059_ (.CLK(clk),
     .D(eg_in_data[7]),
-    .DE(net69),
+    .DE(_01134_),
     .Q(\egress_out[0].u_egress.ques.g_class[7].u_fifo.memory[6] [7]));
  sky130_fd_sc_hd__edfxtp_1 _27060_ (.CLK(clk),
     .D(eg_in_data[8]),
@@ -72761,11 +72660,11 @@ module switch_top (clk,
     .DE(_01134_),
     .Q(\egress_out[0].u_egress.ques.g_class[7].u_fifo.memory[6] [15]));
  sky130_fd_sc_hd__edfxtp_1 _27068_ (.CLK(clk),
-    .D(net59),
+    .D(eg_in_data[0]),
     .DE(_01135_),
     .Q(\egress_out[0].u_egress.ques.g_class[7].u_fifo.memory[7] [0]));
  sky130_fd_sc_hd__edfxtp_1 _27069_ (.CLK(clk),
-    .D(net78),
+    .D(eg_in_data[1]),
     .DE(_01135_),
     .Q(\egress_out[0].u_egress.ques.g_class[7].u_fifo.memory[7] [1]));
  sky130_fd_sc_hd__edfxtp_1 _27070_ (.CLK(clk),
@@ -72889,11 +72788,11 @@ module switch_top (clk,
     .DE(_01341_),
     .Q(\g_in[0].u_voq.g_voq[1].u_fifo.memory[5] [15]));
  sky130_fd_sc_hd__edfxtp_1 _27100_ (.CLK(clk),
-    .D(net59),
+    .D(eg_in_data[0]),
     .DE(_01120_),
     .Q(\egress_out[0].u_egress.ques.g_class[6].u_fifo.memory[0] [0]));
  sky130_fd_sc_hd__edfxtp_1 _27101_ (.CLK(clk),
-    .D(net78),
+    .D(eg_in_data[1]),
     .DE(_01120_),
     .Q(\egress_out[0].u_egress.ques.g_class[6].u_fifo.memory[0] [1]));
  sky130_fd_sc_hd__edfxtp_1 _27102_ (.CLK(clk),
@@ -72953,36 +72852,36 @@ module switch_top (clk,
     .DE(_01120_),
     .Q(\egress_out[0].u_egress.ques.g_class[6].u_fifo.memory[0] [15]));
  sky130_fd_sc_hd__edfxtp_1 _27116_ (.CLK(clk),
-    .D(net59),
-    .DE(net43),
+    .D(eg_in_data[0]),
+    .DE(_01121_),
     .Q(\egress_out[0].u_egress.ques.g_class[6].u_fifo.memory[1] [0]));
  sky130_fd_sc_hd__edfxtp_1 _27117_ (.CLK(clk),
-    .D(net78),
-    .DE(net43),
+    .D(eg_in_data[1]),
+    .DE(_01121_),
     .Q(\egress_out[0].u_egress.ques.g_class[6].u_fifo.memory[1] [1]));
  sky130_fd_sc_hd__edfxtp_1 _27118_ (.CLK(clk),
     .D(eg_in_data[2]),
-    .DE(net43),
+    .DE(_01121_),
     .Q(\egress_out[0].u_egress.ques.g_class[6].u_fifo.memory[1] [2]));
  sky130_fd_sc_hd__edfxtp_1 _27119_ (.CLK(clk),
     .D(eg_in_data[3]),
-    .DE(net43),
+    .DE(_01121_),
     .Q(\egress_out[0].u_egress.ques.g_class[6].u_fifo.memory[1] [3]));
  sky130_fd_sc_hd__edfxtp_1 _27120_ (.CLK(clk),
     .D(eg_in_data[4]),
-    .DE(net43),
+    .DE(_01121_),
     .Q(\egress_out[0].u_egress.ques.g_class[6].u_fifo.memory[1] [4]));
  sky130_fd_sc_hd__edfxtp_1 _27121_ (.CLK(clk),
     .D(eg_in_data[5]),
-    .DE(net43),
+    .DE(_01121_),
     .Q(\egress_out[0].u_egress.ques.g_class[6].u_fifo.memory[1] [5]));
  sky130_fd_sc_hd__edfxtp_1 _27122_ (.CLK(clk),
     .D(eg_in_data[6]),
-    .DE(net43),
+    .DE(_01121_),
     .Q(\egress_out[0].u_egress.ques.g_class[6].u_fifo.memory[1] [6]));
  sky130_fd_sc_hd__edfxtp_1 _27123_ (.CLK(clk),
     .D(eg_in_data[7]),
-    .DE(net43),
+    .DE(_01121_),
     .Q(\egress_out[0].u_egress.ques.g_class[6].u_fifo.memory[1] [7]));
  sky130_fd_sc_hd__edfxtp_1 _27124_ (.CLK(clk),
     .D(eg_in_data[8]),
@@ -73017,36 +72916,36 @@ module switch_top (clk,
     .DE(_01121_),
     .Q(\egress_out[0].u_egress.ques.g_class[6].u_fifo.memory[1] [15]));
  sky130_fd_sc_hd__edfxtp_1 _27132_ (.CLK(clk),
-    .D(net59),
-    .DE(net119),
+    .D(eg_in_data[0]),
+    .DE(_01122_),
     .Q(\egress_out[0].u_egress.ques.g_class[6].u_fifo.memory[2] [0]));
  sky130_fd_sc_hd__edfxtp_1 _27133_ (.CLK(clk),
-    .D(net78),
-    .DE(net119),
+    .D(eg_in_data[1]),
+    .DE(_01122_),
     .Q(\egress_out[0].u_egress.ques.g_class[6].u_fifo.memory[2] [1]));
  sky130_fd_sc_hd__edfxtp_1 _27134_ (.CLK(clk),
     .D(eg_in_data[2]),
-    .DE(net119),
+    .DE(_01122_),
     .Q(\egress_out[0].u_egress.ques.g_class[6].u_fifo.memory[2] [2]));
  sky130_fd_sc_hd__edfxtp_1 _27135_ (.CLK(clk),
     .D(eg_in_data[3]),
-    .DE(net119),
+    .DE(_01122_),
     .Q(\egress_out[0].u_egress.ques.g_class[6].u_fifo.memory[2] [3]));
  sky130_fd_sc_hd__edfxtp_1 _27136_ (.CLK(clk),
     .D(eg_in_data[4]),
-    .DE(net119),
+    .DE(_01122_),
     .Q(\egress_out[0].u_egress.ques.g_class[6].u_fifo.memory[2] [4]));
  sky130_fd_sc_hd__edfxtp_1 _27137_ (.CLK(clk),
     .D(eg_in_data[5]),
-    .DE(net119),
+    .DE(_01122_),
     .Q(\egress_out[0].u_egress.ques.g_class[6].u_fifo.memory[2] [5]));
  sky130_fd_sc_hd__edfxtp_1 _27138_ (.CLK(clk),
     .D(eg_in_data[6]),
-    .DE(net119),
+    .DE(_01122_),
     .Q(\egress_out[0].u_egress.ques.g_class[6].u_fifo.memory[2] [6]));
  sky130_fd_sc_hd__edfxtp_1 _27139_ (.CLK(clk),
     .D(eg_in_data[7]),
-    .DE(net119),
+    .DE(_01122_),
     .Q(\egress_out[0].u_egress.ques.g_class[6].u_fifo.memory[2] [7]));
  sky130_fd_sc_hd__edfxtp_1 _27140_ (.CLK(clk),
     .D(eg_in_data[8]),
@@ -73081,11 +72980,11 @@ module switch_top (clk,
     .DE(_01122_),
     .Q(\egress_out[0].u_egress.ques.g_class[6].u_fifo.memory[2] [15]));
  sky130_fd_sc_hd__edfxtp_1 _27148_ (.CLK(clk),
-    .D(net59),
+    .D(eg_in_data[0]),
     .DE(_01123_),
     .Q(\egress_out[0].u_egress.ques.g_class[6].u_fifo.memory[3] [0]));
  sky130_fd_sc_hd__edfxtp_1 _27149_ (.CLK(clk),
-    .D(net78),
+    .D(eg_in_data[1]),
     .DE(_01123_),
     .Q(\egress_out[0].u_egress.ques.g_class[6].u_fifo.memory[3] [1]));
  sky130_fd_sc_hd__edfxtp_1 _27150_ (.CLK(clk),
@@ -73145,36 +73044,36 @@ module switch_top (clk,
     .DE(_01123_),
     .Q(\egress_out[0].u_egress.ques.g_class[6].u_fifo.memory[3] [15]));
  sky130_fd_sc_hd__edfxtp_1 _27164_ (.CLK(clk),
-    .D(net59),
-    .DE(net117),
+    .D(eg_in_data[0]),
+    .DE(_01124_),
     .Q(\egress_out[0].u_egress.ques.g_class[6].u_fifo.memory[4] [0]));
  sky130_fd_sc_hd__edfxtp_1 _27165_ (.CLK(clk),
-    .D(net78),
-    .DE(net117),
+    .D(eg_in_data[1]),
+    .DE(_01124_),
     .Q(\egress_out[0].u_egress.ques.g_class[6].u_fifo.memory[4] [1]));
  sky130_fd_sc_hd__edfxtp_1 _27166_ (.CLK(clk),
     .D(eg_in_data[2]),
-    .DE(net117),
+    .DE(_01124_),
     .Q(\egress_out[0].u_egress.ques.g_class[6].u_fifo.memory[4] [2]));
  sky130_fd_sc_hd__edfxtp_1 _27167_ (.CLK(clk),
     .D(eg_in_data[3]),
-    .DE(net117),
+    .DE(_01124_),
     .Q(\egress_out[0].u_egress.ques.g_class[6].u_fifo.memory[4] [3]));
  sky130_fd_sc_hd__edfxtp_1 _27168_ (.CLK(clk),
     .D(eg_in_data[4]),
-    .DE(net117),
+    .DE(_01124_),
     .Q(\egress_out[0].u_egress.ques.g_class[6].u_fifo.memory[4] [4]));
  sky130_fd_sc_hd__edfxtp_1 _27169_ (.CLK(clk),
     .D(eg_in_data[5]),
-    .DE(net117),
+    .DE(_01124_),
     .Q(\egress_out[0].u_egress.ques.g_class[6].u_fifo.memory[4] [5]));
  sky130_fd_sc_hd__edfxtp_1 _27170_ (.CLK(clk),
     .D(eg_in_data[6]),
-    .DE(net117),
+    .DE(_01124_),
     .Q(\egress_out[0].u_egress.ques.g_class[6].u_fifo.memory[4] [6]));
  sky130_fd_sc_hd__edfxtp_1 _27171_ (.CLK(clk),
     .D(eg_in_data[7]),
-    .DE(net117),
+    .DE(_01124_),
     .Q(\egress_out[0].u_egress.ques.g_class[6].u_fifo.memory[4] [7]));
  sky130_fd_sc_hd__edfxtp_1 _27172_ (.CLK(clk),
     .D(eg_in_data[8]),
@@ -73209,11 +73108,11 @@ module switch_top (clk,
     .DE(_01124_),
     .Q(\egress_out[0].u_egress.ques.g_class[6].u_fifo.memory[4] [15]));
  sky130_fd_sc_hd__edfxtp_1 _27180_ (.CLK(clk),
-    .D(net59),
+    .D(eg_in_data[0]),
     .DE(_01125_),
     .Q(\egress_out[0].u_egress.ques.g_class[6].u_fifo.memory[5] [0]));
  sky130_fd_sc_hd__edfxtp_1 _27181_ (.CLK(clk),
-    .D(net78),
+    .D(eg_in_data[1]),
     .DE(_01125_),
     .Q(\egress_out[0].u_egress.ques.g_class[6].u_fifo.memory[5] [1]));
  sky130_fd_sc_hd__edfxtp_1 _27182_ (.CLK(clk),
@@ -73273,36 +73172,36 @@ module switch_top (clk,
     .DE(_01125_),
     .Q(\egress_out[0].u_egress.ques.g_class[6].u_fifo.memory[5] [15]));
  sky130_fd_sc_hd__edfxtp_1 _27196_ (.CLK(clk),
-    .D(net59),
-    .DE(net118),
+    .D(eg_in_data[0]),
+    .DE(_01126_),
     .Q(\egress_out[0].u_egress.ques.g_class[6].u_fifo.memory[6] [0]));
  sky130_fd_sc_hd__edfxtp_1 _27197_ (.CLK(clk),
-    .D(net78),
-    .DE(net118),
+    .D(eg_in_data[1]),
+    .DE(_01126_),
     .Q(\egress_out[0].u_egress.ques.g_class[6].u_fifo.memory[6] [1]));
  sky130_fd_sc_hd__edfxtp_1 _27198_ (.CLK(clk),
     .D(eg_in_data[2]),
-    .DE(net118),
+    .DE(_01126_),
     .Q(\egress_out[0].u_egress.ques.g_class[6].u_fifo.memory[6] [2]));
  sky130_fd_sc_hd__edfxtp_1 _27199_ (.CLK(clk),
     .D(eg_in_data[3]),
-    .DE(net118),
+    .DE(_01126_),
     .Q(\egress_out[0].u_egress.ques.g_class[6].u_fifo.memory[6] [3]));
  sky130_fd_sc_hd__edfxtp_1 _27200_ (.CLK(clk),
     .D(eg_in_data[4]),
-    .DE(net118),
+    .DE(_01126_),
     .Q(\egress_out[0].u_egress.ques.g_class[6].u_fifo.memory[6] [4]));
  sky130_fd_sc_hd__edfxtp_1 _27201_ (.CLK(clk),
     .D(eg_in_data[5]),
-    .DE(net118),
+    .DE(_01126_),
     .Q(\egress_out[0].u_egress.ques.g_class[6].u_fifo.memory[6] [5]));
  sky130_fd_sc_hd__edfxtp_1 _27202_ (.CLK(clk),
     .D(eg_in_data[6]),
-    .DE(net118),
+    .DE(_01126_),
     .Q(\egress_out[0].u_egress.ques.g_class[6].u_fifo.memory[6] [6]));
  sky130_fd_sc_hd__edfxtp_1 _27203_ (.CLK(clk),
     .D(eg_in_data[7]),
-    .DE(net118),
+    .DE(_01126_),
     .Q(\egress_out[0].u_egress.ques.g_class[6].u_fifo.memory[6] [7]));
  sky130_fd_sc_hd__edfxtp_1 _27204_ (.CLK(clk),
     .D(eg_in_data[8]),
@@ -73337,11 +73236,11 @@ module switch_top (clk,
     .DE(_01126_),
     .Q(\egress_out[0].u_egress.ques.g_class[6].u_fifo.memory[6] [15]));
  sky130_fd_sc_hd__edfxtp_1 _27212_ (.CLK(clk),
-    .D(net59),
+    .D(eg_in_data[0]),
     .DE(_01127_),
     .Q(\egress_out[0].u_egress.ques.g_class[6].u_fifo.memory[7] [0]));
  sky130_fd_sc_hd__edfxtp_1 _27213_ (.CLK(clk),
-    .D(net78),
+    .D(eg_in_data[1]),
     .DE(_01127_),
     .Q(\egress_out[0].u_egress.ques.g_class[6].u_fifo.memory[7] [1]));
  sky130_fd_sc_hd__edfxtp_1 _27214_ (.CLK(clk),
@@ -73401,36 +73300,36 @@ module switch_top (clk,
     .DE(_01127_),
     .Q(\egress_out[0].u_egress.ques.g_class[6].u_fifo.memory[7] [15]));
  sky130_fd_sc_hd__edfxtp_1 _27228_ (.CLK(clk),
-    .D(net59),
-    .DE(net34),
+    .D(eg_in_data[0]),
+    .DE(_01112_),
     .Q(\egress_out[0].u_egress.ques.g_class[5].u_fifo.memory[0] [0]));
  sky130_fd_sc_hd__edfxtp_1 _27229_ (.CLK(clk),
-    .D(net78),
-    .DE(net34),
+    .D(eg_in_data[1]),
+    .DE(_01112_),
     .Q(\egress_out[0].u_egress.ques.g_class[5].u_fifo.memory[0] [1]));
  sky130_fd_sc_hd__edfxtp_1 _27230_ (.CLK(clk),
     .D(eg_in_data[2]),
-    .DE(net34),
+    .DE(_01112_),
     .Q(\egress_out[0].u_egress.ques.g_class[5].u_fifo.memory[0] [2]));
  sky130_fd_sc_hd__edfxtp_1 _27231_ (.CLK(clk),
     .D(eg_in_data[3]),
-    .DE(net34),
+    .DE(_01112_),
     .Q(\egress_out[0].u_egress.ques.g_class[5].u_fifo.memory[0] [3]));
  sky130_fd_sc_hd__edfxtp_1 _27232_ (.CLK(clk),
     .D(eg_in_data[4]),
-    .DE(net34),
+    .DE(_01112_),
     .Q(\egress_out[0].u_egress.ques.g_class[5].u_fifo.memory[0] [4]));
  sky130_fd_sc_hd__edfxtp_1 _27233_ (.CLK(clk),
     .D(eg_in_data[5]),
-    .DE(net34),
+    .DE(_01112_),
     .Q(\egress_out[0].u_egress.ques.g_class[5].u_fifo.memory[0] [5]));
  sky130_fd_sc_hd__edfxtp_1 _27234_ (.CLK(clk),
     .D(eg_in_data[6]),
-    .DE(net34),
+    .DE(_01112_),
     .Q(\egress_out[0].u_egress.ques.g_class[5].u_fifo.memory[0] [6]));
  sky130_fd_sc_hd__edfxtp_1 _27235_ (.CLK(clk),
     .D(eg_in_data[7]),
-    .DE(net34),
+    .DE(_01112_),
     .Q(\egress_out[0].u_egress.ques.g_class[5].u_fifo.memory[0] [7]));
  sky130_fd_sc_hd__edfxtp_1 _27236_ (.CLK(clk),
     .D(eg_in_data[8]),
@@ -73465,36 +73364,36 @@ module switch_top (clk,
     .DE(_01112_),
     .Q(\egress_out[0].u_egress.ques.g_class[5].u_fifo.memory[0] [15]));
  sky130_fd_sc_hd__edfxtp_1 _27244_ (.CLK(clk),
-    .D(net59),
-    .DE(net35),
+    .D(eg_in_data[0]),
+    .DE(_01113_),
     .Q(\egress_out[0].u_egress.ques.g_class[5].u_fifo.memory[1] [0]));
  sky130_fd_sc_hd__edfxtp_1 _27245_ (.CLK(clk),
-    .D(net78),
-    .DE(net35),
+    .D(eg_in_data[1]),
+    .DE(_01113_),
     .Q(\egress_out[0].u_egress.ques.g_class[5].u_fifo.memory[1] [1]));
  sky130_fd_sc_hd__edfxtp_1 _27246_ (.CLK(clk),
     .D(eg_in_data[2]),
-    .DE(net35),
+    .DE(_01113_),
     .Q(\egress_out[0].u_egress.ques.g_class[5].u_fifo.memory[1] [2]));
  sky130_fd_sc_hd__edfxtp_1 _27247_ (.CLK(clk),
     .D(eg_in_data[3]),
-    .DE(net35),
+    .DE(_01113_),
     .Q(\egress_out[0].u_egress.ques.g_class[5].u_fifo.memory[1] [3]));
  sky130_fd_sc_hd__edfxtp_1 _27248_ (.CLK(clk),
     .D(eg_in_data[4]),
-    .DE(net35),
+    .DE(_01113_),
     .Q(\egress_out[0].u_egress.ques.g_class[5].u_fifo.memory[1] [4]));
  sky130_fd_sc_hd__edfxtp_1 _27249_ (.CLK(clk),
     .D(eg_in_data[5]),
-    .DE(net35),
+    .DE(_01113_),
     .Q(\egress_out[0].u_egress.ques.g_class[5].u_fifo.memory[1] [5]));
  sky130_fd_sc_hd__edfxtp_1 _27250_ (.CLK(clk),
     .D(eg_in_data[6]),
-    .DE(net35),
+    .DE(_01113_),
     .Q(\egress_out[0].u_egress.ques.g_class[5].u_fifo.memory[1] [6]));
  sky130_fd_sc_hd__edfxtp_1 _27251_ (.CLK(clk),
     .D(eg_in_data[7]),
-    .DE(net35),
+    .DE(_01113_),
     .Q(\egress_out[0].u_egress.ques.g_class[5].u_fifo.memory[1] [7]));
  sky130_fd_sc_hd__edfxtp_1 _27252_ (.CLK(clk),
     .D(eg_in_data[8]),
@@ -73529,11 +73428,11 @@ module switch_top (clk,
     .DE(_01113_),
     .Q(\egress_out[0].u_egress.ques.g_class[5].u_fifo.memory[1] [15]));
  sky130_fd_sc_hd__edfxtp_1 _27260_ (.CLK(clk),
-    .D(net59),
+    .D(eg_in_data[0]),
     .DE(_01114_),
     .Q(\egress_out[0].u_egress.ques.g_class[5].u_fifo.memory[2] [0]));
  sky130_fd_sc_hd__edfxtp_1 _27261_ (.CLK(clk),
-    .D(net78),
+    .D(eg_in_data[1]),
     .DE(_01114_),
     .Q(\egress_out[0].u_egress.ques.g_class[5].u_fifo.memory[2] [1]));
  sky130_fd_sc_hd__edfxtp_1 _27262_ (.CLK(clk),
@@ -73593,11 +73492,11 @@ module switch_top (clk,
     .DE(_01114_),
     .Q(\egress_out[0].u_egress.ques.g_class[5].u_fifo.memory[2] [15]));
  sky130_fd_sc_hd__edfxtp_1 _27276_ (.CLK(clk),
-    .D(net59),
+    .D(eg_in_data[0]),
     .DE(_01115_),
     .Q(\egress_out[0].u_egress.ques.g_class[5].u_fifo.memory[3] [0]));
  sky130_fd_sc_hd__edfxtp_1 _27277_ (.CLK(clk),
-    .D(net78),
+    .D(eg_in_data[1]),
     .DE(_01115_),
     .Q(\egress_out[0].u_egress.ques.g_class[5].u_fifo.memory[3] [1]));
  sky130_fd_sc_hd__edfxtp_1 _27278_ (.CLK(clk),
@@ -73657,11 +73556,11 @@ module switch_top (clk,
     .DE(_01115_),
     .Q(\egress_out[0].u_egress.ques.g_class[5].u_fifo.memory[3] [15]));
  sky130_fd_sc_hd__edfxtp_1 _27292_ (.CLK(clk),
-    .D(net59),
+    .D(eg_in_data[0]),
     .DE(_01116_),
     .Q(\egress_out[0].u_egress.ques.g_class[5].u_fifo.memory[4] [0]));
  sky130_fd_sc_hd__edfxtp_1 _27293_ (.CLK(clk),
-    .D(net78),
+    .D(eg_in_data[1]),
     .DE(_01116_),
     .Q(\egress_out[0].u_egress.ques.g_class[5].u_fifo.memory[4] [1]));
  sky130_fd_sc_hd__edfxtp_1 _27294_ (.CLK(clk),
@@ -73721,11 +73620,11 @@ module switch_top (clk,
     .DE(_01116_),
     .Q(\egress_out[0].u_egress.ques.g_class[5].u_fifo.memory[4] [15]));
  sky130_fd_sc_hd__edfxtp_1 _27308_ (.CLK(clk),
-    .D(net59),
+    .D(eg_in_data[0]),
     .DE(_01117_),
     .Q(\egress_out[0].u_egress.ques.g_class[5].u_fifo.memory[5] [0]));
  sky130_fd_sc_hd__edfxtp_1 _27309_ (.CLK(clk),
-    .D(net78),
+    .D(eg_in_data[1]),
     .DE(_01117_),
     .Q(\egress_out[0].u_egress.ques.g_class[5].u_fifo.memory[5] [1]));
  sky130_fd_sc_hd__edfxtp_1 _27310_ (.CLK(clk),
@@ -73785,11 +73684,11 @@ module switch_top (clk,
     .DE(_01117_),
     .Q(\egress_out[0].u_egress.ques.g_class[5].u_fifo.memory[5] [15]));
  sky130_fd_sc_hd__edfxtp_1 _27324_ (.CLK(clk),
-    .D(net59),
+    .D(eg_in_data[0]),
     .DE(_01118_),
     .Q(\egress_out[0].u_egress.ques.g_class[5].u_fifo.memory[6] [0]));
  sky130_fd_sc_hd__edfxtp_1 _27325_ (.CLK(clk),
-    .D(net78),
+    .D(eg_in_data[1]),
     .DE(_01118_),
     .Q(\egress_out[0].u_egress.ques.g_class[5].u_fifo.memory[6] [1]));
  sky130_fd_sc_hd__edfxtp_1 _27326_ (.CLK(clk),
@@ -73849,11 +73748,11 @@ module switch_top (clk,
     .DE(_01118_),
     .Q(\egress_out[0].u_egress.ques.g_class[5].u_fifo.memory[6] [15]));
  sky130_fd_sc_hd__edfxtp_1 _27340_ (.CLK(clk),
-    .D(net59),
+    .D(eg_in_data[0]),
     .DE(_01119_),
     .Q(\egress_out[0].u_egress.ques.g_class[5].u_fifo.memory[7] [0]));
  sky130_fd_sc_hd__edfxtp_1 _27341_ (.CLK(clk),
-    .D(net78),
+    .D(eg_in_data[1]),
     .DE(_01119_),
     .Q(\egress_out[0].u_egress.ques.g_class[5].u_fifo.memory[7] [1]));
  sky130_fd_sc_hd__edfxtp_1 _27342_ (.CLK(clk),
@@ -73913,36 +73812,36 @@ module switch_top (clk,
     .DE(_01119_),
     .Q(\egress_out[0].u_egress.ques.g_class[5].u_fifo.memory[7] [15]));
  sky130_fd_sc_hd__edfxtp_1 _27356_ (.CLK(clk),
-    .D(net59),
-    .DE(net30),
+    .D(eg_in_data[0]),
+    .DE(_01104_),
     .Q(\egress_out[0].u_egress.ques.g_class[4].u_fifo.memory[0] [0]));
  sky130_fd_sc_hd__edfxtp_1 _27357_ (.CLK(clk),
-    .D(net78),
-    .DE(net30),
+    .D(eg_in_data[1]),
+    .DE(_01104_),
     .Q(\egress_out[0].u_egress.ques.g_class[4].u_fifo.memory[0] [1]));
  sky130_fd_sc_hd__edfxtp_1 _27358_ (.CLK(clk),
     .D(eg_in_data[2]),
-    .DE(net30),
+    .DE(_01104_),
     .Q(\egress_out[0].u_egress.ques.g_class[4].u_fifo.memory[0] [2]));
  sky130_fd_sc_hd__edfxtp_1 _27359_ (.CLK(clk),
     .D(eg_in_data[3]),
-    .DE(net30),
+    .DE(_01104_),
     .Q(\egress_out[0].u_egress.ques.g_class[4].u_fifo.memory[0] [3]));
  sky130_fd_sc_hd__edfxtp_1 _27360_ (.CLK(clk),
     .D(eg_in_data[4]),
-    .DE(net30),
+    .DE(_01104_),
     .Q(\egress_out[0].u_egress.ques.g_class[4].u_fifo.memory[0] [4]));
  sky130_fd_sc_hd__edfxtp_1 _27361_ (.CLK(clk),
     .D(eg_in_data[5]),
-    .DE(net30),
+    .DE(_01104_),
     .Q(\egress_out[0].u_egress.ques.g_class[4].u_fifo.memory[0] [5]));
  sky130_fd_sc_hd__edfxtp_1 _27362_ (.CLK(clk),
     .D(eg_in_data[6]),
-    .DE(net30),
+    .DE(_01104_),
     .Q(\egress_out[0].u_egress.ques.g_class[4].u_fifo.memory[0] [6]));
  sky130_fd_sc_hd__edfxtp_1 _27363_ (.CLK(clk),
     .D(eg_in_data[7]),
-    .DE(net30),
+    .DE(_01104_),
     .Q(\egress_out[0].u_egress.ques.g_class[4].u_fifo.memory[0] [7]));
  sky130_fd_sc_hd__edfxtp_1 _27364_ (.CLK(clk),
     .D(eg_in_data[8]),
@@ -73977,36 +73876,36 @@ module switch_top (clk,
     .DE(_01104_),
     .Q(\egress_out[0].u_egress.ques.g_class[4].u_fifo.memory[0] [15]));
  sky130_fd_sc_hd__edfxtp_1 _27372_ (.CLK(clk),
-    .D(net59),
-    .DE(net28),
+    .D(eg_in_data[0]),
+    .DE(_01105_),
     .Q(\egress_out[0].u_egress.ques.g_class[4].u_fifo.memory[1] [0]));
  sky130_fd_sc_hd__edfxtp_1 _27373_ (.CLK(clk),
-    .D(net78),
-    .DE(net28),
+    .D(eg_in_data[1]),
+    .DE(_01105_),
     .Q(\egress_out[0].u_egress.ques.g_class[4].u_fifo.memory[1] [1]));
  sky130_fd_sc_hd__edfxtp_1 _27374_ (.CLK(clk),
     .D(eg_in_data[2]),
-    .DE(net28),
+    .DE(_01105_),
     .Q(\egress_out[0].u_egress.ques.g_class[4].u_fifo.memory[1] [2]));
  sky130_fd_sc_hd__edfxtp_1 _27375_ (.CLK(clk),
     .D(eg_in_data[3]),
-    .DE(net28),
+    .DE(_01105_),
     .Q(\egress_out[0].u_egress.ques.g_class[4].u_fifo.memory[1] [3]));
  sky130_fd_sc_hd__edfxtp_1 _27376_ (.CLK(clk),
     .D(eg_in_data[4]),
-    .DE(net28),
+    .DE(_01105_),
     .Q(\egress_out[0].u_egress.ques.g_class[4].u_fifo.memory[1] [4]));
  sky130_fd_sc_hd__edfxtp_1 _27377_ (.CLK(clk),
     .D(eg_in_data[5]),
-    .DE(net28),
+    .DE(_01105_),
     .Q(\egress_out[0].u_egress.ques.g_class[4].u_fifo.memory[1] [5]));
  sky130_fd_sc_hd__edfxtp_1 _27378_ (.CLK(clk),
     .D(eg_in_data[6]),
-    .DE(net28),
+    .DE(_01105_),
     .Q(\egress_out[0].u_egress.ques.g_class[4].u_fifo.memory[1] [6]));
  sky130_fd_sc_hd__edfxtp_1 _27379_ (.CLK(clk),
     .D(eg_in_data[7]),
-    .DE(net28),
+    .DE(_01105_),
     .Q(\egress_out[0].u_egress.ques.g_class[4].u_fifo.memory[1] [7]));
  sky130_fd_sc_hd__edfxtp_1 _27380_ (.CLK(clk),
     .D(eg_in_data[8]),
@@ -74041,11 +73940,11 @@ module switch_top (clk,
     .DE(_01105_),
     .Q(\egress_out[0].u_egress.ques.g_class[4].u_fifo.memory[1] [15]));
  sky130_fd_sc_hd__edfxtp_1 _27388_ (.CLK(clk),
-    .D(net59),
+    .D(eg_in_data[0]),
     .DE(_01106_),
     .Q(\egress_out[0].u_egress.ques.g_class[4].u_fifo.memory[2] [0]));
  sky130_fd_sc_hd__edfxtp_1 _27389_ (.CLK(clk),
-    .D(net78),
+    .D(eg_in_data[1]),
     .DE(_01106_),
     .Q(\egress_out[0].u_egress.ques.g_class[4].u_fifo.memory[2] [1]));
  sky130_fd_sc_hd__edfxtp_1 _27390_ (.CLK(clk),
@@ -74105,11 +74004,11 @@ module switch_top (clk,
     .DE(_01106_),
     .Q(\egress_out[0].u_egress.ques.g_class[4].u_fifo.memory[2] [15]));
  sky130_fd_sc_hd__edfxtp_1 _27404_ (.CLK(clk),
-    .D(net59),
+    .D(eg_in_data[0]),
     .DE(_01107_),
     .Q(\egress_out[0].u_egress.ques.g_class[4].u_fifo.memory[3] [0]));
  sky130_fd_sc_hd__edfxtp_1 _27405_ (.CLK(clk),
-    .D(net78),
+    .D(eg_in_data[1]),
     .DE(_01107_),
     .Q(\egress_out[0].u_egress.ques.g_class[4].u_fifo.memory[3] [1]));
  sky130_fd_sc_hd__edfxtp_1 _27406_ (.CLK(clk),
@@ -74169,36 +74068,36 @@ module switch_top (clk,
     .DE(_01107_),
     .Q(\egress_out[0].u_egress.ques.g_class[4].u_fifo.memory[3] [15]));
  sky130_fd_sc_hd__edfxtp_1 _27420_ (.CLK(clk),
-    .D(net59),
-    .DE(net29),
+    .D(eg_in_data[0]),
+    .DE(_01108_),
     .Q(\egress_out[0].u_egress.ques.g_class[4].u_fifo.memory[4] [0]));
  sky130_fd_sc_hd__edfxtp_1 _27421_ (.CLK(clk),
-    .D(net78),
-    .DE(net29),
+    .D(eg_in_data[1]),
+    .DE(_01108_),
     .Q(\egress_out[0].u_egress.ques.g_class[4].u_fifo.memory[4] [1]));
  sky130_fd_sc_hd__edfxtp_1 _27422_ (.CLK(clk),
     .D(eg_in_data[2]),
-    .DE(net29),
+    .DE(_01108_),
     .Q(\egress_out[0].u_egress.ques.g_class[4].u_fifo.memory[4] [2]));
  sky130_fd_sc_hd__edfxtp_1 _27423_ (.CLK(clk),
     .D(eg_in_data[3]),
-    .DE(net29),
+    .DE(_01108_),
     .Q(\egress_out[0].u_egress.ques.g_class[4].u_fifo.memory[4] [3]));
  sky130_fd_sc_hd__edfxtp_1 _27424_ (.CLK(clk),
     .D(eg_in_data[4]),
-    .DE(net29),
+    .DE(_01108_),
     .Q(\egress_out[0].u_egress.ques.g_class[4].u_fifo.memory[4] [4]));
  sky130_fd_sc_hd__edfxtp_1 _27425_ (.CLK(clk),
     .D(eg_in_data[5]),
-    .DE(net29),
+    .DE(_01108_),
     .Q(\egress_out[0].u_egress.ques.g_class[4].u_fifo.memory[4] [5]));
  sky130_fd_sc_hd__edfxtp_1 _27426_ (.CLK(clk),
     .D(eg_in_data[6]),
-    .DE(net29),
+    .DE(_01108_),
     .Q(\egress_out[0].u_egress.ques.g_class[4].u_fifo.memory[4] [6]));
  sky130_fd_sc_hd__edfxtp_1 _27427_ (.CLK(clk),
     .D(eg_in_data[7]),
-    .DE(net29),
+    .DE(_01108_),
     .Q(\egress_out[0].u_egress.ques.g_class[4].u_fifo.memory[4] [7]));
  sky130_fd_sc_hd__edfxtp_1 _27428_ (.CLK(clk),
     .D(eg_in_data[8]),
@@ -74233,11 +74132,11 @@ module switch_top (clk,
     .DE(_01108_),
     .Q(\egress_out[0].u_egress.ques.g_class[4].u_fifo.memory[4] [15]));
  sky130_fd_sc_hd__edfxtp_1 _27436_ (.CLK(clk),
-    .D(net59),
+    .D(eg_in_data[0]),
     .DE(_01109_),
     .Q(\egress_out[0].u_egress.ques.g_class[4].u_fifo.memory[5] [0]));
  sky130_fd_sc_hd__edfxtp_1 _27437_ (.CLK(clk),
-    .D(net78),
+    .D(eg_in_data[1]),
     .DE(_01109_),
     .Q(\egress_out[0].u_egress.ques.g_class[4].u_fifo.memory[5] [1]));
  sky130_fd_sc_hd__edfxtp_1 _27438_ (.CLK(clk),
@@ -74297,11 +74196,11 @@ module switch_top (clk,
     .DE(_01109_),
     .Q(\egress_out[0].u_egress.ques.g_class[4].u_fifo.memory[5] [15]));
  sky130_fd_sc_hd__edfxtp_1 _27452_ (.CLK(clk),
-    .D(net59),
+    .D(eg_in_data[0]),
     .DE(_01110_),
     .Q(\egress_out[0].u_egress.ques.g_class[4].u_fifo.memory[6] [0]));
  sky130_fd_sc_hd__edfxtp_1 _27453_ (.CLK(clk),
-    .D(net78),
+    .D(eg_in_data[1]),
     .DE(_01110_),
     .Q(\egress_out[0].u_egress.ques.g_class[4].u_fifo.memory[6] [1]));
  sky130_fd_sc_hd__edfxtp_1 _27454_ (.CLK(clk),
@@ -74361,11 +74260,11 @@ module switch_top (clk,
     .DE(_01110_),
     .Q(\egress_out[0].u_egress.ques.g_class[4].u_fifo.memory[6] [15]));
  sky130_fd_sc_hd__edfxtp_1 _27468_ (.CLK(clk),
-    .D(net59),
+    .D(eg_in_data[0]),
     .DE(_01111_),
     .Q(\egress_out[0].u_egress.ques.g_class[4].u_fifo.memory[7] [0]));
  sky130_fd_sc_hd__edfxtp_1 _27469_ (.CLK(clk),
-    .D(net78),
+    .D(eg_in_data[1]),
     .DE(_01111_),
     .Q(\egress_out[0].u_egress.ques.g_class[4].u_fifo.memory[7] [1]));
  sky130_fd_sc_hd__edfxtp_1 _27470_ (.CLK(clk),
@@ -74426,35 +74325,35 @@ module switch_top (clk,
     .Q(\egress_out[0].u_egress.ques.g_class[4].u_fifo.memory[7] [15]));
  sky130_fd_sc_hd__edfxtp_1 _27484_ (.CLK(clk),
     .D(eg_in_data[0]),
-    .DE(net22),
+    .DE(_01096_),
     .Q(\egress_out[0].u_egress.ques.g_class[3].u_fifo.memory[0] [0]));
  sky130_fd_sc_hd__edfxtp_1 _27485_ (.CLK(clk),
     .D(eg_in_data[1]),
-    .DE(net22),
+    .DE(_01096_),
     .Q(\egress_out[0].u_egress.ques.g_class[3].u_fifo.memory[0] [1]));
  sky130_fd_sc_hd__edfxtp_1 _27486_ (.CLK(clk),
     .D(eg_in_data[2]),
-    .DE(net22),
+    .DE(_01096_),
     .Q(\egress_out[0].u_egress.ques.g_class[3].u_fifo.memory[0] [2]));
  sky130_fd_sc_hd__edfxtp_1 _27487_ (.CLK(clk),
     .D(eg_in_data[3]),
-    .DE(net22),
+    .DE(_01096_),
     .Q(\egress_out[0].u_egress.ques.g_class[3].u_fifo.memory[0] [3]));
  sky130_fd_sc_hd__edfxtp_1 _27488_ (.CLK(clk),
     .D(eg_in_data[4]),
-    .DE(net22),
+    .DE(_01096_),
     .Q(\egress_out[0].u_egress.ques.g_class[3].u_fifo.memory[0] [4]));
  sky130_fd_sc_hd__edfxtp_1 _27489_ (.CLK(clk),
     .D(eg_in_data[5]),
-    .DE(net22),
+    .DE(_01096_),
     .Q(\egress_out[0].u_egress.ques.g_class[3].u_fifo.memory[0] [5]));
  sky130_fd_sc_hd__edfxtp_1 _27490_ (.CLK(clk),
     .D(eg_in_data[6]),
-    .DE(net22),
+    .DE(_01096_),
     .Q(\egress_out[0].u_egress.ques.g_class[3].u_fifo.memory[0] [6]));
  sky130_fd_sc_hd__edfxtp_1 _27491_ (.CLK(clk),
     .D(eg_in_data[7]),
-    .DE(net22),
+    .DE(_01096_),
     .Q(\egress_out[0].u_egress.ques.g_class[3].u_fifo.memory[0] [7]));
  sky130_fd_sc_hd__edfxtp_1 _27492_ (.CLK(clk),
     .D(eg_in_data[8]),
@@ -74490,35 +74389,35 @@ module switch_top (clk,
     .Q(\egress_out[0].u_egress.ques.g_class[3].u_fifo.memory[0] [15]));
  sky130_fd_sc_hd__edfxtp_1 _27500_ (.CLK(clk),
     .D(eg_in_data[0]),
-    .DE(net36),
+    .DE(_01097_),
     .Q(\egress_out[0].u_egress.ques.g_class[3].u_fifo.memory[1] [0]));
  sky130_fd_sc_hd__edfxtp_1 _27501_ (.CLK(clk),
     .D(eg_in_data[1]),
-    .DE(net36),
+    .DE(_01097_),
     .Q(\egress_out[0].u_egress.ques.g_class[3].u_fifo.memory[1] [1]));
  sky130_fd_sc_hd__edfxtp_1 _27502_ (.CLK(clk),
     .D(eg_in_data[2]),
-    .DE(net36),
+    .DE(_01097_),
     .Q(\egress_out[0].u_egress.ques.g_class[3].u_fifo.memory[1] [2]));
  sky130_fd_sc_hd__edfxtp_1 _27503_ (.CLK(clk),
     .D(eg_in_data[3]),
-    .DE(net36),
+    .DE(_01097_),
     .Q(\egress_out[0].u_egress.ques.g_class[3].u_fifo.memory[1] [3]));
  sky130_fd_sc_hd__edfxtp_1 _27504_ (.CLK(clk),
     .D(eg_in_data[4]),
-    .DE(net36),
+    .DE(_01097_),
     .Q(\egress_out[0].u_egress.ques.g_class[3].u_fifo.memory[1] [4]));
  sky130_fd_sc_hd__edfxtp_1 _27505_ (.CLK(clk),
     .D(eg_in_data[5]),
-    .DE(net36),
+    .DE(_01097_),
     .Q(\egress_out[0].u_egress.ques.g_class[3].u_fifo.memory[1] [5]));
  sky130_fd_sc_hd__edfxtp_1 _27506_ (.CLK(clk),
     .D(eg_in_data[6]),
-    .DE(net36),
+    .DE(_01097_),
     .Q(\egress_out[0].u_egress.ques.g_class[3].u_fifo.memory[1] [6]));
  sky130_fd_sc_hd__edfxtp_1 _27507_ (.CLK(clk),
     .D(eg_in_data[7]),
-    .DE(net36),
+    .DE(_01097_),
     .Q(\egress_out[0].u_egress.ques.g_class[3].u_fifo.memory[1] [7]));
  sky130_fd_sc_hd__edfxtp_1 _27508_ (.CLK(clk),
     .D(eg_in_data[8]),
@@ -74554,35 +74453,35 @@ module switch_top (clk,
     .Q(\egress_out[0].u_egress.ques.g_class[3].u_fifo.memory[1] [15]));
  sky130_fd_sc_hd__edfxtp_1 _27516_ (.CLK(clk),
     .D(eg_in_data[0]),
-    .DE(net86),
+    .DE(_01098_),
     .Q(\egress_out[0].u_egress.ques.g_class[3].u_fifo.memory[2] [0]));
  sky130_fd_sc_hd__edfxtp_1 _27517_ (.CLK(clk),
     .D(eg_in_data[1]),
-    .DE(net86),
+    .DE(_01098_),
     .Q(\egress_out[0].u_egress.ques.g_class[3].u_fifo.memory[2] [1]));
  sky130_fd_sc_hd__edfxtp_1 _27518_ (.CLK(clk),
     .D(eg_in_data[2]),
-    .DE(net86),
+    .DE(_01098_),
     .Q(\egress_out[0].u_egress.ques.g_class[3].u_fifo.memory[2] [2]));
  sky130_fd_sc_hd__edfxtp_1 _27519_ (.CLK(clk),
     .D(eg_in_data[3]),
-    .DE(net86),
+    .DE(_01098_),
     .Q(\egress_out[0].u_egress.ques.g_class[3].u_fifo.memory[2] [3]));
  sky130_fd_sc_hd__edfxtp_1 _27520_ (.CLK(clk),
     .D(eg_in_data[4]),
-    .DE(net86),
+    .DE(_01098_),
     .Q(\egress_out[0].u_egress.ques.g_class[3].u_fifo.memory[2] [4]));
  sky130_fd_sc_hd__edfxtp_1 _27521_ (.CLK(clk),
     .D(eg_in_data[5]),
-    .DE(net86),
+    .DE(_01098_),
     .Q(\egress_out[0].u_egress.ques.g_class[3].u_fifo.memory[2] [5]));
  sky130_fd_sc_hd__edfxtp_1 _27522_ (.CLK(clk),
     .D(eg_in_data[6]),
-    .DE(net86),
+    .DE(_01098_),
     .Q(\egress_out[0].u_egress.ques.g_class[3].u_fifo.memory[2] [6]));
  sky130_fd_sc_hd__edfxtp_1 _27523_ (.CLK(clk),
     .D(eg_in_data[7]),
-    .DE(net86),
+    .DE(_01098_),
     .Q(\egress_out[0].u_egress.ques.g_class[3].u_fifo.memory[2] [7]));
  sky130_fd_sc_hd__edfxtp_1 _27524_ (.CLK(clk),
     .D(eg_in_data[8]),
@@ -74682,35 +74581,35 @@ module switch_top (clk,
     .Q(\egress_out[0].u_egress.ques.g_class[3].u_fifo.memory[3] [15]));
  sky130_fd_sc_hd__edfxtp_1 _27548_ (.CLK(clk),
     .D(eg_in_data[0]),
-    .DE(net84),
+    .DE(_01100_),
     .Q(\egress_out[0].u_egress.ques.g_class[3].u_fifo.memory[4] [0]));
  sky130_fd_sc_hd__edfxtp_1 _27549_ (.CLK(clk),
     .D(eg_in_data[1]),
-    .DE(net84),
+    .DE(_01100_),
     .Q(\egress_out[0].u_egress.ques.g_class[3].u_fifo.memory[4] [1]));
  sky130_fd_sc_hd__edfxtp_1 _27550_ (.CLK(clk),
     .D(eg_in_data[2]),
-    .DE(net84),
+    .DE(_01100_),
     .Q(\egress_out[0].u_egress.ques.g_class[3].u_fifo.memory[4] [2]));
  sky130_fd_sc_hd__edfxtp_1 _27551_ (.CLK(clk),
     .D(eg_in_data[3]),
-    .DE(net84),
+    .DE(_01100_),
     .Q(\egress_out[0].u_egress.ques.g_class[3].u_fifo.memory[4] [3]));
  sky130_fd_sc_hd__edfxtp_1 _27552_ (.CLK(clk),
     .D(eg_in_data[4]),
-    .DE(net84),
+    .DE(_01100_),
     .Q(\egress_out[0].u_egress.ques.g_class[3].u_fifo.memory[4] [4]));
  sky130_fd_sc_hd__edfxtp_1 _27553_ (.CLK(clk),
     .D(eg_in_data[5]),
-    .DE(net84),
+    .DE(_01100_),
     .Q(\egress_out[0].u_egress.ques.g_class[3].u_fifo.memory[4] [5]));
  sky130_fd_sc_hd__edfxtp_1 _27554_ (.CLK(clk),
     .D(eg_in_data[6]),
-    .DE(net84),
+    .DE(_01100_),
     .Q(\egress_out[0].u_egress.ques.g_class[3].u_fifo.memory[4] [6]));
  sky130_fd_sc_hd__edfxtp_1 _27555_ (.CLK(clk),
     .D(eg_in_data[7]),
-    .DE(net84),
+    .DE(_01100_),
     .Q(\egress_out[0].u_egress.ques.g_class[3].u_fifo.memory[4] [7]));
  sky130_fd_sc_hd__edfxtp_1 _27556_ (.CLK(clk),
     .D(eg_in_data[8]),
@@ -74810,35 +74709,35 @@ module switch_top (clk,
     .Q(\egress_out[0].u_egress.ques.g_class[3].u_fifo.memory[5] [15]));
  sky130_fd_sc_hd__edfxtp_1 _27580_ (.CLK(clk),
     .D(eg_in_data[0]),
-    .DE(net85),
+    .DE(_01102_),
     .Q(\egress_out[0].u_egress.ques.g_class[3].u_fifo.memory[6] [0]));
  sky130_fd_sc_hd__edfxtp_1 _27581_ (.CLK(clk),
     .D(eg_in_data[1]),
-    .DE(net85),
+    .DE(_01102_),
     .Q(\egress_out[0].u_egress.ques.g_class[3].u_fifo.memory[6] [1]));
  sky130_fd_sc_hd__edfxtp_1 _27582_ (.CLK(clk),
     .D(eg_in_data[2]),
-    .DE(net85),
+    .DE(_01102_),
     .Q(\egress_out[0].u_egress.ques.g_class[3].u_fifo.memory[6] [2]));
  sky130_fd_sc_hd__edfxtp_1 _27583_ (.CLK(clk),
     .D(eg_in_data[3]),
-    .DE(net85),
+    .DE(_01102_),
     .Q(\egress_out[0].u_egress.ques.g_class[3].u_fifo.memory[6] [3]));
  sky130_fd_sc_hd__edfxtp_1 _27584_ (.CLK(clk),
     .D(eg_in_data[4]),
-    .DE(net85),
+    .DE(_01102_),
     .Q(\egress_out[0].u_egress.ques.g_class[3].u_fifo.memory[6] [4]));
  sky130_fd_sc_hd__edfxtp_1 _27585_ (.CLK(clk),
     .D(eg_in_data[5]),
-    .DE(net85),
+    .DE(_01102_),
     .Q(\egress_out[0].u_egress.ques.g_class[3].u_fifo.memory[6] [5]));
  sky130_fd_sc_hd__edfxtp_1 _27586_ (.CLK(clk),
     .D(eg_in_data[6]),
-    .DE(net85),
+    .DE(_01102_),
     .Q(\egress_out[0].u_egress.ques.g_class[3].u_fifo.memory[6] [6]));
  sky130_fd_sc_hd__edfxtp_1 _27587_ (.CLK(clk),
     .D(eg_in_data[7]),
-    .DE(net85),
+    .DE(_01102_),
     .Q(\egress_out[0].u_egress.ques.g_class[3].u_fifo.memory[6] [7]));
  sky130_fd_sc_hd__edfxtp_1 _27588_ (.CLK(clk),
     .D(eg_in_data[8]),
@@ -75002,35 +74901,35 @@ module switch_top (clk,
     .Q(\egress_out[0].u_egress.ques.g_class[2].u_fifo.memory[0] [15]));
  sky130_fd_sc_hd__edfxtp_1 _27628_ (.CLK(clk),
     .D(eg_in_data[0]),
-    .DE(net19),
+    .DE(_01089_),
     .Q(\egress_out[0].u_egress.ques.g_class[2].u_fifo.memory[1] [0]));
  sky130_fd_sc_hd__edfxtp_1 _27629_ (.CLK(clk),
     .D(eg_in_data[1]),
-    .DE(net19),
+    .DE(_01089_),
     .Q(\egress_out[0].u_egress.ques.g_class[2].u_fifo.memory[1] [1]));
  sky130_fd_sc_hd__edfxtp_1 _27630_ (.CLK(clk),
     .D(eg_in_data[2]),
-    .DE(net19),
+    .DE(_01089_),
     .Q(\egress_out[0].u_egress.ques.g_class[2].u_fifo.memory[1] [2]));
  sky130_fd_sc_hd__edfxtp_1 _27631_ (.CLK(clk),
     .D(eg_in_data[3]),
-    .DE(net19),
+    .DE(_01089_),
     .Q(\egress_out[0].u_egress.ques.g_class[2].u_fifo.memory[1] [3]));
  sky130_fd_sc_hd__edfxtp_1 _27632_ (.CLK(clk),
     .D(eg_in_data[4]),
-    .DE(net19),
+    .DE(_01089_),
     .Q(\egress_out[0].u_egress.ques.g_class[2].u_fifo.memory[1] [4]));
  sky130_fd_sc_hd__edfxtp_1 _27633_ (.CLK(clk),
     .D(eg_in_data[5]),
-    .DE(net19),
+    .DE(_01089_),
     .Q(\egress_out[0].u_egress.ques.g_class[2].u_fifo.memory[1] [5]));
  sky130_fd_sc_hd__edfxtp_1 _27634_ (.CLK(clk),
     .D(eg_in_data[6]),
-    .DE(net19),
+    .DE(_01089_),
     .Q(\egress_out[0].u_egress.ques.g_class[2].u_fifo.memory[1] [6]));
  sky130_fd_sc_hd__edfxtp_1 _27635_ (.CLK(clk),
     .D(eg_in_data[7]),
-    .DE(net19),
+    .DE(_01089_),
     .Q(\egress_out[0].u_egress.ques.g_class[2].u_fifo.memory[1] [7]));
  sky130_fd_sc_hd__edfxtp_1 _27636_ (.CLK(clk),
     .D(eg_in_data[8]),
@@ -75642,35 +75541,35 @@ module switch_top (clk,
     .Q(\egress_out[0].u_egress.ques.g_class[1].u_fifo.memory[0] [15]));
  sky130_fd_sc_hd__edfxtp_1 _27788_ (.CLK(clk),
     .D(eg_in_data[0]),
-    .DE(net114),
+    .DE(_01081_),
     .Q(\egress_out[0].u_egress.ques.g_class[1].u_fifo.memory[1] [0]));
  sky130_fd_sc_hd__edfxtp_1 _27789_ (.CLK(clk),
     .D(eg_in_data[1]),
-    .DE(net114),
+    .DE(_01081_),
     .Q(\egress_out[0].u_egress.ques.g_class[1].u_fifo.memory[1] [1]));
  sky130_fd_sc_hd__edfxtp_1 _27790_ (.CLK(clk),
     .D(eg_in_data[2]),
-    .DE(net114),
+    .DE(_01081_),
     .Q(\egress_out[0].u_egress.ques.g_class[1].u_fifo.memory[1] [2]));
  sky130_fd_sc_hd__edfxtp_1 _27791_ (.CLK(clk),
     .D(eg_in_data[3]),
-    .DE(net114),
+    .DE(_01081_),
     .Q(\egress_out[0].u_egress.ques.g_class[1].u_fifo.memory[1] [3]));
  sky130_fd_sc_hd__edfxtp_1 _27792_ (.CLK(clk),
     .D(eg_in_data[4]),
-    .DE(net114),
+    .DE(_01081_),
     .Q(\egress_out[0].u_egress.ques.g_class[1].u_fifo.memory[1] [4]));
  sky130_fd_sc_hd__edfxtp_1 _27793_ (.CLK(clk),
     .D(eg_in_data[5]),
-    .DE(net114),
+    .DE(_01081_),
     .Q(\egress_out[0].u_egress.ques.g_class[1].u_fifo.memory[1] [5]));
  sky130_fd_sc_hd__edfxtp_1 _27794_ (.CLK(clk),
     .D(eg_in_data[6]),
-    .DE(net114),
+    .DE(_01081_),
     .Q(\egress_out[0].u_egress.ques.g_class[1].u_fifo.memory[1] [6]));
  sky130_fd_sc_hd__edfxtp_1 _27795_ (.CLK(clk),
     .D(eg_in_data[7]),
-    .DE(net114),
+    .DE(_01081_),
     .Q(\egress_out[0].u_egress.ques.g_class[1].u_fifo.memory[1] [7]));
  sky130_fd_sc_hd__edfxtp_1 _27796_ (.CLK(clk),
     .D(eg_in_data[8]),
@@ -76282,35 +76181,35 @@ module switch_top (clk,
     .Q(\g_in[0].u_voq.g_voq[2].u_fifo.memory[3] [15]));
  sky130_fd_sc_hd__edfxtp_1 _27948_ (.CLK(clk),
     .D(eg_in_data[0]),
-    .DE(net38),
+    .DE(_01072_),
     .Q(\egress_out[0].u_egress.ques.g_class[0].u_fifo.memory[0] [0]));
  sky130_fd_sc_hd__edfxtp_1 _27949_ (.CLK(clk),
     .D(eg_in_data[1]),
-    .DE(net38),
+    .DE(_01072_),
     .Q(\egress_out[0].u_egress.ques.g_class[0].u_fifo.memory[0] [1]));
  sky130_fd_sc_hd__edfxtp_1 _27950_ (.CLK(clk),
     .D(eg_in_data[2]),
-    .DE(net38),
+    .DE(_01072_),
     .Q(\egress_out[0].u_egress.ques.g_class[0].u_fifo.memory[0] [2]));
  sky130_fd_sc_hd__edfxtp_1 _27951_ (.CLK(clk),
     .D(eg_in_data[3]),
-    .DE(net38),
+    .DE(_01072_),
     .Q(\egress_out[0].u_egress.ques.g_class[0].u_fifo.memory[0] [3]));
  sky130_fd_sc_hd__edfxtp_1 _27952_ (.CLK(clk),
     .D(eg_in_data[4]),
-    .DE(net38),
+    .DE(_01072_),
     .Q(\egress_out[0].u_egress.ques.g_class[0].u_fifo.memory[0] [4]));
  sky130_fd_sc_hd__edfxtp_1 _27953_ (.CLK(clk),
     .D(eg_in_data[5]),
-    .DE(net38),
+    .DE(_01072_),
     .Q(\egress_out[0].u_egress.ques.g_class[0].u_fifo.memory[0] [5]));
  sky130_fd_sc_hd__edfxtp_1 _27954_ (.CLK(clk),
     .D(eg_in_data[6]),
-    .DE(net38),
+    .DE(_01072_),
     .Q(\egress_out[0].u_egress.ques.g_class[0].u_fifo.memory[0] [6]));
  sky130_fd_sc_hd__edfxtp_1 _27955_ (.CLK(clk),
     .D(eg_in_data[7]),
-    .DE(net38),
+    .DE(_01072_),
     .Q(\egress_out[0].u_egress.ques.g_class[0].u_fifo.memory[0] [7]));
  sky130_fd_sc_hd__edfxtp_1 _27956_ (.CLK(clk),
     .D(eg_in_data[8]),
@@ -76346,35 +76245,35 @@ module switch_top (clk,
     .Q(\egress_out[0].u_egress.ques.g_class[0].u_fifo.memory[0] [15]));
  sky130_fd_sc_hd__edfxtp_1 _27964_ (.CLK(clk),
     .D(eg_in_data[0]),
-    .DE(net24),
+    .DE(_01073_),
     .Q(\egress_out[0].u_egress.ques.g_class[0].u_fifo.memory[1] [0]));
  sky130_fd_sc_hd__edfxtp_1 _27965_ (.CLK(clk),
     .D(eg_in_data[1]),
-    .DE(net24),
+    .DE(_01073_),
     .Q(\egress_out[0].u_egress.ques.g_class[0].u_fifo.memory[1] [1]));
  sky130_fd_sc_hd__edfxtp_1 _27966_ (.CLK(clk),
     .D(eg_in_data[2]),
-    .DE(net24),
+    .DE(_01073_),
     .Q(\egress_out[0].u_egress.ques.g_class[0].u_fifo.memory[1] [2]));
  sky130_fd_sc_hd__edfxtp_1 _27967_ (.CLK(clk),
     .D(eg_in_data[3]),
-    .DE(net24),
+    .DE(_01073_),
     .Q(\egress_out[0].u_egress.ques.g_class[0].u_fifo.memory[1] [3]));
  sky130_fd_sc_hd__edfxtp_1 _27968_ (.CLK(clk),
     .D(eg_in_data[4]),
-    .DE(net24),
+    .DE(_01073_),
     .Q(\egress_out[0].u_egress.ques.g_class[0].u_fifo.memory[1] [4]));
  sky130_fd_sc_hd__edfxtp_1 _27969_ (.CLK(clk),
     .D(eg_in_data[5]),
-    .DE(net24),
+    .DE(_01073_),
     .Q(\egress_out[0].u_egress.ques.g_class[0].u_fifo.memory[1] [5]));
  sky130_fd_sc_hd__edfxtp_1 _27970_ (.CLK(clk),
     .D(eg_in_data[6]),
-    .DE(net24),
+    .DE(_01073_),
     .Q(\egress_out[0].u_egress.ques.g_class[0].u_fifo.memory[1] [6]));
  sky130_fd_sc_hd__edfxtp_1 _27971_ (.CLK(clk),
     .D(eg_in_data[7]),
-    .DE(net24),
+    .DE(_01073_),
     .Q(\egress_out[0].u_egress.ques.g_class[0].u_fifo.memory[1] [7]));
  sky130_fd_sc_hd__edfxtp_1 _27972_ (.CLK(clk),
     .D(eg_in_data[8]),
@@ -89549,93 +89448,16 @@ module switch_top (clk,
     .C(_02187_),
     .D(_05852_),
     .Y(net1));
- sky130_fd_sc_hd__nor3_4 clone105 (.A(\egress_out[2].u_egress.ques.g_class[6].u_fifo.wr_ptr [2]),
-    .B(_02671_),
-    .C(_02672_),
-    .Y(net105));
- sky130_fd_sc_hd__nor3_2 clone106 (.A(_02002_),
-    .B(_06242_),
-    .C(_06239_),
-    .Y(net106));
- sky130_fd_sc_hd__nor3_2 clone107 (.A(_02002_),
-    .B(_06243_),
-    .C(_06239_),
-    .Y(net107));
- sky130_fd_sc_hd__nor3_2 clone108 (.A(_03840_),
-    .B(_06151_),
-    .C(_04029_),
-    .Y(net108));
- sky130_fd_sc_hd__nor3_2 clone109 (.A(_02002_),
-    .B(_06241_),
-    .C(_06239_),
-    .Y(net109));
  sky130_fd_sc_hd__nor4_4 clone11 (.A(_04192_),
     .B(\egress_out[1].u_egress.ques.g_class[5].u_fifo.wr_ptr [2]),
     .C(_04969_),
     .D(_03749_),
     .Y(net11));
- sky130_fd_sc_hd__nor3_2 clone110 (.A(_03840_),
-    .B(_06152_),
-    .C(_04029_),
-    .Y(net110));
- sky130_fd_sc_hd__nor3_4 clone111 (.A(_03840_),
-    .B(_03843_),
-    .C(_04029_),
-    .Y(net111));
- sky130_fd_sc_hd__nor3_4 clone112 (.A(_01803_),
-    .B(_06073_),
-    .C(_06070_),
-    .Y(net112));
- sky130_fd_sc_hd__nor3_4 clone113 (.A(_01803_),
-    .B(_05615_),
-    .C(_06070_),
-    .Y(net113));
- sky130_fd_sc_hd__nor3_4 clone114 (.A(\egress_out[0].u_egress.ques.g_class[1].u_fifo.wr_ptr [2]),
-    .B(_03307_),
-    .C(_06274_),
-    .Y(net114));
- sky130_fd_sc_hd__nor3_4 clone115 (.A(_05914_),
-    .B(\egress_out[3].u_egress.ques.g_class[5].u_fifo.wr_ptr [2]),
-    .C(_05913_),
-    .Y(net115));
- sky130_fd_sc_hd__nor3_4 clone116 (.A(_05914_),
-    .B(\egress_out[3].u_egress.ques.g_class[5].u_fifo.wr_ptr [2]),
-    .C(_06074_),
-    .Y(net116));
- sky130_fd_sc_hd__nor3_2 clone117 (.A(_11570_),
-    .B(_06257_),
-    .C(_04072_),
-    .Y(net117));
- sky130_fd_sc_hd__nor3_2 clone118 (.A(_11570_),
-    .B(_03553_),
-    .C(_04072_),
-    .Y(net118));
- sky130_fd_sc_hd__nor3_2 clone119 (.A(_11570_),
-    .B(_06256_),
-    .C(_04072_),
-    .Y(net119));
- sky130_fd_sc_hd__nor4_4 clone12 (.A(\egress_out[2].u_egress.ques.g_class[3].u_fifo.wr_ptr [2]),
+ sky130_fd_sc_hd__nor4_2 clone12 (.A(\egress_out[2].u_egress.ques.g_class[3].u_fifo.wr_ptr [2]),
     .B(_03555_),
     .C(_03556_),
     .D(_03759_),
     .Y(net12));
- sky130_fd_sc_hd__nor3_4 clone120 (.A(_02030_),
-    .B(_06087_),
-    .C(_06083_),
-    .Y(net120));
- sky130_fd_sc_hd__nor3_4 clone121 (.A(_02030_),
-    .B(_06088_),
-    .C(_06083_),
-    .Y(net121));
- sky130_fd_sc_hd__nor4_2 clone122 (.A(\egress_out[3].u_egress.ques.g_class[7].u_fifo.wr_ptr [2]),
-    .B(_02183_),
-    .C(_02180_),
-    .D(_01456_),
-    .Y(net122));
- sky130_fd_sc_hd__nor3_4 clone127 (.A(\egress_out[3].u_egress.ques.g_class[4].u_fifo.wr_ptr [2]),
-    .B(_01756_),
-    .C(_06079_),
-    .Y(net127));
  sky130_fd_sc_hd__nor4_4 clone13 (.A(_04740_),
     .B(_04738_),
     .C(\egress_out[1].u_egress.ques.g_class[6].u_fifo.wr_ptr [2]),
@@ -89646,363 +89468,59 @@ module switch_top (clk,
     .C(_05923_),
     .D(_04843_),
     .Y(net14));
- sky130_fd_sc_hd__nor3_4 clone15 (.A(\egress_out[1].u_egress.ques.g_class[5].u_fifo.wr_ptr [2]),
-    .B(_04969_),
-    .C(_04968_),
+ sky130_fd_sc_hd__nor3_2 clone15 (.A(\egress_out[1].u_egress.ques.g_class[5].u_fifo.wr_ptr [2]),
+    .B(_04968_),
+    .C(_04969_),
     .Y(net15));
- sky130_fd_sc_hd__or3_2 clone151 (.A(\egress_out[0].u_egress.ques.g_class[7].u_fifo.full ),
-    .B(_11561_),
-    .C(_02814_),
-    .X(net151));
  sky130_fd_sc_hd__nor3_2 clone16 (.A(_02188_),
     .B(_06215_),
     .C(_05852_),
     .Y(net16));
- sky130_fd_sc_hd__nor3_4 clone17 (.A(_02188_),
+ sky130_fd_sc_hd__nor3_2 clone17 (.A(_02188_),
     .B(_06216_),
     .C(_05852_),
     .Y(net17));
- sky130_fd_sc_hd__nor3_4 clone18 (.A(_02188_),
+ sky130_fd_sc_hd__nor3_2 clone18 (.A(_02188_),
     .B(_06217_),
     .C(_05852_),
     .Y(net18));
- sky130_fd_sc_hd__nor3_4 clone19 (.A(\egress_out[0].u_egress.ques.g_class[2].u_fifo.wr_ptr [2]),
-    .B(_04098_),
-    .C(_06269_),
-    .Y(net19));
- sky130_fd_sc_hd__nor3_4 clone2 (.A(\egress_out[2].u_egress.ques.g_class[2].u_fifo.wr_ptr [1]),
-    .B(\egress_out[2].u_egress.ques.g_class[2].u_fifo.wr_ptr [2]),
-    .C(_06150_),
+ sky130_fd_sc_hd__nor3_2 clone2 (.A(\egress_out[2].u_egress.ques.g_class[2].u_fifo.wr_ptr [1]),
+    .B(_06150_),
+    .C(\egress_out[2].u_egress.ques.g_class[2].u_fifo.wr_ptr [2]),
     .Y(net2));
- sky130_fd_sc_hd__nor4_4 clone20 (.A(_02276_),
-    .B(_02277_),
-    .C(\egress_out[2].u_egress.ques.g_class[7].u_fifo.wr_ptr [2]),
-    .D(_02555_),
-    .Y(net20));
- sky130_fd_sc_hd__nor3_4 clone21 (.A(\egress_out[2].u_egress.ques.g_class[0].u_fifo.wr_ptr [2]),
-    .B(_06171_),
-    .C(_04302_),
-    .Y(net21));
- sky130_fd_sc_hd__nor4_4 clone22 (.A(\egress_out[0].u_egress.ques.g_class[3].u_fifo.wr_ptr [1]),
-    .B(_05990_),
-    .C(\egress_out[0].u_egress.ques.g_class[3].u_fifo.wr_ptr [2]),
-    .D(_02843_),
-    .Y(net22));
- sky130_fd_sc_hd__nor3_4 clone23 (.A(_02974_),
-    .B(_02977_),
-    .C(\egress_out[2].u_egress.ques.g_class[5].u_fifo.wr_ptr [2]),
-    .Y(net23));
- sky130_fd_sc_hd__nor3_4 clone24 (.A(\egress_out[0].u_egress.ques.g_class[0].u_fifo.wr_ptr [2]),
-    .B(_06280_),
-    .C(_04957_),
-    .Y(net24));
- sky130_fd_sc_hd__clkbuf_1 clone25 (.A(_03518_),
-    .X(net25));
- sky130_fd_sc_hd__nor3_4 clone26 (.A(\egress_out[1].u_egress.ques.g_class[4].u_fifo.wr_ptr [2]),
-    .B(_06210_),
-    .C(_05215_),
-    .Y(net26));
- sky130_fd_sc_hd__nor3_4 clone27 (.A(_04086_),
-    .B(\egress_out[2].u_egress.ques.g_class[1].u_fifo.wr_ptr [2]),
-    .C(_04092_),
-    .Y(net27));
- sky130_fd_sc_hd__nor4b_4 clone28 (.A(_04778_),
-    .B(_04107_),
-    .C(_04776_),
-    .D_N(_04105_),
-    .Y(net28));
- sky130_fd_sc_hd__nor4b_4 clone29 (.A(_04105_),
-    .B(_04107_),
-    .C(_04776_),
-    .D_N(_04778_),
-    .Y(net29));
- sky130_fd_sc_hd__nor3_4 clone3 (.A(\egress_out[2].u_egress.ques.g_class[3].u_fifo.wr_ptr [2]),
-    .B(_03555_),
-    .C(_06145_),
+ sky130_fd_sc_hd__nor3_2 clone3 (.A(\egress_out[2].u_egress.ques.g_class[3].u_fifo.wr_ptr [2]),
+    .B(_06145_),
+    .C(_03555_),
     .Y(net3));
- sky130_fd_sc_hd__nor4_2 clone30 (.A(_04778_),
-    .B(_04105_),
-    .C(_04776_),
-    .D(_04107_),
-    .Y(net30));
- sky130_fd_sc_hd__nor4_2 clone31 (.A(\egress_out[2].u_egress.ques.g_class[0].u_fifo.wr_ptr [2]),
-    .B(_04302_),
-    .C(_04303_),
-    .D(_11294_),
-    .Y(net31));
- sky130_fd_sc_hd__clkbuf_4 clone32 (.A(_04922_),
-    .X(net32));
- sky130_fd_sc_hd__nor3_4 clone33 (.A(_02276_),
-    .B(_06106_),
-    .C(\egress_out[2].u_egress.ques.g_class[7].u_fifo.wr_ptr [2]),
-    .Y(net33));
- sky130_fd_sc_hd__nor3_4 clone34 (.A(\egress_out[0].u_egress.ques.g_class[5].u_fifo.wr_ptr [2]),
-    .B(\egress_out[0].u_egress.ques.g_class[5].u_fifo.wr_ptr [1]),
-    .C(_06258_),
-    .Y(net34));
- sky130_fd_sc_hd__nor3_4 clone35 (.A(\egress_out[0].u_egress.ques.g_class[5].u_fifo.wr_ptr [2]),
-    .B(\egress_out[0].u_egress.ques.g_class[5].u_fifo.wr_ptr [1]),
-    .C(_06259_),
-    .Y(net35));
- sky130_fd_sc_hd__nor3_4 clone36 (.A(\egress_out[0].u_egress.ques.g_class[3].u_fifo.wr_ptr [1]),
-    .B(_06265_),
-    .C(\egress_out[0].u_egress.ques.g_class[3].u_fifo.wr_ptr [2]),
-    .Y(net36));
- sky130_fd_sc_hd__nor3_4 clone37 (.A(\egress_out[3].u_egress.ques.g_class[0].u_fifo.wr_ptr [2]),
-    .B(_06102_),
-    .C(_11389_),
-    .Y(net37));
- sky130_fd_sc_hd__nor4_2 clone38 (.A(_11454_),
-    .B(\egress_out[0].u_egress.ques.g_class[0].u_fifo.wr_ptr [2]),
-    .C(_04957_),
-    .D(_03427_),
-    .Y(net38));
- sky130_fd_sc_hd__nor3_4 clone39 (.A(\egress_out[1].u_egress.ques.g_class[1].u_fifo.wr_ptr [2]),
-    .B(_06235_),
-    .C(_05922_),
-    .Y(net39));
  sky130_fd_sc_hd__nor4_4 clone4 (.A(\egress_out[1].u_egress.ques.g_class[0].u_fifo.wr_ptr [2]),
     .B(_02001_),
     .C(_02002_),
     .D(_06239_),
     .Y(net4));
- sky130_fd_sc_hd__nor3_4 clone41 (.A(\egress_out[0].u_egress.ques.g_class[7].u_fifo.wr_ptr [2]),
-    .B(_02892_),
-    .C(_06251_),
-    .Y(net41));
- sky130_fd_sc_hd__nor3_4 clone43 (.A(\egress_out[0].u_egress.ques.g_class[6].u_fifo.wr_ptr [2]),
-    .B(_03551_),
-    .C(_03552_),
-    .Y(net43));
- sky130_fd_sc_hd__nor3_4 clone45 (.A(\egress_out[1].u_egress.ques.g_class[3].u_fifo.wr_ptr [2]),
-    .B(_02187_),
-    .C(_06214_),
-    .Y(net45));
- sky130_fd_sc_hd__nor3_4 clone46 (.A(\egress_out[3].u_egress.ques.g_class[3].u_fifo.wr_ptr [2]),
-    .B(_02029_),
-    .C(_06085_),
-    .Y(net46));
- sky130_fd_sc_hd__nor3_4 clone47 (.A(\egress_out[3].u_egress.ques.g_class[7].u_fifo.wr_ptr [2]),
-    .B(_02183_),
-    .C(_06066_),
-    .Y(net47));
- sky130_fd_sc_hd__nor3_4 clone48 (.A(_04740_),
-    .B(\egress_out[1].u_egress.ques.g_class[6].u_fifo.wr_ptr [2]),
-    .C(_04739_),
-    .Y(net48));
- sky130_fd_sc_hd__nor4_4 clone5 (.A(\egress_out[0].u_egress.ques.g_class[7].u_fifo.wr_ptr [2]),
+ sky130_fd_sc_hd__nor4_2 clone5 (.A(\egress_out[0].u_egress.ques.g_class[7].u_fifo.wr_ptr [2]),
     .B(_02892_),
     .C(_02893_),
     .D(_03378_),
     .Y(net5));
- sky130_fd_sc_hd__nor3_4 clone51 (.A(\egress_out[3].u_egress.ques.g_class[2].u_fifo.wr_ptr [2]),
-    .B(_02804_),
-    .C(_06089_),
-    .Y(net51));
- sky130_fd_sc_hd__nor3_4 clone52 (.A(\egress_out[3].u_egress.ques.g_class[2].u_fifo.wr_ptr [2]),
-    .B(_02804_),
-    .C(_06090_),
-    .Y(net52));
- sky130_fd_sc_hd__nor4_2 clone53 (.A(\egress_out[2].u_egress.ques.g_class[4].u_fifo.full ),
-    .B(_11289_),
-    .C(_11290_),
-    .D(_11435_),
-    .Y(net53));
- sky130_fd_sc_hd__nor3_2 clone55 (.A(\egress_out[1].u_egress.ques.g_class[5].u_fifo.full ),
-    .B(_01632_),
-    .C(_01630_),
-    .Y(net55));
- sky130_fd_sc_hd__nor3_4 clone56 (.A(_02180_),
-    .B(_06068_),
-    .C(_01456_),
-    .Y(net56));
- sky130_fd_sc_hd__nor3_4 clone57 (.A(_02180_),
-    .B(_06069_),
-    .C(_01456_),
-    .Y(net57));
- sky130_fd_sc_hd__nor3_4 clone58 (.A(_02180_),
-    .B(_02184_),
-    .C(_01456_),
-    .Y(net58));
  sky130_fd_sc_hd__nor4_4 clone6 (.A(\egress_out[2].u_egress.ques.g_class[6].u_fifo.wr_ptr [2]),
     .B(_02671_),
     .C(\egress_out[2].u_egress.ques.g_class[6].u_fifo.wr_ptr [0]),
     .D(_05762_),
     .Y(net6));
- sky130_fd_sc_hd__nor4_2 clone60 (.A(\egress_out[1].u_egress.ques.g_class[0].u_fifo.full ),
-    .B(_11574_),
-    .C(_11575_),
-    .D(_11578_),
-    .Y(net60));
- sky130_fd_sc_hd__nor3_4 clone61 (.A(\egress_out[3].u_egress.ques.g_class[1].u_fifo.wr_ptr [2]),
-    .B(_04271_),
-    .C(_06094_),
-    .Y(net61));
- sky130_fd_sc_hd__nor3_4 clone62 (.A(\egress_out[3].u_egress.ques.g_class[1].u_fifo.wr_ptr [2]),
-    .B(_04271_),
-    .C(_06096_),
-    .Y(net62));
- sky130_fd_sc_hd__nor3_4 clone64 (.A(_04192_),
-    .B(_06209_),
-    .C(net67),
-    .Y(net64));
- sky130_fd_sc_hd__nor3_4 clone65 (.A(_04192_),
-    .B(_04970_),
-    .C(_03749_),
-    .Y(net65));
- sky130_fd_sc_hd__nor3_2 clone66 (.A(_04192_),
-    .B(_06207_),
-    .C(_03749_),
-    .Y(net66));
- sky130_fd_sc_hd__or3_4 clone67 (.A(\egress_out[1].u_egress.ques.g_class[5].u_fifo.full ),
-    .B(_01632_),
-    .C(_01630_),
-    .X(net67));
- sky130_fd_sc_hd__nor3_4 clone68 (.A(_02893_),
-    .B(_06254_),
-    .C(net151),
-    .Y(net68));
- sky130_fd_sc_hd__nor3_4 clone69 (.A(_02893_),
-    .B(_06255_),
-    .C(_03378_),
-    .Y(net69));
- sky130_fd_sc_hd__nor3_4 clone7 (.A(\egress_out[2].u_egress.ques.g_class[4].u_fifo.wr_ptr [2]),
-    .B(\egress_out[2].u_egress.ques.g_class[4].u_fifo.wr_ptr [1]),
-    .C(_06128_),
+ sky130_fd_sc_hd__nor3_2 clone7 (.A(\egress_out[2].u_egress.ques.g_class[4].u_fifo.wr_ptr [2]),
+    .B(_06128_),
+    .C(\egress_out[2].u_egress.ques.g_class[4].u_fifo.wr_ptr [1]),
     .Y(net7));
- sky130_fd_sc_hd__nor3_4 clone70 (.A(_02893_),
-    .B(_06252_),
-    .C(_03378_),
-    .Y(net70));
- sky130_fd_sc_hd__nor3_4 clone71 (.A(_03556_),
-    .B(_06148_),
-    .C(_03759_),
-    .Y(net71));
- sky130_fd_sc_hd__nor3_4 clone72 (.A(_03556_),
-    .B(_06149_),
-    .C(_03759_),
-    .Y(net72));
- sky130_fd_sc_hd__nor3_2 clone73 (.A(_03556_),
-    .B(_06146_),
-    .C(_03759_),
-    .Y(net73));
- sky130_fd_sc_hd__nor3_4 clone75 (.A(\egress_out[3].u_egress.ques.g_class[6].u_fifo.wr_ptr [2]),
-    .B(_05614_),
-    .C(_05613_),
-    .Y(net75));
- sky130_fd_sc_hd__nor3_2 clone77 (.A(\egress_out[0].u_egress.ques.g_class[3].u_fifo.full ),
-    .B(_11450_),
-    .C(_02814_),
-    .Y(net77));
- sky130_fd_sc_hd__nor3_4 clone79 (.A(\egress_out[2].u_egress.ques.g_class[6].u_fifo.wr_ptr [0]),
-    .B(_06115_),
-    .C(_05762_),
-    .Y(net79));
- sky130_fd_sc_hd__nor3_4 clone8 (.A(\egress_out[1].u_egress.ques.g_class[0].u_fifo.wr_ptr [2]),
-    .B(_02001_),
-    .C(_06240_),
+ sky130_fd_sc_hd__nor3_2 clone8 (.A(\egress_out[1].u_egress.ques.g_class[0].u_fifo.wr_ptr [2]),
+    .B(_06240_),
+    .C(_02001_),
     .Y(net8));
- sky130_fd_sc_hd__nor3_4 clone80 (.A(\egress_out[2].u_egress.ques.g_class[6].u_fifo.wr_ptr [0]),
-    .B(_06116_),
-    .C(_05762_),
-    .Y(net80));
- sky130_fd_sc_hd__nor3_4 clone81 (.A(\egress_out[2].u_egress.ques.g_class[6].u_fifo.wr_ptr [0]),
-    .B(_02675_),
-    .C(_05762_),
-    .Y(net81));
- sky130_fd_sc_hd__nor3_2 clone82 (.A(_02814_),
-    .B(_11561_),
-    .C(\egress_out[0].u_egress.ques.g_class[7].u_fifo.full ),
-    .Y(net82));
- sky130_fd_sc_hd__nor3_2 clone83 (.A(\egress_out[1].u_egress.ques.g_class[1].u_fifo.full ),
-    .B(_01630_),
-    .C(_11577_),
-    .Y(net83));
- sky130_fd_sc_hd__nor3_2 clone84 (.A(_05990_),
-    .B(_06266_),
-    .C(_02843_),
-    .Y(net84));
- sky130_fd_sc_hd__nor3_2 clone85 (.A(_05990_),
-    .B(_06267_),
-    .C(_02843_),
-    .Y(net85));
- sky130_fd_sc_hd__nor3_2 clone86 (.A(_05990_),
-    .B(_05992_),
-    .C(_02843_),
-    .Y(net86));
- sky130_fd_sc_hd__nor4_2 clone87 (.A(\egress_out[0].u_egress.ques.g_class[0].u_fifo.full ),
-    .B(_11447_),
-    .C(_11448_),
-    .D(_11450_),
-    .Y(net87));
- sky130_fd_sc_hd__nor3_4 clone88 (.A(_04738_),
-    .B(_06192_),
-    .C(_03041_),
-    .Y(net88));
- sky130_fd_sc_hd__nor3_4 clone89 (.A(_04738_),
-    .B(_06191_),
-    .C(_03041_),
-    .Y(net89));
- sky130_fd_sc_hd__nor3_4 clone9 (.A(\egress_out[1].u_egress.ques.g_class[2].u_fifo.wr_ptr [2]),
-    .B(_05942_),
-    .C(_06229_),
+ sky130_fd_sc_hd__nor3_2 clone9 (.A(\egress_out[1].u_egress.ques.g_class[2].u_fifo.wr_ptr [2]),
+    .B(_06229_),
+    .C(_05942_),
     .Y(net9));
- sky130_fd_sc_hd__nor3_4 clone90 (.A(_04738_),
-    .B(_03041_),
-    .C(_04741_),
-    .Y(net90));
- sky130_fd_sc_hd__nor3_2 clone91 (.A(_04087_),
-    .B(_06154_),
-    .C(_04244_),
-    .Y(net91));
- sky130_fd_sc_hd__nor3_2 clone92 (.A(_04087_),
-    .B(_04093_),
-    .C(_04244_),
-    .Y(net92));
- sky130_fd_sc_hd__nor3_4 clone93 (.A(_04087_),
-    .B(_06155_),
-    .C(_04244_),
-    .Y(net93));
- sky130_fd_sc_hd__nor3_2 clone94 (.A(\egress_out[2].u_egress.ques.g_class[7].u_fifo.full ),
-    .B(_02279_),
-    .C(_11435_),
-    .Y(net94));
- sky130_fd_sc_hd__nor3_4 clone95 (.A(\egress_out[1].u_egress.ques.g_class[7].u_fifo.wr_ptr [2]),
-    .B(_04502_),
-    .C(_04503_),
-    .Y(net95));
  sky130_fd_sc_hd__buf_4 split (.A(eg_in_data[49]),
     .X(net));
  sky130_fd_sc_hd__buf_4 split10 (.A(eg_in_data[48]),
     .X(net10));
- sky130_fd_sc_hd__buf_2 split123 (.A(eg_in_data[49]),
-    .X(net123));
- sky130_fd_sc_hd__buf_2 split124 (.A(eg_in_data[48]),
-    .X(net124));
- sky130_fd_sc_hd__dlymetal6s2s_1 split125 (.A(eg_in_data[49]),
-    .X(net125));
- sky130_fd_sc_hd__dlymetal6s2s_1 split126 (.A(eg_in_data[48]),
-    .X(net126));
- sky130_fd_sc_hd__buf_2 split136 (.A(eg_in_data[32]),
-    .X(net136));
- sky130_fd_sc_hd__buf_4 split40 (.A(eg_in_data[18]),
-    .X(net40));
- sky130_fd_sc_hd__buf_4 split42 (.A(eg_in_data[16]),
-    .X(net42));
- sky130_fd_sc_hd__buf_4 split49 (.A(eg_in_data[33]),
-    .X(net49));
- sky130_fd_sc_hd__buf_4 split50 (.A(eg_in_data[32]),
-    .X(net50));
- sky130_fd_sc_hd__buf_4 split54 (.A(eg_in_data[34]),
-    .X(net54));
- sky130_fd_sc_hd__buf_4 split59 (.A(eg_in_data[0]),
-    .X(net59));
- sky130_fd_sc_hd__buf_4 split63 (.A(eg_in_data[17]),
-    .X(net63));
- sky130_fd_sc_hd__buf_2 split74 (.A(eg_in_data[33]),
-    .X(net74));
- sky130_fd_sc_hd__buf_4 split78 (.A(eg_in_data[1]),
-    .X(net78));
- sky130_fd_sc_hd__buf_4 split96 (.A(eg_in_data[50]),
-    .X(net96));
 endmodule
