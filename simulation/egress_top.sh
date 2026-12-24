@@ -1,4 +1,4 @@
-verilator --binary -j 0 -Wall ../rtl/priority_picker.v ../rtl/egress_queues.v ../tb/tb_egress_top.v ../rtl/egress_top.v ../rtl/sync_fifo.v \
+verilator --binary -j 0 -Wall ../rtl/priority_picker.v ../rtl/egress_queues.v ../tb/tb_egress_top.v ../rtl/egress_top.v ../rtl/sync_fifo.v ../rtl/drr_picker.v \
 	--top tb_egress_top --timing --CFLAGS "-std=c++20" \
 	--trace
 

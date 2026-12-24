@@ -4,6 +4,8 @@ module tb_switch_top;
 	parameter DEPTH        = 8;
 	parameter CLASSES      = 8;
 	parameter LSB_HIGH     = 1;
+	parameter NUM_STRICT   = 2;
+	parameter QUANTUM      = 3;
 	parameter EGRESS_DEPTH = 8;
 	parameter CYCLES       = 60000;
 	parameter SEED         = 1;
@@ -12,6 +14,7 @@ module tb_switch_top;
 	localparam CW   = $clog2(CLASSES);
 	localparam SEQW = WIDTH - CW - 2*AW;
 	localparam NF   = N * N * CLASSES;
+	localparam DC   = CLASSES - NUM_STRICT;
 
 	reg                  clk;
 	reg                  rst_n;
@@ -31,6 +34,8 @@ module tb_switch_top;
 		.DEPTH        (DEPTH),
 		.CLASSES      (CLASSES),
 		.LSB_HIGH     (LSB_HIGH),
+		.NUM_STRICT   (NUM_STRICT),
+		.QUANTUM      (QUANTUM),
 		.EGRESS_DEPTH (EGRESS_DEPTH)
 	) dut (
 		.clk       (clk),
@@ -64,6 +69,11 @@ module tb_switch_top;
 	integer dstmode, clsmode, p_valid, p_ready;
 	integer i, j, k, f, sel, nset;
 	integer ph;
+	integer dknown [0:N-1];
+	integer dcur [0:N-1];
+	integer dcredit [0:N-1];
+	integer ssel, sany, dany, dk, dj;
+	integer cov_preempt, cov_drrpop;
 	reg [31:0] r;
 	reg [WIDTH-1:0] cw;
 	reg [CW-1:0]    ccls;
@@ -84,7 +94,7 @@ module tb_switch_top;
 	endfunction
 
 	task report;
-		input [255:0] what;
+		input [511:0] what;
 		input integer who;
 		begin
 			errors = errors + 1;
@@ -106,7 +116,8 @@ module tb_switch_top;
 				case (clsmode)
 					0: c = rnd(CLASSES);
 					1: c = (rnd(10) == 0) ? 0 : CLASSES - 1;
-					default: c = rnd(2);
+					2: c = rnd(2);
+					default: c = (DC > 0) ? NUM_STRICT + rnd(DC) : rnd(CLASSES);
 				endcase
 				f = (i * N + d) * CLASSES + c;
 				cw = {WIDTH{1'b0}};
@@ -137,14 +148,32 @@ module tb_switch_top;
 				nev = ne[j*CLASSES +: CLASSES];
 				nset = 0;
 				sel  = -1;
+				ssel = -1;
+				sany = 0;
+				dany = 0;
 				for (k = 0; k < CLASSES; k = k + 1)
+					if (nev[k]) nset = nset + 1;
+				for (k = 0; k < NUM_STRICT; k = k + 1)
 					if (nev[k]) begin
-						nset = nset + 1;
+						sany = 1;
 						if (LSB_HIGH) begin
-							if (sel < 0) sel = k;
+							if (ssel < 0) ssel = k;
 						end
-						else sel = k;
+						else ssel = k;
 					end
+				for (k = NUM_STRICT; k < CLASSES; k = k + 1)
+					if (nev[k]) dany = 1;
+				if (sany) sel = ssel;
+				else if (dany) begin
+					if (!dknown[j]) sel = -2;
+					else if (nev[NUM_STRICT + dcur[j]] && dcredit[j] > 0) sel = NUM_STRICT + dcur[j];
+					else begin
+						for (dk = 1; dk <= DC; dk = dk + 1) begin
+							dj = (dcur[j] + dk) % DC;
+							if (sel < 0 && nev[NUM_STRICT + dj]) sel = NUM_STRICT + dj;
+						end
+					end
+				end
 				if (nset > 1) cov_multi = cov_multi + 1;
 				exp_valid = out_ready[j] && (nset > 0);
 				if (out_valid[j] !== exp_valid) report("out_valid mismatch", j);
@@ -162,8 +191,22 @@ module tb_switch_top;
 					csrc = cw[CW +: AW];
 					cdst = cw[CW+AW +: AW];
 					cseq = cw[CW+2*AW +: SEQW];
-					if (ccls !== sel) report("wrong class left first (priority violated)", j);
+					if (sel == -2) begin
+						if (ccls < NUM_STRICT || !nev[ccls]) report("first DRR pick after reset is not a waiting class", j);
+						else sel = ccls;
+					end
+					if (ccls !== sel) report("wrong class left first (scheduling violated)", j);
 					else if (nset > 1) cov_prio = cov_prio + 1;
+					if (sel >= NUM_STRICT) begin
+						cov_drrpop = cov_drrpop + 1;
+						if (dknown[j] && sel - NUM_STRICT == dcur[j] && dcredit[j] > 0) dcredit[j] = dcredit[j] - 1;
+						else begin
+							dcur[j]    = sel - NUM_STRICT;
+							dcredit[j] = QUANTUM - 1;
+						end
+						dknown[j] = 1;
+					end
+					else if (dany) cov_preempt = cov_preempt + 1;
 					if (cdst !== j) report("cell came out of the wrong output port", j);
 					else begin
 						f = (csrc * N + cdst) * CLASSES + ccls;
@@ -224,6 +267,10 @@ module tb_switch_top;
 		seed = SEED; errors = 0; cycle = 0;
 		clear_counts;
 		cov_stall = 0; cov_prio = 0; cov_egdrop = 0; cov_ovf = 0; cov_multi = 0;
+		for (j = 0; j < N; j = j + 1) begin
+			dknown[j] = 0; dcur[j] = 0; dcredit[j] = 0;
+		end
+		cov_preempt = 0; cov_drrpop = 0;
 		dstmode = 0; clsmode = 0; p_valid = 50; p_ready = 100;
 		for (f = 0; f < NF; f = f + 1) begin
 			flowseq[f] = 0;
@@ -238,7 +285,7 @@ module tb_switch_top;
 
 		for (ph = 0; ph < CYCLES / 700; ph = ph + 1) begin
 			dstmode = (ph / 3) % 4;
-			clsmode = (ph / 12) % 3;
+			clsmode = (ph / 12) % 4;
 			p_valid = (ph % 2) ? 100 : 60;
 			case (ph % 4)
 				0: p_ready = 100;
@@ -255,6 +302,7 @@ module tb_switch_top;
 		run_cycles(1500);
 		in_valid = 0;
 		#1 rst_n = 1'b0;
+		for (j = 0; j < N; j = j + 1) dknown[j] = 0;
 		repeat (3) begin
 			@(posedge clk);
 			#1;
@@ -278,11 +326,16 @@ module tb_switch_top;
 
 		$display("accepted(last segment)=%0d delivered=%0d egress_drops=%0d voq_overflow_in_segment=%0d", accepted, delivered, egdrop, ovf);
 		$display("coverage: voq_overflow=%0d egress_drops=%0d stalled_with_data=%0d multi_class_waiting=%0d priority_decisions=%0d", cov_ovf, cov_egdrop, cov_stall, cov_multi, cov_prio);
+		$display("scheduler coverage: strict_preempts_drr=%0d drr_pops=%0d", cov_preempt, cov_drrpop);
+		if ((DC > 0 && cov_drrpop == 0) || (DC > 0 && NUM_STRICT > 0 && cov_preempt == 0)) begin
+			errors = errors + 1;
+			$display("FAIL: scheduler corner case never exercised");
+		end
 		if (cov_ovf == 0 || cov_egdrop == 0 || cov_stall == 0 || cov_multi == 0 || cov_prio == 0) begin
 			errors = errors + 1;
 			$display("FAIL: corner case never exercised");
 		end
-		if (errors == 0) $display("PASS: %0d cycles, 0 errors (N=%0d WIDTH=%0d LSB_HIGH=%0d)", cycle, N, WIDTH, LSB_HIGH);
+		if (errors == 0) $display("PASS: %0d cycles, 0 errors (N=%0d WIDTH=%0d LSB_HIGH=%0d NUM_STRICT=%0d QUANTUM=%0d)", cycle, N, WIDTH, LSB_HIGH, NUM_STRICT, QUANTUM);
 		else             $display("FAIL: %0d errors in %0d cycles (N=%0d WIDTH=%0d LSB_HIGH=%0d)", errors, cycle, N, WIDTH, LSB_HIGH);
 		$finish;
 	end
