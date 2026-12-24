@@ -4,7 +4,9 @@ module switch_top #(
 	parameter DEPTH        = 8,
     parameter CLASSES      = 8,
     parameter LSB_HIGH     = 1,
-    parameter EGRESS_DEPTH = 8
+    parameter EGRESS_DEPTH = 8,
+    parameter QUANTUM      = 3,
+    parameter NUM_STRICT   = 2
 ) (
 	input                          clk,
 	input                          rst_n,
@@ -54,7 +56,9 @@ module switch_top #(
                 .WIDTH(WIDTH),
                 .CLASSES(CLASSES),
                 .DEPTH(EGRESS_DEPTH),
-                .LSB_HIGH(LSB_HIGH)
+                .LSB_HIGH(LSB_HIGH),
+                .QUANTUM(QUANTUM),
+                .NUM_STRICT(NUM_STRICT)
             ) u_egress (
                 .drop(drop[i]),
                 .head_data(out_data[i*WIDTH +: WIDTH]),
