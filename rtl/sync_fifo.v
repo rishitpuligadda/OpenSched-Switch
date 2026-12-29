@@ -28,6 +28,12 @@ module sync_fifo #(
     wire              bypass, mem_wr, mem_rd;
     wire              is_one, is_almost_full;
     wire              empty_next, full_next;
+    wire [WIDTH-1:0]  if_read, if_hold;
+    wire              r_wr_sel, r_mem_sel, r_hld_sel;
+    wire              h_wr_sel, h_hdl_sel;
+    wire [WIDTH-1:0]  rd_next;
+
+    fifo_late_mux #(.WIDTH(WIDTH)) haa (.sel(do_read), .a(if_read), .b(if_hold), .y(rd_next));
 
     always @(posedge clk or negedge rst_n) begin
         if (!rst_n) begin
@@ -63,14 +69,8 @@ module sync_fifo #(
         end
     end
 
-    always @(posedge clk or negedge rst_n) begin
-        if (!rst_n) begin
-            rd_data <= {WIDTH{1'b0}};
-        end else if (bypass) begin
-            rd_data <= wr_data;
-        end else if (mem_rd) begin
-            rd_data <= memory[rd_ptr];
-        end
+    always @(posedge clk) begin
+        rd_data <= rd_next;
     end
 
     assign do_write       = wr_en && !full;
@@ -85,5 +85,27 @@ module sync_fifo #(
     assign count_next     = count + {{ADDR_W{1'b0}}, do_write} - {{ADDR_W{1'b0}}, do_read};
     assign overflow       = full & wr_en;
     assign empty          = ~emp_ul;
+    assign if_read        =   ({WIDTH{r_wr_sel}} & wr_data)
+                            | ({WIDTH{r_mem_sel}} & memory[rd_ptr])
+                            | ({WIDTH{r_hld_sel}} & rd_data);
+    assign if_hold        =   ({WIDTH{h_wr_sel}} & wr_data)
+                            | ({WIDTH{h_hdl_sel}} & rd_data);
+    assign r_wr_sel       = is_one && do_write;
+    assign r_mem_sel      = !is_one;
+    assign r_hld_sel      = is_one && !do_write;
+    assign h_wr_sel       = empty && do_write;
+    assign h_hdl_sel      = !h_wr_sel;
+endmodule
+
+(* keep_hierarchy *)
+module fifo_late_mux #(
+    parameter WIDTH = 8
+) (
+    input              sel,
+    input  [WIDTH-1:0] a,
+    input  [WIDTH-1:0] b,
+    output [WIDTH-1:0] y
+);
+    assign y = sel ? a : b;
 endmodule
 
