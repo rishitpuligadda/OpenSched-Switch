@@ -27,6 +27,11 @@ module tb_switch_top;
 	wire [N*WIDTH-1:0]   out_data;
 	wire [N-1:0]         drop;
 	wire [N*CLASSES-1:0] ne;
+	wire [N*WIDTH-1:0]   hd;
+	reg  [N-1:0]         mv;
+	reg  [N*WIDTH-1:0]   md;
+	reg                  cl;
+	integer              cov_hold;
 
 	switch_top #(
 		.N            (N),
@@ -54,6 +59,7 @@ module tb_switch_top;
 	generate
 		for (g = 0; g < N; g = g + 1) begin : g_ne
 			assign ne[g*CLASSES +: CLASSES] = dut.egress_out[g].u_egress.class_nonempty;
+			assign hd[g*WIDTH +: WIDTH]     = dut.egress_out[g].u_egress.head_data;
 		end
 	endgenerate
 
@@ -146,6 +152,7 @@ module tb_switch_top;
 				end
 			for (j = 0; j < N; j = j + 1) begin
 				nev = ne[j*CLASSES +: CLASSES];
+				cl  = !mv[j] || out_ready[j];
 				nset = 0;
 				sel  = -1;
 				ssel = -1;
@@ -175,16 +182,18 @@ module tb_switch_top;
 					end
 				end
 				if (nset > 1) cov_multi = cov_multi + 1;
-				exp_valid = out_ready[j] && (nset > 0);
-				if (out_valid[j] !== exp_valid) report("out_valid mismatch", j);
-				if (out_ready[j] === 1'b0 && nset > 0) cov_stall = cov_stall + 1;
+				exp_valid = cl && (nset > 0);
+				if (out_valid[j] !== mv[j]) report("out_valid mismatch", j);
+				if (mv[j] && out_data[j*WIDTH +: WIDTH] !== md[j*WIDTH +: WIDTH]) report("out_data mismatch", j);
+				if (mv[j] && out_ready[j] === 1'b0) cov_hold = cov_hold + 1;
+				if (!cl && nset > 0) cov_stall = cov_stall + 1;
 				if (drop[j] === 1'b1) begin
 					egdrop = egdrop + 1;
 					cov_egdrop = cov_egdrop + 1;
 				end
-				cw = out_data[j*WIDTH +: WIDTH];
+				cw = hd[j*WIDTH +: WIDTH];
 				if (!exp_valid) begin
-					if (out_data[j*WIDTH +: WIDTH] !== {WIDTH{1'b0}}) report("out_data not 0 when no cell leaves", j);
+					if (cw !== {WIDTH{1'b0}}) report("head_data not 0 when no cell leaves", j);
 				end
 				else begin
 					ccls = cw[CW-1:0];
@@ -215,6 +224,10 @@ module tb_switch_top;
 						lastseq[f] = cseq;
 						delivered = delivered + 1;
 					end
+				end
+				if (cl) begin
+					mv[j] = exp_valid;
+					if (exp_valid) md[j*WIDTH +: WIDTH] = hd[j*WIDTH +: WIDTH];
 				end
 			end
 		end
@@ -270,7 +283,7 @@ module tb_switch_top;
 		for (j = 0; j < N; j = j + 1) begin
 			dknown[j] = 0; dcur[j] = 0; dcredit[j] = 0;
 		end
-		cov_preempt = 0; cov_drrpop = 0;
+		cov_preempt = 0; cov_drrpop = 0; cov_hold = 0; mv = {N{1'b0}}; md = {N*WIDTH{1'b0}};
 		dstmode = 0; clsmode = 0; p_valid = 50; p_ready = 100;
 		for (f = 0; f < NF; f = f + 1) begin
 			flowseq[f] = 0;
@@ -303,6 +316,7 @@ module tb_switch_top;
 		in_valid = 0;
 		#1 rst_n = 1'b0;
 		for (j = 0; j < N; j = j + 1) dknown[j] = 0;
+		mv = {N{1'b0}};
 		repeat (3) begin
 			@(posedge clk);
 			#1;
@@ -330,6 +344,10 @@ module tb_switch_top;
 		if ((DC > 0 && cov_drrpop == 0) || (DC > 0 && NUM_STRICT > 0 && cov_preempt == 0)) begin
 			errors = errors + 1;
 			$display("FAIL: scheduler corner case never exercised");
+		end
+		if (cov_hold == 0) begin
+			errors = errors + 1;
+			$display("FAIL: output register never held a cell against out_ready low");
 		end
 		if (cov_ovf == 0 || cov_egdrop == 0 || cov_stall == 0 || cov_multi == 0 || cov_prio == 0) begin
 			errors = errors + 1;

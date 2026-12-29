@@ -61,7 +61,7 @@ module switch_top #(
                 .NUM_STRICT(NUM_STRICT)
             ) u_egress (
                 .drop(drop[i]),
-                .head_data(out_data[i*WIDTH +: WIDTH]),
+                .out_data(out_data[i*WIDTH +: WIDTH]),
                 .in_data(eg_in_data[i*WIDTH +: WIDTH]),
                 .in_valid(eg_in_valid[i]),
                 .out_ready(out_ready[i]),

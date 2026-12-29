@@ -8,7 +8,7 @@ module egress_top #(
 )(
 	output             drop,
     output             out_valid,
-	output [WIDTH-1:0] head_data,
+    output [WIDTH-1:0] out_data,
 	input  [WIDTH-1:0] in_data,
 	input              in_valid,
 	input              out_ready,
@@ -16,6 +16,10 @@ module egress_top #(
 	input              rst_n
 );
 	wire [CLASSES-1:0] class_nonempty, class_pop, picked;
+    reg                out_valid_r;
+    reg  [WIDTH-1:0]   out_data_r;
+    wire               can_load;
+    wire [WIDTH-1:0]   head_data;
  
 	egress_queues #(
 		.CLASSES(CLASSES),
@@ -36,7 +40,7 @@ module egress_top #(
                 .DRR_CLASSES(CLASSES)
             ) drr (
                 .clk(clk), .rst_n(rst_n),
-                .take(out_ready), 
+                .take(can_load), 
                 .nonempty(class_nonempty),
                 .pick(picked)
             );
@@ -72,7 +76,7 @@ module egress_top #(
                 .DRR_CLASSES(DRR_CLASSES)
             ) drr (
                 .clk(clk), .rst_n(rst_n),
-                .take(out_ready && !strict_any),
+                .take(can_load && !strict_any),
                 .nonempty(drr_nonempty),
                 .pick(drr_pick)
             );
@@ -81,6 +85,21 @@ module egress_top #(
         end
     endgenerate
 
-	assign class_pop = {CLASSES{out_ready}} & picked;
-    assign out_valid = |class_pop;
+    always @(posedge clk or negedge rst_n) begin
+        if (!rst_n) begin
+            out_valid_r <= 1'b0;
+        end
+        else if (can_load) begin
+            out_valid_r <= |class_pop;
+        end
+    end
+
+    always @(posedge clk) begin
+        out_data_r <= head_data | ({WIDTH{!can_load}} & out_data_r);
+    end
+
+	assign class_pop = {CLASSES{can_load}} & picked;
+    assign out_valid = out_valid_r;
+    assign can_load  = !out_valid_r || out_ready;
+    assign out_data  = out_data_r;
 endmodule

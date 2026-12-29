@@ -19,7 +19,13 @@ module tb_egress_top;
 	reg  [WIDTH-1:0] in_data;
 	wire             drop;
 	wire             out_valid;
-	wire [WIDTH-1:0] head_data;
+	wire [WIDTH-1:0] out_data;
+	wire [WIDTH-1:0] head_data = dut.head_data;
+	reg              mv;
+	reg [WIDTH-1:0]  md;
+	reg [WIDTH-1:0]  pcell;
+	reg              cl;
+	integer          cov_hold;
 
 	egress_top #(
 		.WIDTH    (WIDTH),
@@ -36,7 +42,7 @@ module tb_egress_top;
 		.out_ready (out_ready),
 		.out_valid (out_valid),
 		.drop      (drop),
-		.head_data (head_data)
+		.out_data  (out_data)
 	);
 
 	always #5 clk = ~clk;
@@ -100,6 +106,7 @@ module tb_egress_top;
 	task check_and_step;
 		integer n;
 		begin
+			cl   = !mv || out_ready;
 			n    = 0;
 			sel  = -1;
 			ssel = -1;
@@ -131,7 +138,7 @@ module tb_egress_top;
 					if (qc[NUM_STRICT + dcur] == 0) cov_drrmove = cov_drrmove + 1;
 				end
 			end
-			if (sel == -2 && out_ready) begin
+			if (sel == -2 && cl) begin
 				ucls = head_data[CW-1:0];
 				if (ucls < NUM_STRICT || qc[ucls] == 0) begin
 					report("first DRR pick after reset is not a waiting DRR class");
@@ -144,10 +151,12 @@ module tb_egress_top;
 			if (n > 1) cov_multi = cov_multi + 1;
 			if (n == 0) cov_idle = cov_idle + 1;
 
-			if (out_valid !== (out_ready && n > 0)) report("out_valid mismatch");
-			if (sel < 0 || !out_ready) begin
+			if (out_valid !== mv) report("out_valid mismatch");
+			if (mv && out_data !== md) report("out_data mismatch");
+			if (mv && !out_ready) cov_hold = cov_hold + 1;
+			if (sel < 0 || !cl) begin
 				if (head_data !== {WIDTH{1'b0}}) report("head_data not 0 while idle or stalled");
-				if (!out_ready && (sel >= 0 || sel == -2)) cov_stall = cov_stall + 1;
+				if (!cl && (sel >= 0 || sel == -2)) cov_stall = cov_stall + 1;
 			end
 			else begin
 				if (head_data !== expq[sel*QD + qh[sel]]) report("wrong head_data (wrong class or cell)");
@@ -159,7 +168,8 @@ module tb_egress_top;
 			if (exp_drop) cov_drop = cov_drop + 1;
 
 			if (in_valid) injected = injected + 1;
-			if (sel >= 0 && out_ready) begin
+			if (sel >= 0 && cl) begin
+				pcell = expq[sel*QD + qh[sel]];
 				if (sel >= NUM_STRICT) begin
 					cov_drrpop = cov_drrpop + 1;
 					for (c = NUM_STRICT; c < CLASSES; c = c + 1)
@@ -177,6 +187,10 @@ module tb_egress_top;
 				qc[sel] = qc[sel] - 1;
 				popped  = popped + 1;
 				got[sel] = got[sel] + 1;
+			end
+			if (cl) begin
+				mv = (sel >= 0);
+				if (sel >= 0) md = pcell;
 			end
 			if (in_valid && !exp_drop) begin
 				tail = (qh[icl] + qc[icl]) % QD;
@@ -196,6 +210,7 @@ module tb_egress_top;
 				qc[c] = 0;
 			end
 			rst_n = 1'b0;
+			mv = 0;
 			dknown = 0;
 			dcur = 0;
 			dcredit = 0;
@@ -212,6 +227,7 @@ module tb_egress_top;
 		seed = SEED; errors = 0; cycle = 0;
 		injected = 0; accepted = 0; dropped = 0; popped = 0; flushed = 0;
 		cov_multi = 0; cov_drop = 0; cov_idle = 0; cov_reset = 0;
+		mv = 0; md = 0; cov_hold = 0;
 		dknown = 0; dcur = 0; dcredit = 0;
 		cov_preempt = 0; cov_drrpop = 0; cov_drrmulti = 0; cov_drrcont = 0; cov_drrexp = 0; cov_drrmove = 0;
 		mode = 0; p_valid = 50; p_ready = 100; out_ready = 1; cov_stall = 0; cov_lowpop = 0;
@@ -254,6 +270,10 @@ module tb_egress_top;
 		if ((DC > 0 && (cov_drrpop == 0 || cov_drrexp == 0)) || (DC > 1 && (cov_drrmulti == 0 || cov_drrmove == 0)) || (DC > 0 && NUM_STRICT > 0 && cov_preempt == 0)) begin
 			errors = errors + 1;
 			$display("FAIL: scheduler corner case never exercised");
+		end
+		if (cov_hold == 0) begin
+			errors = errors + 1;
+			$display("FAIL: output register never held a cell against out_ready low");
 		end
 		if (cov_multi == 0 || cov_drop == 0 || cov_stall == 0 || cov_lowpop == 0) begin
 			errors = errors + 1;
