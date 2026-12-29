@@ -8,7 +8,7 @@ module sync_fifo #(
     input  wire [WIDTH-1:0]       wr_data,
     input  wire                   rd_en,
     output reg                    full,
-    output reg                    empty,
+    output wire                   empty,
     output reg  [WIDTH-1:0]       rd_data,
     output reg  [$clog2(DEPTH):0] count,
     output wire                   overflow
@@ -21,6 +21,7 @@ module sync_fifo #(
     localparam [CNT_W-1:0] ZERO        = {CNT_W{1'b0}};
 
     reg  [WIDTH-1:0]  memory [DEPTH-1:0];
+    reg               emp_ul;
     reg  [ADDR_W-1:0] rd_ptr, wr_ptr;
     wire              do_write, do_read;
     wire [CNT_W-1:0]  count_next;
@@ -52,13 +53,13 @@ module sync_fifo #(
 
     always @(posedge clk or negedge rst_n) begin
         if (!rst_n) begin
-            empty <= 1'b1;
-            full  <= 1'b0;
-            count <= ZERO;
+            emp_ul <= 1'b0;
+            full   <= 1'b0;
+            count  <= ZERO;
         end else begin
-            empty <= empty_next;
-            full  <= full_next;
-            count <= count_next;
+            emp_ul <= ~empty_next;
+            full   <= full_next;
+            count  <= count_next;
         end
     end
 
@@ -83,5 +84,6 @@ module sync_fifo #(
     assign full_next      = (full  || (is_almost_full && do_write)) && !do_read;
     assign count_next     = count + {{ADDR_W{1'b0}}, do_write} - {{ADDR_W{1'b0}}, do_read};
     assign overflow       = full & wr_en;
+    assign empty          = ~emp_ul;
 endmodule
 
